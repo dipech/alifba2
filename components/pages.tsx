@@ -90,9 +90,9 @@ export function StoresPage() {
     <div className="store-grid">
       {stores.map(original => {
         const store = localizeStore(original, locale);
-        return <article className="surface store" key={store.tel}>
+        return <article className="surface store" key={store.address}>
           <MapPin size={24} aria-hidden /><h2>{store.name}</h2>
-          <p>{store.address}</p><p className="muted">{store.hours}</p>
+          <p>{store.address}</p>{store.hours && <p className="muted">{store.hours}</p>}
           <a className="text-link" href={`tel:${store.tel}`}>{store.phone}</a>
         </article>;
       })}
@@ -127,7 +127,7 @@ export function AboutPage() {
   const { t, href } = useLocale();
   return <div className="container inner"><Breadcrumbs current={t('О нас')} />
     <div className="reading"><h1>{t('О нас')}</h1>
-      <p>{t('Alifba — оптово-розничная сеть в Махачкале. В ассортименте книги, канцелярские товары, игры, игрушки и материалы для творчества.')}</p>
+      <p>{t('Alifba — оптово-розничная сеть в Махачкале и Каспийске. В ассортименте книги, канцелярские товары, игры, игрушки и материалы для творчества.')}</p>
       <Link className="text-link" href={href('/stores/')}>{t('Адреса магазинов')}</Link>
     </div>
   </div>;
@@ -138,7 +138,7 @@ export function DeliveryPage() {
   return <div className="container inner"><Breadcrumbs current={t('Доставка и оплата')} />
     <div className="reading"><h1>{t('Доставка и оплата')}</h1>
       <section className="info-section"><h2>{t('Доставка и самовывоз')}</h2>
-        <p>{t('При оформлении можно выбрать доставку или самовывоз из магазина в Махачкале.')}</p>
+        <p>{t('При оформлении можно выбрать доставку или самовывоз из магазина в Махачкале или Каспийске.')}</p>
         <Link className="text-link" href={href('/stores/')}>{t('Адреса и часы работы')}</Link>
       </section>
       <section id="ozon" className="info-section"><h2>{t('Доставка через Ozon')}</h2>

@@ -52,12 +52,23 @@ export const events = [
   },
 ];
 
-export const contact = { phone: '+7 (8722) 56-87-37', tel: '+78722568737', email: 'info@alifba.me' };
+export const contact = { phone: '+7 (8722) 51-87-37', tel: '+78722518737', email: 'info@alifba.me' };
 
-export const stores = [
+interface StoreDetails {
+  name: string;
+  address: string;
+  hours?: string;
+}
+
+interface Store extends StoreDetails {
+  phone: string;
+  tel: string;
+  en: StoreDetails;
+}
+
+export const stores: Store[] = [
   { name: 'Оптово-розничный склад', address: 'Махачкала, ул. Ирчи-Казака, 10 ряд', hours: '10:00–18:00. Выходной — последняя пятница месяца.', ...contact, en: { name: 'Wholesale and retail warehouse', address: 'Makhachkala, Irchi-Kazaka St., row 10', hours: '10:00–18:00. Closed on the last Friday of each month.' } },
-  { name: 'Магазин на пр. Имама Шамиля', address: 'Махачкала, пр. Имама Шамиля, 1г', hours: '09:00–20:00, ежедневно', phone: '+7 (8722) 55-87-37', tel: '+78722558737', en: { name: 'Imam Shamil Avenue store', address: 'Makhachkala, 1g Imam Shamil Ave.', hours: '09:00–20:00, every day' } },
-  { name: 'Магазин на ул. Белинского', address: 'Махачкала, ул. Белинского, 11в', hours: '09:00–18:00. Выходной — воскресенье.', phone: '+7 (8722) 67-87-37', tel: '+78722678737', en: { name: 'Belinsky Street store', address: 'Makhachkala, 11v Belinskogo St.', hours: '09:00–18:00. Closed on Sundays.' } },
+  { name: 'Магазин в Каспийске', address: 'Каспийск, ул. Магомедали Магомеджанова, 4', ...contact, en: { name: 'Kaspiysk store', address: 'Kaspiysk, 4 Magomedali Magomedzhanova St.' } },
 ];
 
 export const socials = [
@@ -89,7 +100,7 @@ export const localizeProduct = (product: Product, locale: Locale) =>
 export const localizeEvent = (event: ShopEvent, locale: Locale) =>
   locale === 'en' ? { ...event, ...event.en } : event;
 export const localizeStore = (store: typeof stores[number], locale: Locale) =>
-  locale === 'en' ? { ...store, ...store.en } : store;
+  locale === 'en' ? { ...store, ...store.en, hours: store.en.hours } : store;
 export const ozonStoreUrl = 'https://ozon.ru/s/alifba';
 export const assortmentSlides: { id: string; title: Text; kicker: Text; text: Text; images: string[] }[] = [{
   id: 'regular-range',
