@@ -1,0 +1,30 @@
+.hero.hero-single { grid-template-columns: minmax(0, 1fr); }
+.assortment-images.image-count-1 .object-0 { width: 76%; left: 10%; transform: rotate(-6deg); }
+.assortment-banner .assortment-copy { overflow-wrap: anywhere; }
+.hero .news-banner::after { background: linear-gradient(transparent 8%, #21191552 40%, #1a1311dc 79%, #1a1311ed); }
+.news-banner-copy h2 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.product-gallery { min-width: 0; }
+.product-gallery .detail-image { width: 100%; }
+.product-previews { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+.product-previews button { padding: 3px; border-radius: 8px; border: 1px solid var(--border); background: white; }
+.product-previews button[aria-pressed=true] { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
+.product-previews img { display: block; object-fit: contain; width: 54px; height: 54px; }
+.product-available, .product-sold { display: flex; align-items: center; gap: 8px; margin: 12px auto; font-size: 15px; color: #236044; }
+.product-sold { color: var(--muted); }
+.product-available::before, .product-sold::before { content:''; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.product-detail .detail-price { margin-bottom: 20px; }
+.product-detail .detail-copy, .breadcrumbs, .specifications dt, .shop-copy, .reading, .store-grid { overflow-wrap: anywhere; }
+.shop-copy { white-space: pre-wrap; }
+.shop-copy-photo { width: 100%; max-height: 340px; object-fit: contain; margin: 10px 0; border-radius: var(--radius); }
+.shop-copy-links { display: flex; gap: 10px 24px; flex-wrap: wrap; }
+@media (min-width: 761px) {
+  .inner .store-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .assortment-images.image-count-2 .object-0 { left: 12%; }
+  .assortment-images.image-count-2 .object-1 { right: 12%; }
+  .product-gallery .detail-image { max-height: 350px; }
+  .product-detail { gap: 6px; }
+  .product-previews img { width: 44px; height: 44px; }
+  .product-gallery .product-available, .product-gallery .product-sold { margin: 10px 0 3px; }
+}

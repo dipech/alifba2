@@ -54,13 +54,13 @@ export const events = [
 
 export const contact = { phone: '+7 (8722) 51-87-37', tel: '+78722518737', email: 'info@alifba.me' };
 
-interface StoreDetails {
+export interface StoreDetails {
   name: string;
   address: string;
   hours?: string;
 }
 
-interface Store extends StoreDetails {
+export interface Store extends StoreDetails {
   phone: string;
   tel: string;
   en: StoreDetails;
@@ -77,16 +77,21 @@ export const socials = [
   ['TikTok', 'https://vm.tiktok.com/qSTAPY'],
 ];
 
-export const media = (name: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/media/${name}`;
+export const media = (name: string) => name.startsWith('data:image/')
+  ? name : `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/media/${name}`;
 
-export const sharedOzonUrl = 'https://www.ozon.ru/product/shturm-i-burya-bardugo-li-630584267/';
+// Only the original slugs have individual HTML files in a static export.
+export const productPath = (slug: string) => products.some(item => item.slug === slug)
+  ? `/product/${slug}/` : `/product/?slug=${encodeURIComponent(slug)}`;
+export const eventPath = (slug: string) => events.some(item => item.slug === slug)
+  ? `/events/${slug}/` : `/events/?slug=${encodeURIComponent(slug)}`;
 
 export function ozonProductLink(value?: string) {
   if (!value) return undefined;
   try {
     const url = new URL(value);
     if (url.protocol === 'https:' && ['ozon.ru', 'www.ozon.ru'].includes(url.hostname) &&
-        !url.username && !url.password && /^\/product\/[^/]+\/?$/.test(url.pathname)) {
+        !url.username && !url.password && !url.port && /^\/product\/(?:[^/]+-)?\d+\/?$/.test(url.pathname)) {
       return url.href;
     }
   } catch {
@@ -95,12 +100,30 @@ export function ozonProductLink(value?: string) {
 }
 
 export type ShopEvent = typeof events[number];
-export const localizeProduct = (product: Product, locale: Locale) =>
-  locale === 'en' ? { ...product, ...product.en } : product;
+export const localizeProduct = <T extends Product>(product: T, locale: Locale) =>
+  locale === 'en' ? {
+    ...product,
+    name: product.en.name.trim() || product.name,
+    description: product.en.description.trim() || product.description,
+    characteristics: product.characteristics.map((item, index) => ({
+      name: product.en.characteristics[index]?.name.trim() || item.name,
+      value: product.en.characteristics[index]?.value.trim() || item.value,
+    })),
+  } : product;
 export const localizeEvent = (event: ShopEvent, locale: Locale) =>
-  locale === 'en' ? { ...event, ...event.en } : event;
-export const localizeStore = (store: typeof stores[number], locale: Locale) =>
-  locale === 'en' ? { ...store, ...store.en, hours: store.en.hours } : store;
+  locale === 'en' ? {
+    ...event,
+    name: event.en.name.trim() || event.name,
+    label: event.en.label.trim() || event.label,
+    text: event.en.text.trim() || event.text,
+  } : event;
+export const localizeStore = (store: Store, locale: Locale) =>
+  locale === 'en' ? {
+    ...store,
+    name: store.en.name.trim() || store.name,
+    address: store.en.address.trim() || store.address,
+    hours: store.en.hours?.trim() || store.hours,
+  } : store;
 export const ozonStoreUrl = 'https://ozon.ru/s/alifba';
 export const assortmentSlides: { id: string; title: Text; kicker: Text; text: Text; images: string[] }[] = [{
   id: 'regular-range',

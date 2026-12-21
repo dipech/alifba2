@@ -44,7 +44,7 @@ export const english = {
   'Загружается корзина…': 'Loading basket…',
   'Ваш заказ': 'Your order',
   'Итого': 'Total',
-  'Оформить заказ': 'Checkout',
+  'К оформлению заказа': 'Proceed to checkout',
   'Оформление заказа': 'Checkout',
   'за шт.': 'each',
   'Уменьшить количество': 'Decrease quantity',

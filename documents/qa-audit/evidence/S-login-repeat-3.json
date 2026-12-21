@@ -1,0 +1,94 @@
+{
+ "mode": "verify",
+ "engineName": "webkit",
+ "browser": "27.2",
+ "base": "http://127.0.0.1:42861/alifba2",
+ "completed": false,
+ "ok": false,
+ "errors": [],
+ "checks": [],
+ "events": [
+  {
+   "time": 1797862569586,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": "http://127.0.0.1:42861/alifba2/login/"
+  },
+  {
+   "time": 1797862569649,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": "http://127.0.0.1:42861/alifba2/login/"
+  },
+  {
+   "time": 1797862570079,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/admin/__next.admin.__PAGE__.txt?_rsc=_qzvzYngjqIVpJLA",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862570079,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/_next/static/chunks/1t5w5ch86p7tg.js",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862570079,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/_next/static/chunks/3d0aw5_6a9lwh.js",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862570079,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/_next/static/chunks/1ac73kgijti3u.js",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862570079,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/_next/static/chunks/0hq4xto966zmx.css",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862570079,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/_next/static/chunks/3ieq_fgcmdw3n.js",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862570079,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/_next/static/chunks/2b71h19x1byxx.css",
+    "cancelled"
+   ]
+  }
+ ]
+}

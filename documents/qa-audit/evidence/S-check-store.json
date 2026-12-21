@@ -1,0 +1,2515 @@
+{
+ "mode": "store",
+ "engineName": "chrome",
+ "browser": "159.0.8154.108",
+ "base": "http://127.0.0.1:42862/alifba2",
+ "completed": true,
+ "ok": true,
+ "errors": [],
+ "checks": [
+  {
+   "test": "S-T04",
+   "rule": " catalogue",
+   "ok": true,
+   "observed": [
+    28,
+    4
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/events/dagestanskiy-nindzya/",
+   "ok": true,
+   "observed": [
+    "Дагестанский ниндзя | Alifba",
+    "ru",
+    840,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/events/imam-shamil/",
+   "ok": true,
+   "observed": [
+    "Биография имама Шамиля | Alifba",
+    "ru",
+    840,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/events/chitatelskiy-klub/",
+   "ok": true,
+   "observed": [
+    "Встреча читательского клуба | Alifba",
+    "ru",
+    768,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/events/akvarelnaya-studiya/",
+   "ok": true,
+   "observed": [
+    "Знакомство с акварелью | Alifba",
+    "ru",
+    768,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/six-of-crows/",
+   "ok": true,
+   "observed": [
+    "Шестерка воронов | Alifba",
+    "ru",
+    414,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/atomic-habits/",
+   "ok": true,
+   "observed": [
+    "Атомные привычки. Как приобрести хорошие привычки и избавиться от плохих | Alifba",
+    "ru",
+    457,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/1984/",
+   "ok": true,
+   "observed": [
+    "1984 | Alifba",
+    "ru",
+    415,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/inside-a-killer/",
+   "ok": true,
+   "observed": [
+    "Внутри убийцы | Alifba",
+    "ru",
+    417,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/little-women/",
+   "ok": true,
+   "observed": [
+    "Маленькие женщины | Alifba",
+    "ru",
+    524,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/crime-and-punishment/",
+   "ok": true,
+   "observed": [
+    "Преступление и наказание | Alifba",
+    "ru",
+    415,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/great-gatsby/",
+   "ok": true,
+   "observed": [
+    "Великий Гэтсби | Alifba",
+    "ru",
+    413,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/unusual-fairy/",
+   "ok": true,
+   "observed": [
+    "Очень необычная фея | Alifba",
+    "ru",
+    446,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/bullet-journal/",
+   "ok": true,
+   "observed": [
+    "Блокнот в точку. Bullet Journal (ананасы), А5 | Alifba",
+    "ru",
+    485,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/memo/",
+   "ok": true,
+   "observed": [
+    "МЕМО \"Игрушки\" | Alifba",
+    "ru",
+    250,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/dress-a-doll/",
+   "ok": true,
+   "observed": [
+    "Одень куклу \"Профессии\" | Alifba",
+    "ru",
+    488,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/magnetic-life/",
+   "ok": true,
+   "observed": [
+    "Магнитная фантазия \" Как мы живём\" | Alifba",
+    "ru",
+    560,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/magnetic-home/",
+   "ok": true,
+   "observed": [
+    "Магнитная фантазия \" Мой дом\" | Alifba",
+    "ru",
+    560,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/acrylic-white/",
+   "ok": true,
+   "observed": [
+    "Краска акриловая художественная Акрил-Арт, \"Таир\", туба 45 мл, Белила титановые | Alifba",
+    "ru",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/palette/",
+   "ok": true,
+   "observed": [
+    "Палитра овальная, 15 ячеек, большая | Alifba",
+    "ru",
+    560,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/primer/",
+   "ok": true,
+   "observed": [
+    "Грунт акриловый универсальный \"Таир\", 100 мл, Белый | Alifba",
+    "ru",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/canvas/",
+   "ok": true,
+   "observed": [
+    "Холст на картоне 30х30 280гр Сириус | Alifba",
+    "ru",
+    560,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/brush/",
+   "ok": true,
+   "observed": [
+    "Кисть из синтетики имитация белки (белка эко), \"АртАвангард\", Круглая №2 | Alifba",
+    "ru",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/acrylic-pink/",
+   "ok": true,
+   "observed": [
+    "Краска акриловая художественная Акрил-Арт, \"Таир\", 20 мл, Розовый | Alifba",
+    "ru",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/decorative-wax/",
+   "ok": true,
+   "observed": [
+    "Воск декоративный Хайлайтер, \"Таир\", 20 мл, Золото Тёмное | Alifba",
+    "ru",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/shadow-and-bone/",
+   "ok": true,
+   "observed": [
+    "Тень и кость | Alifba",
+    "ru",
+    414,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/crooked-kingdom/",
+   "ok": true,
+   "observed": [
+    "Продажное королевство | Alifba",
+    "ru",
+    413,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/silent-patient/",
+   "ok": true,
+   "observed": [
+    "Безмолвный пациент | Alifba",
+    "ru",
+    411,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/jane-eyre/",
+   "ok": true,
+   "observed": [
+    "Джейн Эйр | Alifba",
+    "ru",
+    420,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/fabric-acrylic-silver/",
+   "ok": true,
+   "observed": [
+    "Краска акриловая по ткани и коже, \"Таир\", 50 мл, Белое серебро | Alifba",
+    "ru",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/tabletop-easel/",
+   "ok": true,
+   "observed": [
+    "Мольберт настольный, деревянный (вяз) 23х28х48 см | Alifba",
+    "ru",
+    200,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/palette-knife/",
+   "ok": true,
+   "observed": [
+    "Мастихин, \"Хоббитания\", №9 | Alifba",
+    "ru",
+    560,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/product/acrylic-palette/",
+   "ok": true,
+   "observed": [
+    "Палитра акриловая, прямоугольная, 20х30 см, 2 мм, JY-A06 | Alifba",
+    "ru",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T28",
+   "rule": " links",
+   "ok": true,
+   "observed": [
+    "https://ozon.ru/s/alifba",
+    "https://vk.com/alifba_ru",
+    "https://t.me/alifba_ru",
+    "https://vm.tiktok.com/qSTAPY"
+   ]
+  },
+  {
+   "test": "S-T22",
+   "rule": " general",
+   "ok": true,
+   "observed": "general"
+  },
+  {
+   "test": "S-T23",
+   "rule": " invalid",
+   "ok": true,
+   "observed": [
+    "Заполните это поле.",
+    "Введите корректную электронную почту.",
+    "Введите не меньше пяти символов."
+   ]
+  },
+  {
+   "test": "S-T25",
+   "rule": " general",
+   "ok": true,
+   "observed": {
+    "id": "a48cbaf4-ac6c-4d5f-8d88-eff112aa77b8",
+    "time": 1797863004632,
+    "to": "info@alifba.me",
+    "subject": "Общий вопрос",
+    "body": "Ася\nasya@example.test\n12345"
+   }
+  },
+  {
+   "test": "S-T22",
+   "rule": " wholesale",
+   "ok": true,
+   "observed": "wholesale"
+  },
+  {
+   "test": "S-T25",
+   "rule": " wholesale",
+   "ok": true,
+   "observed": {
+    "id": "36601446-560e-44eb-a33c-926f55e1a1fb",
+    "time": 1797863005132,
+    "to": "info@alifba.me",
+    "subject": "Опт и скидки",
+    "body": "Ася\nasya@example.test\n12345"
+   }
+  },
+  {
+   "test": "S-T22",
+   "rule": " jobs",
+   "ok": true,
+   "observed": "jobs"
+  },
+  {
+   "test": "S-T25",
+   "rule": " jobs",
+   "ok": true,
+   "observed": {
+    "id": "50ab1e65-a740-4984-bdcf-c58bd3a172ca",
+    "time": 1797863005649,
+    "to": "info@alifba.me",
+    "subject": "Вакансии",
+    "body": "Ася\nasya@example.test\n12345"
+   }
+  },
+  {
+   "test": "S-02",
+   "rule": "source q=e",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "test": "S-02",
+   "rule": "target q=e",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "test": "S-T04",
+   "rule": "/en catalogue",
+   "ok": true,
+   "observed": [
+    28,
+    4
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/events/dagestanskiy-nindzya/",
+   "ok": true,
+   "observed": [
+    "Dagestani Ninja | Alifba",
+    "en",
+    840,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/events/imam-shamil/",
+   "ok": true,
+   "observed": [
+    "The Biography of Imam Shamil | Alifba",
+    "en",
+    840,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/events/chitatelskiy-klub/",
+   "ok": true,
+   "observed": [
+    "Book Club Meeting | Alifba",
+    "en",
+    768,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/events/akvarelnaya-studiya/",
+   "ok": true,
+   "observed": [
+    "An Introduction to Watercolour | Alifba",
+    "en",
+    768,
+    0,
+    false,
+    false
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/six-of-crows/",
+   "ok": true,
+   "observed": [
+    "Six of Crows | Alifba",
+    "en",
+    414,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/atomic-habits/",
+   "ok": true,
+   "observed": [
+    "Atomic Habits. An Easy & Proven Way to Build Good Habits & Break Bad Ones | Alifba",
+    "en",
+    457,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/1984/",
+   "ok": true,
+   "observed": [
+    "1984 | Alifba",
+    "en",
+    415,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/inside-a-killer/",
+   "ok": true,
+   "observed": [
+    "A Killer’s Mind | Alifba",
+    "en",
+    417,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/little-women/",
+   "ok": true,
+   "observed": [
+    "Little Women | Alifba",
+    "en",
+    524,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/crime-and-punishment/",
+   "ok": true,
+   "observed": [
+    "Crime and Punishment | Alifba",
+    "en",
+    415,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/great-gatsby/",
+   "ok": true,
+   "observed": [
+    "The Great Gatsby | Alifba",
+    "en",
+    413,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/unusual-fairy/",
+   "ok": true,
+   "observed": [
+    "Isadora Moon Goes to School | Alifba",
+    "en",
+    446,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/bullet-journal/",
+   "ok": true,
+   "observed": [
+    "Pineapple Dot Grid Bullet Journal, A5 | Alifba",
+    "en",
+    485,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/memo/",
+   "ok": true,
+   "observed": [
+    "MEMO “Toys” | Alifba",
+    "en",
+    250,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/dress-a-doll/",
+   "ok": true,
+   "observed": [
+    "Dress a Doll “Professions” | Alifba",
+    "en",
+    488,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/magnetic-life/",
+   "ok": true,
+   "observed": [
+    "Magnetic Fantasy “How We Live” | Alifba",
+    "en",
+    560,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/magnetic-home/",
+   "ok": true,
+   "observed": [
+    "Magnetic Fantasy “My Home” | Alifba",
+    "en",
+    560,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/acrylic-white/",
+   "ok": true,
+   "observed": [
+    "Tair Acrylic Art Paint, Titanium White, 45 ml Tube | Alifba",
+    "en",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/palette/",
+   "ok": true,
+   "observed": [
+    "Large Oval Palette, 15 Wells | Alifba",
+    "en",
+    560,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/primer/",
+   "ok": true,
+   "observed": [
+    "Tair Universal Acrylic Primer, White, 100 ml | Alifba",
+    "en",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/canvas/",
+   "ok": true,
+   "observed": [
+    "Sirius Canvas Board, 30 × 30 cm | Alifba",
+    "en",
+    560,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/brush/",
+   "ok": true,
+   "observed": [
+    "ArtAvangard Round Synthetic Squirrel-Effect Brush, No. 2 | Alifba",
+    "en",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/acrylic-pink/",
+   "ok": true,
+   "observed": [
+    "Tair Acrylic Art Paint, Pink, 20 ml | Alifba",
+    "en",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/decorative-wax/",
+   "ok": true,
+   "observed": [
+    "Tair Decorative Highlighter Wax, Dark Gold, 20 ml | Alifba",
+    "en",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/shadow-and-bone/",
+   "ok": true,
+   "observed": [
+    "Shadow and Bone | Alifba",
+    "en",
+    414,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/crooked-kingdom/",
+   "ok": true,
+   "observed": [
+    "Crooked Kingdom | Alifba",
+    "en",
+    413,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/silent-patient/",
+   "ok": true,
+   "observed": [
+    "The Silent Patient | Alifba",
+    "en",
+    411,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/jane-eyre/",
+   "ok": true,
+   "observed": [
+    "Jane Eyre | Alifba",
+    "en",
+    420,
+    3,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/fabric-acrylic-silver/",
+   "ok": true,
+   "observed": [
+    "Tair Fabric and Leather Acrylic Paint, White Silver, 50 ml | Alifba",
+    "en",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/tabletop-easel/",
+   "ok": true,
+   "observed": [
+    "Elm Tabletop Easel, 23 × 28 × 48 cm | Alifba",
+    "en",
+    200,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/palette-knife/",
+   "ok": true,
+   "observed": [
+    "Hobbitania Palette Knife, No. 9 | Alifba",
+    "en",
+    560,
+    4,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T07",
+   "rule": "/alifba2/en/product/acrylic-palette/",
+   "ok": true,
+   "observed": [
+    "Rectangular Acrylic Palette, 20 × 30 cm, 2 mm, JY-A06 | Alifba",
+    "en",
+    560,
+    5,
+    false,
+    true
+   ]
+  },
+  {
+   "test": "S-T28",
+   "rule": "/en links",
+   "ok": true,
+   "observed": [
+    "https://ozon.ru/s/alifba",
+    "https://vk.com/alifba_ru",
+    "https://t.me/alifba_ru",
+    "https://vm.tiktok.com/qSTAPY"
+   ]
+  },
+  {
+   "test": "S-T22",
+   "rule": "/en general",
+   "ok": true,
+   "observed": "general"
+  },
+  {
+   "test": "S-T23",
+   "rule": "/en invalid",
+   "ok": true,
+   "observed": [
+    "Please fill in this field.",
+    "Please enter a valid email address.",
+    "Please enter at least five characters."
+   ]
+  },
+  {
+   "test": "S-T25",
+   "rule": "/en general",
+   "ok": true,
+   "observed": {
+    "id": "48c98ab9-6141-4775-8dcf-98c34a53bb87",
+    "time": 1797863013565,
+    "to": "info@alifba.me",
+    "subject": "General enquiry",
+    "body": "Ася\nasya@example.test\n12345"
+   }
+  },
+  {
+   "test": "S-T22",
+   "rule": "/en wholesale",
+   "ok": true,
+   "observed": "wholesale"
+  },
+  {
+   "test": "S-T25",
+   "rule": "/en wholesale",
+   "ok": true,
+   "observed": {
+    "id": "96516b80-08ed-4d42-b3fd-94c5d69e16b6",
+    "time": 1797863014082,
+    "to": "info@alifba.me",
+    "subject": "Wholesale and discounts",
+    "body": "Ася\nasya@example.test\n12345"
+   }
+  },
+  {
+   "test": "S-T22",
+   "rule": "/en jobs",
+   "ok": true,
+   "observed": "jobs"
+  },
+  {
+   "test": "S-T25",
+   "rule": "/en jobs",
+   "ok": true,
+   "observed": {
+    "id": "8f93c7da-4193-4454-bd39-5217af808c94",
+    "time": 1797863014581,
+    "to": "info@alifba.me",
+    "subject": "Careers",
+    "body": "Ася\nasya@example.test\n12345"
+   }
+  },
+  {
+   "test": "S-02",
+   "rule": "source q=e",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "test": "S-02",
+   "rule": "target q=e",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "test": "S-02",
+   "rule": "product anchor",
+   "ok": true,
+   "observed": [
+    "http://127.0.0.1:42862/alifba2/en/#products",
+    {
+     "x": 75,
+     "y": 476.390625,
+     "width": 1216,
+     "height": 386.140625
+    }
+   ]
+  },
+  {
+   "test": "S-T19",
+   "rule": "/catalog/",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/#products"
+  },
+  {
+   "test": "S-T19",
+   "rule": "/en/catalog/books/",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/en/#products"
+  },
+  {
+   "test": "S-T19",
+   "rule": "/catalog/books/?q=e&page=2",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2"
+  },
+  {
+   "test": "S-T19",
+   "rule": "/en/catalog/?q=e&page=2",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2"
+  },
+  {
+   "test": "S-T15",
+   "rule": "120 chars",
+   "ok": true,
+   "observed": "http://127.0.0.1:42862/alifba2/search/?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+   "test": "S-01",
+   "rule": " 320",
+   "ok": true,
+   "observed": {
+    "client": 320,
+    "document": 320,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": " 375",
+   "ok": true,
+   "observed": {
+    "client": 375,
+    "document": 375,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": " 390",
+   "ok": true,
+   "observed": {
+    "client": 390,
+    "document": 390,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": " 768",
+   "ok": true,
+   "observed": {
+    "client": 768,
+    "document": 768,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": " 1024",
+   "ok": true,
+   "observed": {
+    "client": 1024,
+    "document": 1024,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": " 1366",
+   "ok": true,
+   "observed": {
+    "client": 1366,
+    "document": 1366,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": " 1920",
+   "ok": true,
+   "observed": {
+    "client": 1920,
+    "document": 1920,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": "/en 320",
+   "ok": true,
+   "observed": {
+    "client": 320,
+    "document": 320,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": "/en 375",
+   "ok": true,
+   "observed": {
+    "client": 375,
+    "document": 375,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": "/en 390",
+   "ok": true,
+   "observed": {
+    "client": 390,
+    "document": 390,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": "/en 768",
+   "ok": true,
+   "observed": {
+    "client": 768,
+    "document": 768,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": "/en 1024",
+   "ok": true,
+   "observed": {
+    "client": 1024,
+    "document": 1024,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": "/en 1366",
+   "ok": true,
+   "observed": {
+    "client": 1366,
+    "document": 1366,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  },
+  {
+   "test": "S-01",
+   "rule": "/en 1920",
+   "ok": true,
+   "observed": {
+    "client": 1920,
+    "document": 1920,
+    "overflow": 0,
+    "heightLoss": 0,
+    "count": 120
+   }
+  }
+ ],
+ "events": [
+  {
+   "time": 1797862990006,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797862990056,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797862998676,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797862998745,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797862998793,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797862998845,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797862998862,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797862999342,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/delivery/",
+   "details": "http://127.0.0.1:42862/alifba2/en/delivery/"
+  },
+  {
+   "time": 1797862999360,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797862999376,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797862999557,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/dagestanskiy-nindzya/",
+   "details": "http://127.0.0.1:42862/alifba2/events/dagestanskiy-nindzya/"
+  },
+  {
+   "time": 1797862999572,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/dagestanskiy-nindzya/",
+   "details": "http://127.0.0.1:42862/alifba2/events/dagestanskiy-nindzya/"
+  },
+  {
+   "time": 1797862999611,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/imam-shamil/",
+   "details": "http://127.0.0.1:42862/alifba2/events/imam-shamil/"
+  },
+  {
+   "time": 1797862999622,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/imam-shamil/",
+   "details": "http://127.0.0.1:42862/alifba2/events/imam-shamil/"
+  },
+  {
+   "time": 1797862999662,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797862999673,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797862999694,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/akvarelnaya-studiya/",
+   "details": "http://127.0.0.1:42862/alifba2/events/akvarelnaya-studiya/"
+  },
+  {
+   "time": 1797862999705,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/akvarelnaya-studiya/",
+   "details": "http://127.0.0.1:42862/alifba2/events/akvarelnaya-studiya/"
+  },
+  {
+   "time": 1797862999744,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797862999756,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797862999793,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/atomic-habits/",
+   "details": "http://127.0.0.1:42862/alifba2/product/atomic-habits/"
+  },
+  {
+   "time": 1797862999802,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/atomic-habits/",
+   "details": "http://127.0.0.1:42862/alifba2/product/atomic-habits/"
+  },
+  {
+   "time": 1797862999842,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/1984/",
+   "details": "http://127.0.0.1:42862/alifba2/product/1984/"
+  },
+  {
+   "time": 1797862999851,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/1984/",
+   "details": "http://127.0.0.1:42862/alifba2/product/1984/"
+  },
+  {
+   "time": 1797862999904,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/inside-a-killer/",
+   "details": "http://127.0.0.1:42862/alifba2/product/inside-a-killer/"
+  },
+  {
+   "time": 1797862999914,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/inside-a-killer/",
+   "details": "http://127.0.0.1:42862/alifba2/product/inside-a-killer/"
+  },
+  {
+   "time": 1797862999957,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/little-women/",
+   "details": "http://127.0.0.1:42862/alifba2/product/little-women/"
+  },
+  {
+   "time": 1797862999967,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/little-women/",
+   "details": "http://127.0.0.1:42862/alifba2/product/little-women/"
+  },
+  {
+   "time": 1797862999990,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/crime-and-punishment/",
+   "details": "http://127.0.0.1:42862/alifba2/product/crime-and-punishment/"
+  },
+  {
+   "time": 1797863000000,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/crime-and-punishment/",
+   "details": "http://127.0.0.1:42862/alifba2/product/crime-and-punishment/"
+  },
+  {
+   "time": 1797863000025,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/great-gatsby/",
+   "details": "http://127.0.0.1:42862/alifba2/product/great-gatsby/"
+  },
+  {
+   "time": 1797863000034,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/great-gatsby/",
+   "details": "http://127.0.0.1:42862/alifba2/product/great-gatsby/"
+  },
+  {
+   "time": 1797863000076,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/unusual-fairy/",
+   "details": "http://127.0.0.1:42862/alifba2/product/unusual-fairy/"
+  },
+  {
+   "time": 1797863000086,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/unusual-fairy/",
+   "details": "http://127.0.0.1:42862/alifba2/product/unusual-fairy/"
+  },
+  {
+   "time": 1797863000131,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/bullet-journal/",
+   "details": "http://127.0.0.1:42862/alifba2/product/bullet-journal/"
+  },
+  {
+   "time": 1797863000144,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/bullet-journal/",
+   "details": "http://127.0.0.1:42862/alifba2/product/bullet-journal/"
+  },
+  {
+   "time": 1797863000182,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/memo/",
+   "details": "http://127.0.0.1:42862/alifba2/product/memo/"
+  },
+  {
+   "time": 1797863000194,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/memo/",
+   "details": "http://127.0.0.1:42862/alifba2/product/memo/"
+  },
+  {
+   "time": 1797863000233,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/dress-a-doll/",
+   "details": "http://127.0.0.1:42862/alifba2/product/dress-a-doll/"
+  },
+  {
+   "time": 1797863000247,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/dress-a-doll/",
+   "details": "http://127.0.0.1:42862/alifba2/product/dress-a-doll/"
+  },
+  {
+   "time": 1797863000280,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/magnetic-life/",
+   "details": "http://127.0.0.1:42862/alifba2/product/magnetic-life/"
+  },
+  {
+   "time": 1797863000294,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/magnetic-life/",
+   "details": "http://127.0.0.1:42862/alifba2/product/magnetic-life/"
+  },
+  {
+   "time": 1797863000335,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/magnetic-home/",
+   "details": "http://127.0.0.1:42862/alifba2/product/magnetic-home/"
+  },
+  {
+   "time": 1797863000344,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/magnetic-home/",
+   "details": "http://127.0.0.1:42862/alifba2/product/magnetic-home/"
+  },
+  {
+   "time": 1797863000373,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/acrylic-white/",
+   "details": "http://127.0.0.1:42862/alifba2/product/acrylic-white/"
+  },
+  {
+   "time": 1797863000382,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/acrylic-white/",
+   "details": "http://127.0.0.1:42862/alifba2/product/acrylic-white/"
+  },
+  {
+   "time": 1797863000423,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/palette/",
+   "details": "http://127.0.0.1:42862/alifba2/product/palette/"
+  },
+  {
+   "time": 1797863000433,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/palette/",
+   "details": "http://127.0.0.1:42862/alifba2/product/palette/"
+  },
+  {
+   "time": 1797863000474,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/primer/",
+   "details": "http://127.0.0.1:42862/alifba2/product/primer/"
+  },
+  {
+   "time": 1797863000484,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/primer/",
+   "details": "http://127.0.0.1:42862/alifba2/product/primer/"
+  },
+  {
+   "time": 1797863000507,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/canvas/",
+   "details": "http://127.0.0.1:42862/alifba2/product/canvas/"
+  },
+  {
+   "time": 1797863000517,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/canvas/",
+   "details": "http://127.0.0.1:42862/alifba2/product/canvas/"
+  },
+  {
+   "time": 1797863000557,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/brush/",
+   "details": "http://127.0.0.1:42862/alifba2/product/brush/"
+  },
+  {
+   "time": 1797863000567,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/brush/",
+   "details": "http://127.0.0.1:42862/alifba2/product/brush/"
+  },
+  {
+   "time": 1797863000594,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/acrylic-pink/",
+   "details": "http://127.0.0.1:42862/alifba2/product/acrylic-pink/"
+  },
+  {
+   "time": 1797863000606,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/acrylic-pink/",
+   "details": "http://127.0.0.1:42862/alifba2/product/acrylic-pink/"
+  },
+  {
+   "time": 1797863000643,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/decorative-wax/",
+   "details": "http://127.0.0.1:42862/alifba2/product/decorative-wax/"
+  },
+  {
+   "time": 1797863000656,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/decorative-wax/",
+   "details": "http://127.0.0.1:42862/alifba2/product/decorative-wax/"
+  },
+  {
+   "time": 1797863000694,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/shadow-and-bone/",
+   "details": "http://127.0.0.1:42862/alifba2/product/shadow-and-bone/"
+  },
+  {
+   "time": 1797863000705,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/shadow-and-bone/",
+   "details": "http://127.0.0.1:42862/alifba2/product/shadow-and-bone/"
+  },
+  {
+   "time": 1797863000743,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/crooked-kingdom/",
+   "details": "http://127.0.0.1:42862/alifba2/product/crooked-kingdom/"
+  },
+  {
+   "time": 1797863000753,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/crooked-kingdom/",
+   "details": "http://127.0.0.1:42862/alifba2/product/crooked-kingdom/"
+  },
+  {
+   "time": 1797863000793,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/silent-patient/",
+   "details": "http://127.0.0.1:42862/alifba2/product/silent-patient/"
+  },
+  {
+   "time": 1797863000803,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/silent-patient/",
+   "details": "http://127.0.0.1:42862/alifba2/product/silent-patient/"
+  },
+  {
+   "time": 1797863000842,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/jane-eyre/",
+   "details": "http://127.0.0.1:42862/alifba2/product/jane-eyre/"
+  },
+  {
+   "time": 1797863000852,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/jane-eyre/",
+   "details": "http://127.0.0.1:42862/alifba2/product/jane-eyre/"
+  },
+  {
+   "time": 1797863000891,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/fabric-acrylic-silver/",
+   "details": "http://127.0.0.1:42862/alifba2/product/fabric-acrylic-silver/"
+  },
+  {
+   "time": 1797863000901,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/fabric-acrylic-silver/",
+   "details": "http://127.0.0.1:42862/alifba2/product/fabric-acrylic-silver/"
+  },
+  {
+   "time": 1797863000960,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/tabletop-easel/",
+   "details": "http://127.0.0.1:42862/alifba2/product/tabletop-easel/"
+  },
+  {
+   "time": 1797863000969,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/tabletop-easel/",
+   "details": "http://127.0.0.1:42862/alifba2/product/tabletop-easel/"
+  },
+  {
+   "time": 1797863001010,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/palette-knife/",
+   "details": "http://127.0.0.1:42862/alifba2/product/palette-knife/"
+  },
+  {
+   "time": 1797863001022,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/palette-knife/",
+   "details": "http://127.0.0.1:42862/alifba2/product/palette-knife/"
+  },
+  {
+   "time": 1797863001061,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/acrylic-palette/",
+   "details": "http://127.0.0.1:42862/alifba2/product/acrylic-palette/"
+  },
+  {
+   "time": 1797863001073,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/acrylic-palette/",
+   "details": "http://127.0.0.1:42862/alifba2/product/acrylic-palette/"
+  },
+  {
+   "time": 1797863001111,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863001121,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863001307,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/stores/"
+  },
+  {
+   "time": 1797863001374,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/about/",
+   "details": "http://127.0.0.1:42862/alifba2/about/"
+  },
+  {
+   "time": 1797863001726,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/stores/"
+  },
+  {
+   "time": 1797863002076,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/delivery/",
+   "details": "http://127.0.0.1:42862/alifba2/delivery/"
+  },
+  {
+   "time": 1797863002424,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/delivery/#returns",
+   "details": "http://127.0.0.1:42862/alifba2/delivery/#returns"
+  },
+  {
+   "time": 1797863002776,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/terms/",
+   "details": "http://127.0.0.1:42862/alifba2/terms/"
+  },
+  {
+   "time": 1797863003125,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/privacy/",
+   "details": "http://127.0.0.1:42862/alifba2/privacy/"
+  },
+  {
+   "time": 1797863003477,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/?topic=jobs",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/?topic=jobs"
+  },
+  {
+   "time": 1797863003825,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/?topic=wholesale",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/?topic=wholesale"
+  },
+  {
+   "time": 1797863004174,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/"
+  },
+  {
+   "time": 1797863004708,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/?topic=wholesale",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/?topic=wholesale"
+  },
+  {
+   "time": 1797863005226,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/?topic=jobs",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/?topic=jobs"
+  },
+  {
+   "time": 1797863005710,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows"
+  },
+  {
+   "time": 1797863005992,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows+zz",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows+zz"
+  },
+  {
+   "time": 1797863006275,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%91%D1%80%D0%B5%D0%BA%D0%BA%D0%B5%D1%80",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%91%D1%80%D0%B5%D0%BA%D0%BA%D0%B5%D1%80"
+  },
+  {
+   "time": 1797863006560,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%BA%D0%BB%D1%83%D0%B1",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%BA%D0%BB%D1%83%D0%B1"
+  },
+  {
+   "time": 1797863006844,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e"
+  },
+  {
+   "time": 1797863007144,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863007531,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863007546,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863007970,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863007980,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863008303,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863008316,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863008498,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/dagestanskiy-nindzya/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/dagestanskiy-nindzya/"
+  },
+  {
+   "time": 1797863008508,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/dagestanskiy-nindzya/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/dagestanskiy-nindzya/"
+  },
+  {
+   "time": 1797863008551,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/imam-shamil/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/imam-shamil/"
+  },
+  {
+   "time": 1797863008561,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/imam-shamil/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/imam-shamil/"
+  },
+  {
+   "time": 1797863008600,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797863008610,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797863008648,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/akvarelnaya-studiya/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/akvarelnaya-studiya/"
+  },
+  {
+   "time": 1797863008658,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/akvarelnaya-studiya/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/akvarelnaya-studiya/"
+  },
+  {
+   "time": 1797863008697,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797863008706,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797863008730,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/atomic-habits/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/atomic-habits/"
+  },
+  {
+   "time": 1797863008740,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/atomic-habits/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/atomic-habits/"
+  },
+  {
+   "time": 1797863008781,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/1984/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/1984/"
+  },
+  {
+   "time": 1797863008790,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/1984/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/1984/"
+  },
+  {
+   "time": 1797863008832,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/inside-a-killer/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/inside-a-killer/"
+  },
+  {
+   "time": 1797863008841,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/inside-a-killer/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/inside-a-killer/"
+  },
+  {
+   "time": 1797863008882,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/little-women/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/little-women/"
+  },
+  {
+   "time": 1797863008891,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/little-women/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/little-women/"
+  },
+  {
+   "time": 1797863008940,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/crime-and-punishment/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/crime-and-punishment/"
+  },
+  {
+   "time": 1797863008950,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/crime-and-punishment/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/crime-and-punishment/"
+  },
+  {
+   "time": 1797863008991,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/great-gatsby/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/great-gatsby/"
+  },
+  {
+   "time": 1797863009001,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/great-gatsby/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/great-gatsby/"
+  },
+  {
+   "time": 1797863009043,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/unusual-fairy/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/unusual-fairy/"
+  },
+  {
+   "time": 1797863009053,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/unusual-fairy/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/unusual-fairy/"
+  },
+  {
+   "time": 1797863009096,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/bullet-journal/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/bullet-journal/"
+  },
+  {
+   "time": 1797863009113,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/bullet-journal/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/bullet-journal/"
+  },
+  {
+   "time": 1797863009142,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/memo/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/memo/"
+  },
+  {
+   "time": 1797863009149,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/memo/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/memo/"
+  },
+  {
+   "time": 1797863009199,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/dress-a-doll/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/dress-a-doll/"
+  },
+  {
+   "time": 1797863009212,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/dress-a-doll/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/dress-a-doll/"
+  },
+  {
+   "time": 1797863009244,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/magnetic-life/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/magnetic-life/"
+  },
+  {
+   "time": 1797863009259,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/magnetic-life/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/magnetic-life/"
+  },
+  {
+   "time": 1797863009281,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/magnetic-home/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/magnetic-home/"
+  },
+  {
+   "time": 1797863009295,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/magnetic-home/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/magnetic-home/"
+  },
+  {
+   "time": 1797863009327,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/acrylic-white/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/acrylic-white/"
+  },
+  {
+   "time": 1797863009336,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/acrylic-white/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/acrylic-white/"
+  },
+  {
+   "time": 1797863009382,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/palette/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/palette/"
+  },
+  {
+   "time": 1797863009391,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/palette/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/palette/"
+  },
+  {
+   "time": 1797863009433,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/primer/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/primer/"
+  },
+  {
+   "time": 1797863009442,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/primer/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/primer/"
+  },
+  {
+   "time": 1797863009482,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/canvas/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/canvas/"
+  },
+  {
+   "time": 1797863009492,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/canvas/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/canvas/"
+  },
+  {
+   "time": 1797863009533,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/brush/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/brush/"
+  },
+  {
+   "time": 1797863009543,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/brush/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/brush/"
+  },
+  {
+   "time": 1797863009583,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/acrylic-pink/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/acrylic-pink/"
+  },
+  {
+   "time": 1797863009593,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/acrylic-pink/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/acrylic-pink/"
+  },
+  {
+   "time": 1797863009633,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/decorative-wax/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/decorative-wax/"
+  },
+  {
+   "time": 1797863009643,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/decorative-wax/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/decorative-wax/"
+  },
+  {
+   "time": 1797863009683,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/shadow-and-bone/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/shadow-and-bone/"
+  },
+  {
+   "time": 1797863009693,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/shadow-and-bone/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/shadow-and-bone/"
+  },
+  {
+   "time": 1797863009733,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/crooked-kingdom/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/crooked-kingdom/"
+  },
+  {
+   "time": 1797863009743,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/crooked-kingdom/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/crooked-kingdom/"
+  },
+  {
+   "time": 1797863009768,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/silent-patient/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/silent-patient/"
+  },
+  {
+   "time": 1797863009778,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/silent-patient/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/silent-patient/"
+  },
+  {
+   "time": 1797863009818,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/jane-eyre/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/jane-eyre/"
+  },
+  {
+   "time": 1797863009827,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/jane-eyre/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/jane-eyre/"
+  },
+  {
+   "time": 1797863009868,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/fabric-acrylic-silver/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/fabric-acrylic-silver/"
+  },
+  {
+   "time": 1797863009877,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/fabric-acrylic-silver/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/fabric-acrylic-silver/"
+  },
+  {
+   "time": 1797863009919,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/tabletop-easel/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/tabletop-easel/"
+  },
+  {
+   "time": 1797863009929,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/tabletop-easel/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/tabletop-easel/"
+  },
+  {
+   "time": 1797863009967,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/palette-knife/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/palette-knife/"
+  },
+  {
+   "time": 1797863009977,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/palette-knife/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/palette-knife/"
+  },
+  {
+   "time": 1797863010023,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/acrylic-palette/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/acrylic-palette/"
+  },
+  {
+   "time": 1797863010030,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/acrylic-palette/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/acrylic-palette/"
+  },
+  {
+   "time": 1797863010057,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863010066,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863010240,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/en/stores/"
+  },
+  {
+   "time": 1797863010311,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/about/",
+   "details": "http://127.0.0.1:42862/alifba2/en/about/"
+  },
+  {
+   "time": 1797863010658,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/en/stores/"
+  },
+  {
+   "time": 1797863011008,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/delivery/",
+   "details": "http://127.0.0.1:42862/alifba2/en/delivery/"
+  },
+  {
+   "time": 1797863011358,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/delivery/#returns",
+   "details": "http://127.0.0.1:42862/alifba2/en/delivery/#returns"
+  },
+  {
+   "time": 1797863011708,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/terms/",
+   "details": "http://127.0.0.1:42862/alifba2/en/terms/"
+  },
+  {
+   "time": 1797863012057,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/privacy/",
+   "details": "http://127.0.0.1:42862/alifba2/en/privacy/"
+  },
+  {
+   "time": 1797863012409,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=jobs",
+   "details": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=jobs"
+  },
+  {
+   "time": 1797863012759,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=wholesale",
+   "details": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=wholesale"
+  },
+  {
+   "time": 1797863013106,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/en/contacts/"
+  },
+  {
+   "time": 1797863013657,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=wholesale",
+   "details": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=wholesale"
+  },
+  {
+   "time": 1797863014174,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=jobs",
+   "details": "http://127.0.0.1:42862/alifba2/en/contacts/?topic=jobs"
+  },
+  {
+   "time": 1797863014624,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows"
+  },
+  {
+   "time": 1797863014891,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows+zz",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%A8%D0%95%D0%A1%D0%A2%D0%81%D0%A0%D0%9A%D0%90+Crows+zz"
+  },
+  {
+   "time": 1797863015163,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%91%D1%80%D0%B5%D0%BA%D0%BA%D0%B5%D1%80",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%91%D1%80%D0%B5%D0%BA%D0%BA%D0%B5%D1%80"
+  },
+  {
+   "time": 1797863015444,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%BA%D0%BB%D1%83%D0%B1",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%BA%D0%BB%D1%83%D0%B1"
+  },
+  {
+   "time": 1797863015729,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e"
+  },
+  {
+   "time": 1797863016028,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863016415,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863016432,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863016857,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863016876,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797863017216,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/",
+   "details": "http://127.0.0.1:42862/alifba2/search/"
+  },
+  {
+   "time": 1797863017236,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/",
+   "details": "http://127.0.0.1:42862/alifba2/search/"
+  },
+  {
+   "time": 1797863017390,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=zxy999",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=zxy999"
+  },
+  {
+   "time": 1797863017681,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/#products",
+   "details": "http://127.0.0.1:42862/alifba2/#products"
+  },
+  {
+   "time": 1797863018095,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/#products",
+   "details": "http://127.0.0.1:42862/alifba2/en/#products"
+  },
+  {
+   "time": 1797863018108,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/#products",
+   "details": "http://127.0.0.1:42862/alifba2/en/#products"
+  },
+  {
+   "time": 1797863019165,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/catalog/",
+   "details": "http://127.0.0.1:42862/alifba2/catalog/"
+  },
+  {
+   "time": 1797863019180,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/catalog/",
+   "details": "http://127.0.0.1:42862/alifba2/catalog/"
+  },
+  {
+   "time": 1797863019183,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/#products",
+   "details": "http://127.0.0.1:42862/alifba2/#products"
+  },
+  {
+   "time": 1797863020100,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/catalog/books/",
+   "details": "http://127.0.0.1:42862/alifba2/en/catalog/books/"
+  },
+  {
+   "time": 1797863020121,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/catalog/books/",
+   "details": "http://127.0.0.1:42862/alifba2/en/catalog/books/"
+  },
+  {
+   "time": 1797863020124,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/#products",
+   "details": "http://127.0.0.1:42862/alifba2/en/#products"
+  },
+  {
+   "time": 1797863021036,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/catalog/books/?q=e&page=2",
+   "details": "http://127.0.0.1:42862/alifba2/catalog/books/?q=e&page=2"
+  },
+  {
+   "time": 1797863021057,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/catalog/books/?q=e&page=2",
+   "details": "http://127.0.0.1:42862/alifba2/catalog/books/?q=e&page=2"
+  },
+  {
+   "time": 1797863021065,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e&page=2"
+  },
+  {
+   "time": 1797863021970,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/catalog/?q=e&page=2",
+   "details": "http://127.0.0.1:42862/alifba2/en/catalog/?q=e&page=2"
+  },
+  {
+   "time": 1797863021984,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/catalog/?q=e&page=2",
+   "details": "http://127.0.0.1:42862/alifba2/en/catalog/?q=e&page=2"
+  },
+  {
+   "time": 1797863021992,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e&page=2"
+  },
+  {
+   "time": 1797863022885,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863022900,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863023057,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+   "time": 1797863023168,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+   "time": 1797863023181,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+ ]
+}

@@ -1,0 +1,615 @@
+{
+ "mode": "verify",
+ "engineName": "webkit",
+ "browser": "27.2",
+ "base": "http://127.0.0.1:42861/alifba2",
+ "completed": true,
+ "ok": false,
+ "errors": [
+  "/127.0.0.1:42861/alifba2/en/search/?q=e due to access control checks.",
+  "/127.0.0.1:42861/alifba2/en/search/ due to access control checks.",
+  "/127.0.0.1:42861/alifba2/en/cart/__next.!KGVuKQ.en.cart.__PAGE__.txt?_rsc=Q5HXhIAlfe16DgYa due to access control checks."
+ ],
+ "checks": [
+  {
+   "test": "S-06",
+   "rule": "escape 1366",
+   "ok": true,
+   "observed": [
+    true,
+    [
+     "BODY",
+     "",
+     "ПРОДАЖИ\nЗаказы\nПокупатели",
+     "3px none rgb(36, 36, 48)"
+    ],
+    [
+     "BODY",
+     "",
+     "ПРОДАЖИ\nЗаказы\nПокупатели",
+     "3px none rgb(36, 36, 48)"
+    ]
+   ]
+  },
+  {
+   "test": "S-05",
+   "rule": "alert 1366",
+   "ok": true,
+   "observed": {
+    "notices": [
+     "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/."
+    ],
+    "saveButton": {
+     "x": 292.96875,
+     "y": 657,
+     "w": 105.796875,
+     "h": 41,
+     "visible": true,
+     "owner": "BUTTON",
+     "clickable": true
+    },
+    "alertVisible": false,
+    "dimensions": {
+     "delta": 0,
+     "spill": [],
+     "small": [
+      [
+       "← Товары и остатки",
+       142,
+       21
+      ],
+      [
+       "№1004",
+       46,
+       18
+      ]
+     ],
+     "demo": [
+      "123456"
+     ],
+     "lang": "ru",
+     "title": "Товары и остатки · Менеджер · Alifba",
+     "h1": "Редактировать товар"
+    }
+   }
+  },
+  {
+   "test": "S-05",
+   "rule": "recovery 1366",
+   "ok": true,
+   "observed": {
+    "remaining": [
+     [
+      "DIV",
+      "__next-route-announcer__",
+      "",
+      ""
+     ]
+    ],
+    "success": "Изменения сохранены"
+   }
+  },
+  {
+   "test": "S-06",
+   "rule": "escape 375",
+   "ok": true,
+   "observed": [
+    true,
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ],
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ]
+   ]
+  },
+  {
+   "test": "S-05",
+   "rule": "alert 375",
+   "ok": true,
+   "observed": {
+    "notices": [
+     "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/."
+    ],
+    "saveButton": {
+     "x": 14,
+     "y": 657,
+     "w": 179.234375,
+     "h": 41,
+     "visible": true,
+     "owner": "BUTTON",
+     "clickable": true
+    },
+    "alertVisible": false,
+    "dimensions": {
+     "delta": 0,
+     "spill": [],
+     "small": [
+      [
+       "← Товары и остатки",
+       142,
+       21
+      ],
+      [
+       "№1004",
+       46,
+       18
+      ]
+     ],
+     "demo": [
+      "123456"
+     ],
+     "lang": "ru",
+     "title": "Товары и остатки · Менеджер · Alifba",
+     "h1": "Редактировать товар"
+    }
+   }
+  },
+  {
+   "test": "S-05",
+   "rule": "recovery 375",
+   "ok": true,
+   "observed": {
+    "remaining": [
+     [
+      "DIV",
+      "__next-route-announcer__",
+      "",
+      ""
+     ]
+    ],
+    "success": "Изменения сохранены"
+   }
+  },
+  {
+   "test": "S-06",
+   "rule": "escape 320",
+   "ok": true,
+   "observed": [
+    true,
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ],
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ]
+   ]
+  },
+  {
+   "test": "S-05",
+   "rule": "alert 320",
+   "ok": true,
+   "observed": {
+    "notices": [
+     "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/."
+    ],
+    "saveButton": {
+     "x": 14,
+     "y": 657,
+     "w": 151.734375,
+     "h": 41,
+     "visible": true,
+     "owner": "BUTTON",
+     "clickable": true
+    },
+    "alertVisible": false,
+    "dimensions": {
+     "delta": 0,
+     "spill": [],
+     "small": [
+      [
+       "← Товары и остатки",
+       142,
+       21
+      ],
+      [
+       "№1004",
+       46,
+       18
+      ]
+     ],
+     "demo": [
+      "123456"
+     ],
+     "lang": "ru",
+     "title": "Товары и остатки · Менеджер · Alifba",
+     "h1": "Редактировать товар"
+    }
+   }
+  },
+  {
+   "test": "S-05",
+   "rule": "recovery 320",
+   "ok": true,
+   "observed": {
+    "remaining": [
+     [
+      "DIV",
+      "__next-route-announcer__",
+      "",
+      ""
+     ]
+    ],
+    "success": "Изменения сохранены"
+   }
+  },
+  {
+   "test": "S-02",
+   "rule": "/delivery/ returns",
+   "ok": true,
+   "observed": [
+    "http://127.0.0.1:42861/alifba2/en/delivery/#returns",
+    {
+     "x": 17,
+     "y": 21.625,
+     "width": 341,
+     "height": 268.3125
+    }
+   ]
+  },
+  {
+   "test": "S-02",
+   "rule": "/en/delivery/ returns",
+   "ok": true,
+   "observed": [
+    "http://127.0.0.1:42861/alifba2/delivery/#returns",
+    {
+     "x": 17,
+     "y": 21.625,
+     "width": 341,
+     "height": 292.3125
+    }
+   ]
+  },
+  {
+   "test": "S-02",
+   "rule": " page 2",
+   "ok": true,
+   "observed": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "test": "S-02",
+   "rule": "/en page 2",
+   "ok": true,
+   "observed": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results"
+  }
+ ],
+ "events": [
+  {
+   "time": 1797862063836,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": "http://127.0.0.1:42861/alifba2/login/"
+  },
+  {
+   "time": 1797862063926,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": "http://127.0.0.1:42861/alifba2/login/"
+  },
+  {
+   "time": 1797862064361,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/login/",
+   "details": [
+    "HEAD",
+    "http://127.0.0.1:42861/alifba2/admin/",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862064364,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/",
+   "details": "http://127.0.0.1:42861/alifba2/admin/"
+  },
+  {
+   "time": 1797862064381,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/",
+   "details": "http://127.0.0.1:42861/alifba2/admin/"
+  },
+  {
+   "time": 1797862064493,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862064989,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products/inside-a-killer",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products/inside-a-killer"
+  },
+  {
+   "time": 1797862065340,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862065381,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862065392,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862065888,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products/inside-a-killer",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products/inside-a-killer"
+  },
+  {
+   "time": 1797862066181,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862066241,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862066251,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862066738,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products/inside-a-killer",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products/inside-a-killer"
+  },
+  {
+   "time": 1797862067031,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42861/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862067089,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/delivery/",
+   "details": "http://127.0.0.1:42861/alifba2/delivery/"
+  },
+  {
+   "time": 1797862067174,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/delivery/",
+   "details": "http://127.0.0.1:42861/alifba2/delivery/"
+  },
+  {
+   "time": 1797862067333,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/delivery/#returns",
+   "details": "http://127.0.0.1:42861/alifba2/delivery/#returns"
+  },
+  {
+   "time": 1797862067954,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/delivery/#returns",
+   "details": "http://127.0.0.1:42861/alifba2/en/delivery/#returns"
+  },
+  {
+   "time": 1797862067970,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/delivery/#returns",
+   "details": "http://127.0.0.1:42861/alifba2/en/delivery/#returns"
+  },
+  {
+   "time": 1797862068474,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/delivery/",
+   "details": "http://127.0.0.1:42861/alifba2/en/delivery/"
+  },
+  {
+   "time": 1797862068491,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/delivery/",
+   "details": "http://127.0.0.1:42861/alifba2/en/delivery/"
+  },
+  {
+   "time": 1797862068657,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/delivery/#returns",
+   "details": "http://127.0.0.1:42861/alifba2/en/delivery/#returns"
+  },
+  {
+   "time": 1797862069280,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/delivery/#returns",
+   "details": "http://127.0.0.1:42861/alifba2/delivery/#returns"
+  },
+  {
+   "time": 1797862069297,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/delivery/#returns",
+   "details": "http://127.0.0.1:42861/alifba2/delivery/#returns"
+  },
+  {
+   "time": 1797862069795,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/search/?q=e",
+   "details": "http://127.0.0.1:42861/alifba2/search/?q=e"
+  },
+  {
+   "time": 1797862069809,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/search/?q=e",
+   "details": "http://127.0.0.1:42861/alifba2/search/?q=e"
+  },
+  {
+   "time": 1797862069986,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797862070026,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797862070037,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797862070071,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/en/login/__next.!KGVuKQ.en.login.__PAGE__.txt?_rsc=RKpMWQJibTrQEa4T",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862070071,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/en/contacts/__next._tree.txt?topic=wholesale&_rsc=xNDzROO1XMFtrW35",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862070071,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/en/contacts/__next._tree.txt?_rsc=xNDzROO1XMFtrW35",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862070071,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": [
+    "GET",
+    "http://127.0.0.1:42861/alifba2/en/__next.!KGVuKQ.en.__PAGE__.txt?_rsc=yGr7ssVtX7XTiEhr",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862070072,
+   "kind": "pageerror",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": [
+    "Fetch API cannot load http",
+    "/127.0.0.1:42861/alifba2/en/search/?q=e due to access control checks.",
+    "Fetch API cannot load http://127.0.0.1:42861/alifba2/en/search/?q=e due to access control checks.\n    at ey (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:2:22653)\n    at unknown (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:2:48080)\n    at unknown (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:2:51738)\n    at w (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:2:52208)"
+   ]
+  },
+  {
+   "time": 1797862070072,
+   "kind": "pageerror",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": [
+    "Fetch API cannot load http",
+    "/127.0.0.1:42861/alifba2/en/search/ due to access control checks.",
+    "Fetch API cannot load http://127.0.0.1:42861/alifba2/en/search/ due to access control checks.\n    at ey (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:2:22653)\n    at unknown (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:2:52074)\n    at w (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:2:52208)"
+   ]
+  },
+  {
+   "time": 1797862070072,
+   "kind": "pageerror",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": [
+    "Fetch API cannot load http",
+    "/127.0.0.1:42861/alifba2/en/cart/__next.!KGVuKQ.en.cart.__PAGE__.txt?_rsc=Q5HXhIAlfe16DgYa due to access control checks.",
+    "Fetch API cannot load http://127.0.0.1:42861/alifba2/en/cart/__next.!KGVuKQ.en.cart.__PAGE__.txt?_rsc=Q5HXhIAlfe16DgYa due to access control checks.\n    at w (http://127.0.0.1:42861/alifba2/_next/static/chunks/1omgnmq8sbi_3.js:1:43338)"
+   ]
+  },
+  {
+   "time": 1797862070075,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/contacts/",
+   "details": "http://127.0.0.1:42861/alifba2/contacts/"
+  },
+  {
+   "time": 1797862070087,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/contacts/",
+   "details": "http://127.0.0.1:42861/alifba2/contacts/"
+  },
+  {
+   "time": 1797862070361,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e",
+   "details": "http://127.0.0.1:42861/alifba2/en/search/?q=e"
+  },
+  {
+   "time": 1797862070376,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e",
+   "details": "http://127.0.0.1:42861/alifba2/en/search/?q=e"
+  },
+  {
+   "time": 1797862070544,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797862070577,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797862070589,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results",
+   "details": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results"
+  },
+  {
+   "time": 1797862070619,
+   "kind": "requestfailed",
+   "page": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results",
+   "details": [
+    "HEAD",
+    "http://127.0.0.1:42861/alifba2/search/",
+    "cancelled"
+   ]
+  },
+  {
+   "time": 1797862070621,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/contacts/",
+   "details": "http://127.0.0.1:42861/alifba2/en/contacts/"
+  },
+  {
+   "time": 1797862070632,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42861/alifba2/en/contacts/",
+   "details": "http://127.0.0.1:42861/alifba2/en/contacts/"
+  }
+ ]
+}

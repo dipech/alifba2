@@ -1,0 +1,82 @@
+
+> alifba@0.1.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ Данные при первом запуске и проверка прав (3.090292ms)
+✔ Гостевой заказ создаётся один раз, недоступные позиции остаются, сумма фиксируется (12.999166ms)
+✔ Последняя единица, повтор и освобождение резерва без увеличения остатка (0.684542ms)
+✔ Продолжение платежа, позднее подтверждение и защита от дублей (0.862583ms)
+✔ Отказ в оплате и истечение срока (0.459916ms)
+✔ Отмена во время оплаты блокирует отправку и даёт одно поручение (0.579208ms)
+✔ Самовывоз без онлайн-оплаты с хранением после седьмого дня (0.416833ms)
+✔ Частичный возврат, проверка товара и независимая сверка чека (0.633708ms)
+✔ Скрытие связанной новости, фотографии и тариф (0.862958ms)
+✔ Сверка незавершённой оплаты отличает закрытую вкладку от списания (0.848375ms)
+✔ Отказ в пути и доставка без вручения не увеличивают склад (0.4355ms)
+✖ После отмены подтверждение из старой вкладки не создаёт и не оплачивает попытку (1.484334ms)
+✖ Самовывоз при нехватке не объявляется готовым, после сверки возможна одна выдача (0.384458ms)
+✖ Зарубежный адрес не создаёт заказ, резерв и аккаунт у обоих перевозчиков (0.344375ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 11
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 413.6565
+
+✖ failing tests:
+
+test at tests/shop.test.ts:2:16345
+✖ После отмены подтверждение из старой вкладки не создаёт и не оплачивает попытку (1.484334ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (/Users/dipech/Projects/alifba2/tests/shop.test.ts:272:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at tests/shop.test.ts:2:17852
+✖ Самовывоз при нехватке не объявляется готовым, после сверки возможна одна выдача (0.384458ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (/Users/dipech/Projects/alifba2/tests/shop.test.ts:295:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at tests/shop.test.ts:2:19153
+✖ Зарубежный адрес не создаёт заказ, резерв и аккаунт у обоих перевозчиков (0.344375ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (/Users/dipech/Projects/alifba2/tests/shop.test.ts:316:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

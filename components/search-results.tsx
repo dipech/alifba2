@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { ProductCard, EventCard } from './cards';
-import { products, events } from '../lib/shop';
+import { useStore } from './store';
 import { useLocale } from './locale';
 
 const pageSize = 20;
@@ -12,15 +12,17 @@ function normalize(value: string) {
 }
 
 export function SearchResults() {
-  const { t, href } = useLocale();
+  const { t, href, locale } = useLocale();
+  const { ready, db: { products, events } } = useStore();
   const params = useSearchParams();
+  if (!ready) return <p role="status">{locale === 'ru' ? 'Загрузка…' : 'Loading…'}</p>;
   const query = (params.get('q') ?? '').trim().slice(0, 120);
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   if (!terms.length) return <p>{t('Введите название товара или заголовок события.')}</p>;
 
   const matches = (ru: string, en: string) => terms.every(term => normalize(ru + ' ' + en).includes(term));
-  const results = products.filter(product => matches(product.name, product.en.name));
-  const eventResults = events.filter(event => matches(event.name, event.en.name));
+  const results = products.filter(product => !product.hidden && matches(product.name, product.en.name));
+  const eventResults = events.filter(event => !event.hidden && matches(event.name, event.en.name));
   const pageCount = Math.ceil(results.length / pageSize);
   const requestedPage = params.get('page') ?? '';
   const page = /^[1-9]\d*$/.test(requestedPage)

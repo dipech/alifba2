@@ -1,0 +1,18 @@
+HEAD https://ozon.ru/s/alifba
+curl: (47) Maximum (5) redirects followed
+307 https://ozon.ru/s/alifba?__rr=5
+HEAD https://t.me/alifba_ru
+200 https://t.me/alifba_ru
+HEAD https://vk.com/alifba_ru
+418 https://vk.com/alifba_ru
+HEAD https://vm.tiktok.com/qSTAPY
+200 https://www.tiktok.com/?_r=1
+GET https://ozon.ru/s/alifba
+curl: (47) Maximum (5) redirects followed
+307 https://ozon.ru/s/alifba?__rr=5
+GET https://t.me/alifba_ru
+200 https://t.me/alifba_ru
+GET https://vk.com/alifba_ru
+200 https://vk.com/alifba_ru
+GET https://vm.tiktok.com/qSTAPY
+200 https://www.tiktok.com/explore?_r=1

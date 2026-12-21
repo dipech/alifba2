@@ -1,0 +1,26 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   '/127.0.0.1:42861/alifba2/admin/__next._tree.txt?_rsc=_H_fFy2_Q06N8BA7 due to access control checks.'
++ ]
+- []
+
+    at file:///Users/dipech/Projects/alifba2/documents/qa-audit/tests/login-webkit.mjs:21:12
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    '/127.0.0.1:42861/alifba2/admin/__next._tree.txt?_rsc=_H_fFy2_Q06N8BA7 due to access control checks.'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.21.0

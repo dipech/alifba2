@@ -1,0 +1,1023 @@
+{
+ "mode": "edge",
+ "engineName": "chrome",
+ "browser": "159.0.8154.108",
+ "base": "http://127.0.0.1:42862/alifba2",
+ "completed": true,
+ "ok": true,
+ "errors": [],
+ "checks": [
+  {
+   "test": "S-03",
+   "rule": "ru/product/six-of-crows/ before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Товар | Alifba",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "ru/product/six-of-crows/ loaded",
+   "ok": true,
+   "observed": [
+    "Страница не найдена | Alifba",
+    0,
+    "Страница не найдена\n\nПопробуйте найти товар или вернитесь на главную.\n\nНа главную"
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "ru/events/chitatelskiy-klub/ before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Событие | Alifba",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "ru/events/chitatelskiy-klub/ loaded",
+   "ok": true,
+   "observed": [
+    "Страница не найдена | Alifba",
+    0,
+    "Страница не найдена\n\nПопробуйте найти товар или вернитесь на главную.\n\nНа главную"
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "ru/ before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Alifba — книги, канцтовары и игрушки",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "ru/ loaded",
+   "ok": true,
+   "observed": [
+    "Alifba — книги, канцтовары и игрушки",
+    27,
+    "30 000 наименований постоянного ассортимента\n\nВсё для любимых занятий\n\nКниги, канцтовары, игрушки, творчество и хобби\n\nТовары\nАтомные привычки. Как пр"
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "ru/search/?q=Six before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Поиск | Alifba",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "ru/search/?q=Six loaded",
+   "ok": true,
+   "observed": [
+    "Поиск | Alifba",
+    0,
+    "Главная\n/\nПоиск\nПоиск\n\nПо запросу «Six» · Найдено: 0\n\nНичего не найдено\n\nПопробуйте другое название.\n\nПерейти к товарам"
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/product/six-of-crows/ before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Product | Alifba",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/product/six-of-crows/ loaded",
+   "ok": true,
+   "observed": [
+    "Page not found | Alifba",
+    0,
+    "Page not found\n\nTry searching for a product or return to the home page.\n\nHome"
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/events/chitatelskiy-klub/ before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Event | Alifba",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/events/chitatelskiy-klub/ loaded",
+   "ok": true,
+   "observed": [
+    "Page not found | Alifba",
+    0,
+    "Page not found\n\nTry searching for a product or return to the home page.\n\nHome"
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/ before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Alifba — books, stationery and toys",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/ loaded",
+   "ok": true,
+   "observed": [
+    "Alifba — books, stationery and toys",
+    27,
+    "30,000 items in our regular range\n\nFor everything you love doing\n\nBooks, stationery, toys, arts and hobbies\n\nProducts\nAtomic Habits. An Easy & Proven "
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/search/?q=Six before JS",
+   "ok": true,
+   "observed": [
+    10,
+    "Search | Alifba",
+    0
+   ]
+  },
+  {
+   "test": "S-03",
+   "rule": "en/search/?q=Six loaded",
+   "ok": true,
+   "observed": [
+    "Search | Alifba",
+    0,
+    "Home\n/\nSearch\nSearch\n\nResults for «Six» · Found: 0\n\nNo results found\n\nTry a different name.\n\nBrowse products"
+   ]
+  },
+  {
+   "test": "S-T08",
+   "rule": " preview",
+   "ok": true,
+   "observed": 2
+  },
+  {
+   "test": "S-T09",
+   "rule": " sold out",
+   "ok": true,
+   "observed": "Нет в наличии\nКупить на Ozon"
+  },
+  {
+   "test": "S-T12",
+   "rule": " Ozon",
+   "ok": true,
+   "observed": "https://www.ozon.ru/product/123456/"
+  },
+  {
+   "test": "S-T08",
+   "rule": "/en preview",
+   "ok": true,
+   "observed": 2
+  },
+  {
+   "test": "S-T09",
+   "rule": "/en sold out",
+   "ok": true,
+   "observed": "Out of stock\nBuy on Ozon"
+  },
+  {
+   "test": "S-T12",
+   "rule": "/en Ozon",
+   "ok": true,
+   "observed": "https://www.ozon.ru/product/123456/"
+  },
+  {
+   "test": "S-04",
+   "rule": " search 320",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": " search 375",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 16.734375,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": " search 390",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 24.234375,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": " search 768",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 42.390625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": " search 1024",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 45.890625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": " search 1366",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 107.890625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": " search 1920",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 107.890625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "/en search 320",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "/en search 375",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "/en search 390",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "/en search 768",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 16,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "/en search 1024",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 16,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "/en search 1366",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 73.6875,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "/en search 1920",
+   "ok": true,
+   "observed": {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 73.6875,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en cart 320",
+   "ok": true,
+   "observed": {
+    "lang": "en",
+    "w": 320,
+    "before": 1,
+    "after": 2,
+    "centre": {
+     "x": 144,
+     "y": 642.5,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "RUB 1,999,999,999.98",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en cart 375",
+   "ok": true,
+   "observed": {
+    "lang": "en",
+    "w": 375,
+    "before": 2,
+    "after": 3,
+    "centre": {
+     "x": 144,
+     "y": 594.5,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "RUB 2,999,999,999.97",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en cart 390",
+   "ok": true,
+   "observed": {
+    "lang": "en",
+    "w": 390,
+    "before": 3,
+    "after": 4,
+    "centre": {
+     "x": 144,
+     "y": 570.5,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "RUB 3,999,999,999.96",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en cart 768",
+   "ok": true,
+   "observed": {
+    "lang": "en",
+    "w": 768,
+    "before": 4,
+    "after": 5,
+    "centre": {
+     "x": 212.75,
+     "y": 346.875,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "RUB 4,999,999,999.95",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en cart 1024",
+   "ok": true,
+   "observed": {
+    "lang": "en",
+    "w": 1024,
+    "before": 5,
+    "after": 6,
+    "centre": {
+     "x": 406.859375,
+     "y": 346.453125,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "RUB 5,999,999,999.94",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en cart 1366",
+   "ok": true,
+   "observed": {
+    "lang": "en",
+    "w": 1366,
+    "before": 6,
+    "after": 7,
+    "centre": {
+     "x": 619.359375,
+     "y": 346.046875,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "RUB 6,999,999,999.93",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en cart 1920",
+   "ok": true,
+   "observed": {
+    "lang": "en",
+    "w": 1920,
+    "before": 7,
+    "after": 8,
+    "centre": {
+     "x": 896.71875,
+     "y": 346.046875,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "RUB 7,999,999,999.92",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "en keyboard",
+   "ok": true,
+   "observed": [
+    8,
+    9
+   ]
+  },
+  {
+   "test": "S-04",
+   "rule": "ru cart 320",
+   "ok": true,
+   "observed": {
+    "lang": "ru",
+    "w": 320,
+    "before": 9,
+    "after": 10,
+    "centre": {
+     "x": 144,
+     "y": 642.5,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "9 999 999 999,9 ₽",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "ru cart 375",
+   "ok": true,
+   "observed": {
+    "lang": "ru",
+    "w": 375,
+    "before": 10,
+    "after": 11,
+    "centre": {
+     "x": 144,
+     "y": 594.5,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "10 999 999 999,89 ₽",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "ru cart 390",
+   "ok": true,
+   "observed": {
+    "lang": "ru",
+    "w": 390,
+    "before": 11,
+    "after": 12,
+    "centre": {
+     "x": 144,
+     "y": 570.5,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "11 999 999 999,88 ₽",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "ru cart 768",
+   "ok": true,
+   "observed": {
+    "lang": "ru",
+    "w": 768,
+    "before": 12,
+    "after": 13,
+    "centre": {
+     "x": 224.96875,
+     "y": 346.625,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "12 999 999 999,87 ₽",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "ru cart 1024",
+   "ok": true,
+   "observed": {
+    "lang": "ru",
+    "w": 1024,
+    "before": 13,
+    "after": 14,
+    "centre": {
+     "x": 420.15625,
+     "y": 346.453125,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "13 999 999 999,86 ₽",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "ru cart 1366",
+   "ok": true,
+   "observed": {
+    "lang": "ru",
+    "w": 1366,
+    "before": 14,
+    "after": 15,
+    "centre": {
+     "x": 630.703125,
+     "y": 346.046875,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "14 999 999 999,85 ₽",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "ru cart 1920",
+   "ok": true,
+   "observed": {
+    "lang": "ru",
+    "w": 1920,
+    "before": 15,
+    "after": 16,
+    "centre": {
+     "x": 907.484375,
+     "y": 346.046875,
+     "w": 34,
+     "h": 38,
+     "visible": true,
+     "owner": "path",
+     "clickable": true
+    },
+    "price": "15 999 999 999,84 ₽",
+    "delta": 0
+   }
+  },
+  {
+   "test": "S-04",
+   "rule": "ru keyboard",
+   "ok": true,
+   "observed": [
+    16,
+    17
+   ]
+  },
+  {
+   "test": "S-T36",
+   "rule": "admin order",
+   "ok": true,
+   "observed": "К списку заказов\nЗаказ № 1025\nНовый\n21 дек. 2026 г., 16:24 · RU\nДоставка\nВ резерве\nПочта России\n\nКазань, ул. Садовая, д. 4, РРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРР"
+  }
+ ],
+ "events": [
+  {
+   "time": 1797863024043,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797863024101,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797863024614,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/",
+   "details": "http://127.0.0.1:42862/alifba2/admin/"
+  },
+  {
+   "time": 1797863024634,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/",
+   "details": "http://127.0.0.1:42862/alifba2/admin/"
+  },
+  {
+   "time": 1797863025633,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#products"
+  },
+  {
+   "time": 1797863025909,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#events",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#events"
+  },
+  {
+   "time": 1797863026187,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797863027985,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797863028490,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797863030263,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797863030773,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863032546,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863033080,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=Six",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=Six"
+  },
+  {
+   "time": 1797863034850,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=Six",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=Six"
+  },
+  {
+   "time": 1797863035323,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797863037087,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797863037591,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797863039362,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797863039871,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863041643,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863042181,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=Six",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=Six"
+  },
+  {
+   "time": 1797863043954,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=Six",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=Six"
+  },
+  {
+   "time": 1797863044415,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#products"
+  },
+  {
+   "time": 1797863044580,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#products/new",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#products/new"
+  },
+  {
+   "time": 1797863044898,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#products"
+  },
+  {
+   "time": 1797863044922,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863044938,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863045101,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863045115,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863045276,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/?slug=af7cfdcd-031e-4495-9f4a-43054ab6232b",
+   "details": "http://127.0.0.1:42862/alifba2/product/?slug=af7cfdcd-031e-4495-9f4a-43054ab6232b"
+  },
+  {
+   "time": 1797863045349,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863045358,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797863045508,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863045519,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863045689,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/?slug=af7cfdcd-031e-4495-9f4a-43054ab6232b",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/?slug=af7cfdcd-031e-4495-9f4a-43054ab6232b"
+  },
+  {
+   "time": 1797863045873,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863045885,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863046619,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863046633,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=%D0%96%D0%96%D0%96"
+  },
+  {
+   "time": 1797863047561,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/en/cart/"
+  },
+  {
+   "time": 1797863049616,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/cart/"
+  },
+  {
+   "time": 1797863049631,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/cart/"
+  },
+  {
+   "time": 1797863051810,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/checkout/",
+   "details": "http://127.0.0.1:42862/alifba2/checkout/"
+  },
+  {
+   "time": 1797863051826,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/checkout/",
+   "details": "http://127.0.0.1:42862/alifba2/checkout/"
+  },
+  {
+   "time": 1797863053078,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/payment/?order=1025",
+   "details": "http://127.0.0.1:42862/alifba2/payment/?order=1025"
+  },
+  {
+   "time": 1797863053651,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#orders/1025",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#orders/1025"
+  },
+  {
+   "time": 1797863053833,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/"
+  },
+  {
+   "time": 1797863053845,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/"
+  },
+  {
+   "time": 1797863054690,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797863054703,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  }
+ ]
+}

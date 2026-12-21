@@ -1,0 +1,13 @@
+2026-12-21. Запросы публичных URL без авторизации и cookies. curl -sS -LI --max-time 10 --max-redirs 5 -o /dev/null -w "%{http_code} %{url_effective}\n" URL
+Ozon 307 https://ozon.ru/s/alifba?__rr=5 (достигнут лимит 5 редиректов)
+Telegram 200 https://t.me/alifba_ru
+VK 418 https://vk.com/alifba_ru
+TikTok 200 https://www.tiktok.com/?_r=1
+
+Контроль GET вместо HEAD. curl -sS -L --user-agent 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36' --max-time 10 --max-redirs 5 -o /dev/null -w "%{http_code} %{url_effective}\n" URL
+Ozon 307 https://ozon.ru/s/alifba?__rr=5 (достигнут лимит 5 редиректов)
+Telegram 200 https://t.me/alifba_ru
+VK 200 https://vk.com/alifba_ru
+TikTok 200 https://www.tiktok.com/?_r=1
+
+Входные адреса как в §6 стр. 204–210. Проверена маршрутизация HTTP, не принадлежность магазину и не вход через приложения. Возможны ограничения по сети, клиенту и региону.

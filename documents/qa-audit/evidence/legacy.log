@@ -1,0 +1,7 @@
+PASS O-04 1003 fail failed 3cbd68e9-0321-4b8f-b419-d2b15c34eed6
+PASS O-04 1003 pay paid 3cbd68e9-0321-4b8f-b419-d2b15c34eed6
+PASS A-04 1010 ready blocked
+PASS A-04 1011 collect blocked
+PASS C-05 СДЭК legacy payment blocked, correction saved
+PASS C-05 Почта России legacy payment blocked, correction saved
+PASS browser migration, 24 original orders, tasks, log, 1018 reconciled c988a04e-70f4-4867-86f2-c9fdbead4c0f

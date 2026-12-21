@@ -2,6 +2,8 @@
 
 import { useSearchParams } from 'next/navigation';
 import { useState, type FormEvent } from 'react';
+import { uid } from '../lib/model';
+import { useStore } from './store';
 import { useLocale } from './locale';
 import type { Text } from '../lib/i18n';
 
@@ -15,10 +17,12 @@ export function Feedback() {
 
 function FeedbackForm({ topic }: { topic: keyof typeof topics }) {
   const { t, locale } = useLocale();
+  const { run } = useStore();
+  const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(false);
   const [errors, setErrors] = useState<Partial<Record<'name' | 'email' | 'message', Text>>>({});
 
-  function submit(event: FormEvent<HTMLFormElement>) {
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
@@ -32,8 +36,20 @@ function FeedbackForm({ topic }: { topic: keyof typeof topics }) {
     if (message.length < 5) nextErrors.message = 'Введите не меньше пяти символов.';
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length) return;
-    form.reset();
-    setSent(true);
+    if (busy) return;
+    setBusy(true);
+    try {
+      await run(db => {
+        db.mail.push({ id: uid(), time: Date.now(), to: 'info@alifba.me',
+          subject: t(topics[data.get('topic') as keyof typeof topics]), body: [name,email,message].join('\n') });
+      });
+      form.reset();
+      setSent(true);
+    } catch {
+      // The store reports the error and the form stays editable.
+    } finally {
+      setBusy(false);
+    }
   }
 
   return <form className="surface feedback" onSubmit={submit} noValidate onInput={() => setSent(false)}>
@@ -54,7 +70,7 @@ function FeedbackForm({ topic }: { topic: keyof typeof topics }) {
       <textarea name="message" rows={5} required minLength={5} maxLength={1200} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'message-error' : undefined} />
     </label>
     {errors.message && <p id="message-error" className="field-error">{t(errors.message)}</p>}
-    <button className="button" type="submit">{t('Отправить')}</button>
+    <button className="button" disabled={busy} type="submit">{t('Отправить')}</button>
     <div aria-live="polite">{sent && <p className="success-note">{t('Спасибо за обращение!')}</p>}</div>
   </form>;
 }

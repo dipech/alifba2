@@ -406,3 +406,21 @@ header { background: var(--white); border-bottom: 1px solid var(--border); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.store-alert {
+  position: fixed; z-index: 999; bottom: 24px; left: 50%; transform: translateX(-50%);
+  display: flex; align-items: center; gap: 14px; padding: 14px 18px;
+  width: max-content; max-width: min(500px, 94vw);
+  background: #312327; color: white; border-radius: 12px; box-shadow: 0 6px 28px #20121833;
+}
+.store-alert button { background: none; color: white; border: 0; font-size: 24px; line-height: 1; }
+
+#search-results > p, .product-bottom strong, .total strong, .store-alert span {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.store-alert button { flex: none; }
+@media (max-width: 440px) {
+  .cart-line > strong { grid-column: 2 / -1; grid-row: 3; text-align: right; }
+}

@@ -1,0 +1,1588 @@
+[
+ {
+  "test": "menu",
+  "result": [
+   "<a class=\"admin-icon\" aria-label=\"На витрину\" href=\"/alifba2/\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"21\" height=\"21\" view",
+   272
+  ]
+ },
+ {
+  "test": "close",
+  "result": "<button class=\"admin-icon\" aria-label=\"Меню\" aria-controls=\"admin-menu\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" heigh"
+ },
+ {
+  "test": "dialog-focus",
+  "result": "<button type=\"button\" class=\"admin-btn small\">Скрыть</button>"
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "ru/product/six-of-crows/",
+   10,
+   {
+    "title": "Товар | Alifba",
+    "copy": "К основному содержанию\nГде купить\nОпт и скидки\nВакансии\n+7 (8722) 51-87-37\nВход\nОптово-розничная сеть\nПоиск товаров и событий\nКорзина\n, товаров: 0\n\nЗагрузка…\n\nКниги, канцтовары и игрушки\n\nО нас\nМагазины\nДоставка и оплата\nВозврат\nУсловия покупки\nКонфиденциальность\nВакансии\nОпт и скидки\nКонтакты\nПозвоните нам\n+7 (8722) 51-87-37\nНапишите нам\ninfo@alifba.me\n© Alifba\nВКонтакте\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "hidden-direct",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Где купить",
+      90,
+      21
+     ],
+     [
+      "Опт и скидки",
+      86,
+      21
+     ],
+     [
+      "Вакансии",
+      63,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Вход",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Страница не найдена | Alifba",
+    "h1": "Страница не найдена"
+   },
+   0,
+   "Страница не найдена\n\nПопробуйте найти товар или вернитесь на главную.\n\nНа главную"
+  ]
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "ru/events/chitatelskiy-klub/",
+   10,
+   {
+    "title": "Событие | Alifba",
+    "copy": "К основному содержанию\nГде купить\nОпт и скидки\nВакансии\n+7 (8722) 51-87-37\nВход\nОптово-розничная сеть\nПоиск товаров и событий\nКорзина\n, товаров: 0\n\nЗагрузка…\n\nКниги, канцтовары и игрушки\n\nО нас\nМагазины\nДоставка и оплата\nВозврат\nУсловия покупки\nКонфиденциальность\nВакансии\nОпт и скидки\nКонтакты\nПозвоните нам\n+7 (8722) 51-87-37\nНапишите нам\ninfo@alifba.me\n© Alifba\nВКонтакте\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "hidden-direct",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Где купить",
+      90,
+      21
+     ],
+     [
+      "Опт и скидки",
+      86,
+      21
+     ],
+     [
+      "Вакансии",
+      63,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Вход",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Страница не найдена | Alifba",
+    "h1": "Страница не найдена"
+   },
+   0,
+   "Страница не найдена\n\nПопробуйте найти товар или вернитесь на главную.\n\nНа главную"
+  ]
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "ru/",
+   10,
+   {
+    "title": "Alifba — книги, канцтовары и игрушки",
+    "copy": "К основному содержанию\nГде купить\nОпт и скидки\nВакансии\n+7 (8722) 51-87-37\nВход\nОптово-розничная сеть\nПоиск товаров и событий\nКорзина\n, товаров: 0\n\nЗагрузка…\n\nКниги, канцтовары и игрушки\n\nО нас\nМагазины\nДоставка и оплата\nВозврат\nУсловия покупки\nКонфиденциальность\nВакансии\nОпт и скидки\nКонтакты\nПозвоните нам\n+7 (8722) 51-87-37\nНапишите нам\ninfo@alifba.me\n© Alifba\nВКонтакте\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "loaded",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Где купить",
+      90,
+      21
+     ],
+     [
+      "Опт и скидки",
+      86,
+      21
+     ],
+     [
+      "Вакансии",
+      63,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Вход",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Alifba — книги, канцтовары и игрушки",
+    "h1": "Всё для любимых занятий"
+   },
+   27,
+   "30 000 наименований постоянного ассортимента\n\nВсё для любимых занятий\n\nКниги, канцтовары, игрушки, творчество и хобби\n\nТовары\nАтомные привычки. Как приобрести хорошие привычки и избавиться от плохих\n843 ₽\nВ корзину\n1984\n219 ₽\nВ корзину\nВнутри убийцы\n827 ₽\nВ корзину\nМаленькие женщины\n339 ₽\nВ корзину\nПреступление и наказание\n300 ₽\nВ корзину\nВеликий Гэтсби\n196 ₽\nВ корзину\nОчень необычная фея\n640 ₽\nВ корзину\nБлокнот в точку. Bullet Journal (ананасы), А5\n479 ₽\nВ корзину\nМЕМО \"Игрушки\"\n194 ₽\nВ корзину\nОдень куклу \"Профессии\"\n279 ₽\nВ корзину\nМагнитная фантазия \" Как мы живём\"\n405 ₽\nВ корзину\nМагнитная фантазия \" Мой дом\"\n405 ₽\nВ корзину\nКраска акриловая художественная Акрил-Арт, \"Таир\", туба 45 мл, Белила титановые\n138 ₽\nВ корзину\nПалитра овальная, 15 ячеек, большая\n97 ₽\nВ корзину\nГрунт акриловый универсальный \"Таир\", 100 мл, Белый\n215 ₽\nВ корзину\nХолст на картоне 30х30 280гр Сириус\n108 ₽\nВ корзину\nКисть из синтетики имитация белки (белка эко), \"АртАвангард\", Круглая №2\n90 ₽\nВ корзину\nКраска акриловая художественная Акрил-Арт, \"Таир\", 20 мл, Розовый\n88 ₽\nВ корзину\nВоск декоративный Хайлайтер, \"Таир\", 20 мл, Золото Тёмное\n189 ₽\nВ корзину\nТень и кость\n722 ₽\nВ корзину\nПродажное королевство\n354 ₽\nВ корзину\nБезмолвный пациент\n616 ₽\nВ корзину\nДжейн Эйр\n722 ₽\nВ корзину\nКраска акриловая по ткани и коже, \"Таир\", 50 мл, Белое серебро\n182 ₽\nВ корзину\nМольберт настольный, деревянный (вяз) 23х28х48 см\n1 026 ₽\nВ корзину\nМастихин, \"Хоббитания\", №9\n123 ₽\nВ корзину\nПалитра акриловая, прямоугольная, 20х30 см, 2 мм, JY-A06\n371 ₽\nВ корзину\nСобытия\nКниги\nДагестанский ниндзя\nКниги\nБиография имама Шамиля\nТворчество\nЗнакомство с акварелью"
+  ]
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "ru/search/?q=Six",
+   10,
+   {
+    "title": "Поиск | Alifba",
+    "copy": "К основному содержанию\nГде купить\nОпт и скидки\nВакансии\n+7 (8722) 51-87-37\nВход\nОптово-розничная сеть\nПоиск товаров и событий\nКорзина\n, товаров: 0\nГлавная\n/\nПоиск\nПоиск\n\nКниги, канцтовары и игрушки\n\nО нас\nМагазины\nДоставка и оплата\nВозврат\nУсловия покупки\nКонфиденциальность\nВакансии\nОпт и скидки\nКонтакты\nПозвоните нам\n+7 (8722) 51-87-37\nНапишите нам\ninfo@alifba.me\n© Alifba\nВКонтакте\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "hidden-search",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Где купить",
+      90,
+      21
+     ],
+     [
+      "Опт и скидки",
+      86,
+      21
+     ],
+     [
+      "Вакансии",
+      63,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Вход",
+      53,
+      21
+     ],
+     [
+      "Главная",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Поиск | Alifba",
+    "h1": "Поиск"
+   },
+   0,
+   "Главная\n/\nПоиск\nПоиск\n\nПо запросу «Six» · Найдено: 0\n\nНичего не найдено\n\nПопробуйте другое название.\n\nПерейти к товарам"
+  ]
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "en/product/six-of-crows/",
+   10,
+   {
+    "title": "Product | Alifba",
+    "copy": "Skip to main content\nWhere to buy\nWholesale and discounts\nCareers\n+7 (8722) 51-87-37\nSign in\nWholesale and retail stores\nSearch products and events\nBasket\n, items: 0\n\nLoading…\n\nBooks, stationery and toys\n\nAbout us\nStores\nDelivery and payment\nReturns\nTerms of sale\nPrivacy\nCareers\nWholesale and discounts\nContact\nCall us\n+7 (8722) 51-87-37\nWrite to us\ninfo@alifba.me\n© Alifba\nVK\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "hidden-direct",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Where to buy",
+      105,
+      21
+     ],
+     [
+      "Wholesale and discou",
+      158,
+      21
+     ],
+     [
+      "Careers",
+      47,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "RU",
+      20,
+      30
+     ],
+     [
+      "Sign in",
+      65,
+      21
+     ],
+     [
+      "VK",
+      15,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "en",
+    "title": "Page not found | Alifba",
+    "h1": "Page not found"
+   },
+   0,
+   "Page not found\n\nTry searching for a product or return to the home page.\n\nHome"
+  ]
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "en/events/chitatelskiy-klub/",
+   10,
+   {
+    "title": "Event | Alifba",
+    "copy": "Skip to main content\nWhere to buy\nWholesale and discounts\nCareers\n+7 (8722) 51-87-37\nSign in\nWholesale and retail stores\nSearch products and events\nBasket\n, items: 0\n\nLoading…\n\nBooks, stationery and toys\n\nAbout us\nStores\nDelivery and payment\nReturns\nTerms of sale\nPrivacy\nCareers\nWholesale and discounts\nContact\nCall us\n+7 (8722) 51-87-37\nWrite to us\ninfo@alifba.me\n© Alifba\nVK\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "hidden-direct",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Where to buy",
+      105,
+      21
+     ],
+     [
+      "Wholesale and discou",
+      158,
+      21
+     ],
+     [
+      "Careers",
+      47,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "RU",
+      20,
+      30
+     ],
+     [
+      "Sign in",
+      65,
+      21
+     ],
+     [
+      "VK",
+      15,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "en",
+    "title": "Page not found | Alifba",
+    "h1": "Page not found"
+   },
+   0,
+   "Page not found\n\nTry searching for a product or return to the home page.\n\nHome"
+  ]
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "en/",
+   10,
+   {
+    "title": "Alifba — books, stationery and toys",
+    "copy": "Skip to main content\nWhere to buy\nWholesale and discounts\nCareers\n+7 (8722) 51-87-37\nSign in\nWholesale and retail stores\nSearch products and events\nBasket\n, items: 0\n\nLoading…\n\nBooks, stationery and toys\n\nAbout us\nStores\nDelivery and payment\nReturns\nTerms of sale\nPrivacy\nCareers\nWholesale and discounts\nContact\nCall us\n+7 (8722) 51-87-37\nWrite to us\ninfo@alifba.me\n© Alifba\nVK\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "loaded",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Where to buy",
+      105,
+      21
+     ],
+     [
+      "Wholesale and discou",
+      158,
+      21
+     ],
+     [
+      "Careers",
+      47,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "RU",
+      20,
+      30
+     ],
+     [
+      "Sign in",
+      65,
+      21
+     ],
+     [
+      "VK",
+      15,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "en",
+    "title": "Alifba — books, stationery and toys",
+    "h1": "For everything you love doing"
+   },
+   27,
+   "30,000 items in our regular range\n\nFor everything you love doing\n\nBooks, stationery, toys, arts and hobbies\n\nProducts\nAtomic Habits. An Easy & Proven Way to Build Good Habits & Break Bad Ones\nRUB 843\nAdd to basket\n1984\nRUB 219\nAdd to basket\nA Killer’s Mind\nRUB 827\nAdd to basket\nLittle Women\nRUB 339\nAdd to basket\nCrime and Punishment\nRUB 300\nAdd to basket\nThe Great Gatsby\nRUB 196\nAdd to basket\nIsadora Moon Goes to School\nRUB 640\nAdd to basket\nPineapple Dot Grid Bullet Journal, A5\nRUB 479\nAdd to basket\nMEMO “Toys”\nRUB 194\nAdd to basket\nDress a Doll “Professions”\nRUB 279\nAdd to basket\nMagnetic Fantasy “How We Live”\nRUB 405\nAdd to basket\nMagnetic Fantasy “My Home”\nRUB 405\nAdd to basket\nTair Acrylic Art Paint, Titanium White, 45 ml Tube\nRUB 138\nAdd to basket\nLarge Oval Palette, 15 Wells\nRUB 97\nAdd to basket\nTair Universal Acrylic Primer, White, 100 ml\nRUB 215\nAdd to basket\nSirius Canvas Board, 30 × 30 cm\nRUB 108\nAdd to basket\nArtAvangard Round Synthetic Squirrel-Effect Brush, No. 2\nRUB 90\nAdd to basket\nTair Acrylic Art Paint, Pink, 20 ml\nRUB 88\nAdd to basket\nTair Decorative Highlighter Wax, Dark Gold, 20 ml\nRUB 189\nAdd to basket\nShadow and Bone\nRUB 722\nAdd to basket\nCrooked Kingdom\nRUB 354\nAdd to basket\nThe Silent Patient\nRUB 616\nAdd to basket\nJane Eyre\nRUB 722\nAdd to basket\nTair Fabric and Leather Acrylic Paint, White Silver, 50 ml\nRUB 182\nAdd to basket\nElm Tabletop Easel, 23 × 28 × 48 cm\nRUB 1,026\nAdd to basket\nHobbitania Palette Knife, No. 9\nRUB 123\nAdd to basket\nRectangular Acrylic Palette, 20 × 30 cm, 2 mm, JY-A06\nRUB 371\nAdd to basket\nEvents\nBooks\nDagestani Ninja\nBooks\nThe Biography of Imam Shamil\nArts and crafts\nAn Introduction to Watercolour"
+  ]
+ },
+ {
+  "test": "slow-js",
+  "result": [
+   "en/search/?q=Six",
+   10,
+   {
+    "title": "Search | Alifba",
+    "copy": "Skip to main content\nWhere to buy\nWholesale and discounts\nCareers\n+7 (8722) 51-87-37\nSign in\nWholesale and retail stores\nSearch products and events\nBasket\n, items: 0\nHome\n/\nSearch\nSearch\n\nBooks, stationery and toys\n\nAbout us\nStores\nDelivery and payment\nReturns\nTerms of sale\nPrivacy\nCareers\nWholesale and discounts\nContact\nCall us\n+7 (8722) 51-87-37\nWrite to us\ninfo@alifba.me\n© Alifba\nVK\nTelegram\nTikTok",
+    "cards": 0
+   }
+  ]
+ },
+ {
+  "test": "hidden-search",
+  "result": [
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Where to buy",
+      105,
+      21
+     ],
+     [
+      "Wholesale and discou",
+      158,
+      21
+     ],
+     [
+      "Careers",
+      47,
+      21
+     ],
+     [
+      "+7 (8722) 51-87-37",
+      127,
+      21
+     ],
+     [
+      "RU",
+      20,
+      30
+     ],
+     [
+      "Sign in",
+      65,
+      21
+     ],
+     [
+      "Home",
+      37,
+      21
+     ],
+     [
+      "VK",
+      15,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "en",
+    "title": "Search | Alifba",
+    "h1": "Search"
+   },
+   0,
+   "Home\n/\nSearch\nSearch\n\nResults for «Six» · Found: 0\n\nNo results found\n\nTry a different name.\n\nBrowse products"
+  ]
+ },
+ {
+  "test": "ozon-bad",
+  "result": "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/."
+ },
+ {
+  "test": "zero-home",
+  "result": "Альбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\n999 999 999,99 ₽\nНет в наличии"
+ },
+ {
+  "test": "zero-search",
+  "result": [
+   "Альбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\n999 999 999,99 ₽\nНет в наличии",
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Где купить",
+      75,
+      18
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Главная",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Поиск | Alifba",
+    "h1": "Поиск"
+   }
+  ]
+ },
+ {
+  "test": "zero-product",
+  "result": [
+   "Главная\n/\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nДоступно: 0 шт.\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\n\nАртикул QA-S\n\n999 999 999,99 ₽\n\nНет в наличии\nКупить на Ozon\nДоставка и самовывоз\nОписание\n\nУчебный альбом\n\nХарактеристики\nАртикул\nQA-S",
+   "https://www.ozon.ru/product/123456/",
+   true,
+   414,
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Где купить",
+      75,
+      18
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Главная",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Товар | Alifba",
+    "h1": "Альбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ"
+   }
+  ]
+ },
+ {
+  "test": "zero-home",
+  "result": "Альбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nRUB 999,999,999.99\nOut of stock"
+ },
+ {
+  "test": "zero-search",
+  "result": [
+   "Альбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nRUB 999,999,999.99\nOut of stock",
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Where to buy",
+      88,
+      18
+     ],
+     [
+      "RU",
+      20,
+      30
+     ],
+     [
+      "Home",
+      37,
+      21
+     ],
+     [
+      "VK",
+      15,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "en",
+    "title": "Search | Alifba",
+    "h1": "Search"
+   }
+  ]
+ },
+ {
+  "test": "zero-product",
+  "result": [
+   "Home\n/\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nIn stock: 0\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\n\nProduct code QA-S\n\nRUB 999,999,999.99\n\nOut of stock\nBuy on Ozon\nDelivery and collection\nDescription\n\nУчебный альбом\n\nSpecifications\nProduct code\nQA-S",
+   "https://www.ozon.ru/product/123456/",
+   true,
+   414,
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Where to buy",
+      88,
+      18
+     ],
+     [
+      "RU",
+      20,
+      30
+     ],
+     [
+      "Home",
+      37,
+      21
+     ],
+     [
+      "VK",
+      15,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "en",
+    "title": "Product | Alifba",
+    "h1": "Альбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ"
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "",
+   320,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "",
+   375,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 16.734375,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "",
+   390,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 24.234375,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "",
+   768,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 42.390625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "",
+   1024,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 45.890625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "",
+   1366,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 107.890625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "",
+   1920,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 107.890625,
+    "txt": "999 999 999,99 ₽",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "/en",
+   320,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "/en",
+   375,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "/en",
+   390,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 10,
+    "right": 10,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "/en",
+   768,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 16,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "/en",
+   1024,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 16,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "/en",
+   1366,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 73.6875,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "big-search",
+  "result": [
+   "/en",
+   1920,
+   {
+    "extra": 0,
+    "clipped": 0,
+    "left": 16,
+    "right": 73.6875,
+    "txt": "RUB 999,999,999.99",
+    "doc": 0
+   }
+  ]
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "en",
+   "w": 320,
+   "before": 1,
+   "after": 2,
+   "centre": {
+    "x": 144,
+    "y": 642.5,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "RUB 1,999,999,999.98",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "en",
+   "w": 375,
+   "before": 2,
+   "after": 3,
+   "centre": {
+    "x": 144,
+    "y": 594.5,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "RUB 2,999,999,999.97",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "en",
+   "w": 390,
+   "before": 3,
+   "after": 4,
+   "centre": {
+    "x": 144,
+    "y": 570.5,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "RUB 3,999,999,999.96",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "en",
+   "w": 768,
+   "before": 4,
+   "after": 5,
+   "centre": {
+    "x": 212.75,
+    "y": 346.875,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "RUB 4,999,999,999.95",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "en",
+   "w": 1024,
+   "before": 5,
+   "after": 6,
+   "centre": {
+    "x": 406.859375,
+    "y": 346.453125,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "RUB 5,999,999,999.94",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "en",
+   "w": 1366,
+   "before": 6,
+   "after": 7,
+   "centre": {
+    "x": 619.359375,
+    "y": 346.046875,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "RUB 6,999,999,999.93",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "en",
+   "w": 1920,
+   "before": 7,
+   "after": 8,
+   "centre": {
+    "x": 896.71875,
+    "y": 346.046875,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "RUB 7,999,999,999.92",
+   "delta": 0
+  }
+ },
+ {
+  "test": "big-cart",
+  "result": [
+   "Home\n/\nBasket\nBasket\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nRUB 999,999,999.99 each\n9\nRUB 8,999,999,999.91\nYour order\nItems\nRUB 8,999,999,999.91\nCollection\nFree\nDelivery\nRUB 300\nProceed to checkout",
+   {
+    "delta": 0,
+    "spill": [
+     [
+      "SPAN",
+      "cart-icon",
+      10
+     ]
+    ],
+    "small": [
+     [
+      "Where to buy",
+      88,
+      18
+     ],
+     [
+      "RU",
+      20,
+      30
+     ],
+     [
+      "Home",
+      37,
+      21
+     ],
+     [
+      "VK",
+      15,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "en",
+    "title": "Basket | Alifba",
+    "h1": "Basket"
+   }
+  ]
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "ru",
+   "w": 320,
+   "before": 9,
+   "after": 10,
+   "centre": {
+    "x": 144,
+    "y": 642.5,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "9 999 999 999,9 ₽",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "ru",
+   "w": 375,
+   "before": 10,
+   "after": 11,
+   "centre": {
+    "x": 144,
+    "y": 594.5,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "10 999 999 999,89 ₽",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "ru",
+   "w": 390,
+   "before": 11,
+   "after": 12,
+   "centre": {
+    "x": 144,
+    "y": 570.5,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "11 999 999 999,88 ₽",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "ru",
+   "w": 768,
+   "before": 12,
+   "after": 13,
+   "centre": {
+    "x": 224.96875,
+    "y": 346.625,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "12 999 999 999,87 ₽",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "ru",
+   "w": 1024,
+   "before": 13,
+   "after": 14,
+   "centre": {
+    "x": 420.15625,
+    "y": 346.453125,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "13 999 999 999,86 ₽",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "ru",
+   "w": 1366,
+   "before": 14,
+   "after": 15,
+   "centre": {
+    "x": 630.703125,
+    "y": 346.046875,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "14 999 999 999,85 ₽",
+   "delta": 0
+  }
+ },
+ {
+  "test": "plus-centre",
+  "result": {
+   "lang": "ru",
+   "w": 1920,
+   "before": 15,
+   "after": 16,
+   "centre": {
+    "x": 907.484375,
+    "y": 346.046875,
+    "w": 34,
+    "h": 38,
+    "visible": true,
+    "owner": "path",
+    "clickable": true
+   },
+   "price": "15 999 999 999,84 ₽",
+   "delta": 0
+  }
+ },
+ {
+  "test": "big-cart",
+  "result": [
+   "Главная\n/\nКорзина\nКорзина\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\n999 999 999,99 ₽ за шт.\n17\n16 999 999 999,83 ₽\nВаш заказ\nТовары\n16 999 999 999,83 ₽\nСамовывоз\nБесплатно\nДоставка\n300 ₽\nК оформлению заказа",
+   {
+    "delta": 0,
+    "spill": [
+     [
+      "SPAN",
+      "cart-icon",
+      10
+     ]
+    ],
+    "small": [
+     [
+      "Где купить",
+      75,
+      18
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Главная",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Корзина | Alifba",
+    "h1": "Корзина"
+   }
+  ]
+ },
+ {
+  "test": "hint-open",
+  "result": [
+   "1",
+   34,
+   252
+  ]
+ },
+ {
+  "test": "hint-closed",
+  "result": [
+   "0",
+   34,
+   252
+  ]
+ },
+ {
+  "test": "checkout",
+  "result": [
+   "Главная\n/\nКорзина\n/\nОформление заказа\nОформление заказа\nПолучатель\nФИО\nЭлектронная почта\nТелефон\nПолучение заказа\nСпособ получения\nСамовывоз\nБесплатно\nДоставка\n300 ₽\nПеревозчик\nПочта России\nСДЭК\nАдрес доставки в России\nСостав заказа\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\n999 999 999,99 ₽ × 17\n16 999 999 999,83 ₽\nДоставка\n300 ₽\nИтого\n17 000 000 299,83 ₽\n\nОплатите заказ через ЮKassa в течение часа после оформления.\n\nУсловия покупки · Конфиденциальность\n\nОформить заказ",
+   {
+    "delta": 0,
+    "spill": [
+     [
+      "SPAN",
+      "cart-icon",
+      10
+     ]
+    ],
+    "small": [
+     [
+      "Где купить",
+      75,
+      18
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Главная",
+      53,
+      21
+     ],
+     [
+      "Корзина",
+      56,
+      21
+     ],
+     [
+      "Условия покупки",
+      112,
+      17
+     ],
+     [
+      "Конфиденциальность",
+      144,
+      17
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Оформление заказа | Alifba",
+    "h1": "Оформление заказа"
+   }
+  ]
+ },
+ {
+  "test": "order",
+  "result": [
+   "Главная\n/\nЗаказ №1025\nЗаказ №1025\nЗаказ оформлен\nПочта России\n\nКазань, ул. Садовая, д. 4, РРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРР\n\nОплатите до 21 дек. 2026 г., 17:24\n\nПерейти к оплате · 17 000 000 299,83 ₽\nВойти для отслеживания заказа\nПерейти к товарам\nСостав заказа\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\n999 999 999,99 ₽ × 17\n16 999 999 999,83 ₽\nДоставка\n300 ₽\nИтого\n17 000 000 299,83 ₽",
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "Где купить",
+      75,
+      18
+     ],
+     [
+      "EN",
+      20,
+      30
+     ],
+     [
+      "Главная",
+      53,
+      21
+     ],
+     [
+      "ВКонтакте",
+      62,
+      20
+     ],
+     [
+      "Telegram",
+      53,
+      20
+     ],
+     [
+      "TikTok",
+      37,
+      20
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Заказ | Alifba",
+    "h1": "Заказ №1025"
+   }
+  ]
+ },
+ {
+  "test": "order-admin",
+  "result": [
+   "К списку заказов\nЗаказ № 1025\nНовый\n21 дек. 2026 г., 16:24 · RU\nДоставка\nВ резерве\nПочта России\n\nКазань, ул. Садовая, д. 4, РРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРР\n\nСборка доступна после подтверждения оплаты.\n\nОтменить заказ\nСостав заказа\nАльбом ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nАрт. QA-S · 17 × 999 999 999,99 ₽\n16 999 999 999,83 ₽\nДоставка\n300 ₽\nИтого\n17 000 000 299,83 ₽\nПолучатель\nИван Иванов\n\n+70000000001\n\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.example.test\nОплата и чек\nЮKassa\nНе оплачен\n\nСрок оплаты до 21 дек. 2026 г., 17:24\n\nЧек\nНет\nИстория заказа\nЗаказ создан\n21 дек. 2026 г., 16:24 · aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.example.test\nНовый",
+   {
+    "delta": 0,
+    "spill": [],
+    "small": [
+     [
+      "К списку заказов",
+      144,
+      21
+     ],
+     [
+      "Отменить заказ",
+      111,
+      21
+     ]
+    ],
+    "demo": null,
+    "lang": "ru",
+    "title": "Заказ № 1025 · Менеджер · Alifba",
+    "h1": "Заказ № 1025"
+   }
+  ]
+ },
+ {
+  "test": "focus-error",
+  "result": [
+   "BUTTON",
+   221.625
+  ]
+ },
+ {
+  "test": "email-short",
+  "result": "Тема\nОбщий вопрос\nОпт и скидки\nВакансии\nИмя\nЭлектронная почта\nСообщение\nОтправить\n\nСпасибо за обращение!"
+ },
+ {
+  "test": "focus-start",
+  "result": [
+   "<a href=\"#main\" class=\"skip-link\">К основному содержанию</a>",
+   "2px solid rgb(203, 30, 32)"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+
+> alifba@0.1.0 test:tabs
+> node tests/concurrency.mjs
+
+Concurrent sessions and cart changes ✓ 1
+Concurrent sessions and cart changes ✓ 2
+Concurrent sessions and cart changes ✓ 3
+Concurrent sessions and cart changes ✓ 4
+Concurrent sessions and cart changes ✓ 5
+Concurrent sessions and cart changes ✓ 6

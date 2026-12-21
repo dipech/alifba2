@@ -1,0 +1,598 @@
+{
+ "note": "Отрицательный контроль новых проверок на старом статическом out/ без префикса, не результат прогона текущей рабочей директории. Сохранены только выявленные отклонения.",
+ "results": [
+  {
+   "mode": "store",
+   "browser": "159.0.8154.108",
+   "base": "http://127.0.0.1:42886",
+   "completed": true,
+   "ok": false,
+   "errors": [],
+   "checks": [
+    {
+     "test": "S-02",
+     "rule": "target q=e",
+     "ok": false,
+     "observed": "http://127.0.0.1:42886/en/search/?q=e&page=2"
+    },
+    {
+     "test": "S-02",
+     "rule": "target q=e",
+     "ok": false,
+     "observed": "http://127.0.0.1:42886/search/?q=e&page=2"
+    },
+    {
+     "test": "S-01",
+     "rule": " 320",
+     "ok": false,
+     "observed": {
+      "client": 320,
+      "document": 1070,
+      "overflow": 767,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": " 375",
+     "ok": false,
+     "observed": {
+      "client": 375,
+      "document": 1070,
+      "overflow": 712,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": " 390",
+     "ok": false,
+     "observed": {
+      "client": 390,
+      "document": 1070,
+      "overflow": 697,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": " 768",
+     "ok": false,
+     "observed": {
+      "client": 768,
+      "document": 1081,
+      "overflow": 341,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": " 1024",
+     "ok": false,
+     "observed": {
+      "client": 1024,
+      "document": 1081,
+      "overflow": 85,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": "/en 320",
+     "ok": false,
+     "observed": {
+      "client": 320,
+      "document": 1070,
+      "overflow": 767,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": "/en 375",
+     "ok": false,
+     "observed": {
+      "client": 375,
+      "document": 1070,
+      "overflow": 712,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": "/en 390",
+     "ok": false,
+     "observed": {
+      "client": 390,
+      "document": 1070,
+      "overflow": 697,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": "/en 768",
+     "ok": false,
+     "observed": {
+      "client": 768,
+      "document": 1081,
+      "overflow": 341,
+      "heightLoss": 0,
+      "count": 120
+     }
+    },
+    {
+     "test": "S-01",
+     "rule": "/en 1024",
+     "ok": false,
+     "observed": {
+      "client": 1024,
+      "document": 1081,
+      "overflow": 85,
+      "heightLoss": 0,
+      "count": 120
+     }
+    }
+   ]
+  },
+  {
+   "mode": "edge",
+   "browser": "159.0.8154.108",
+   "base": "http://127.0.0.1:42886",
+   "completed": true,
+   "ok": false,
+   "errors": [],
+   "checks": [
+    {
+     "test": "S-03",
+     "rule": "ru/product/six-of-crows/ before JS",
+     "ok": false,
+     "observed": [
+      10,
+      "Шестерка воронов | Alifba",
+      0
+     ]
+    },
+    {
+     "test": "S-03",
+     "rule": "ru/product/six-of-crows/ loaded",
+     "ok": false,
+     "observed": [
+      "Шестерка воронов | Alifba",
+      0,
+      "Страница не найдена\n\nПопробуйте найти товар или вернитесь на главную.\n\nНа главную"
+     ]
+    },
+    {
+     "test": "S-03",
+     "rule": "ru/ before JS",
+     "ok": false,
+     "observed": [
+      10,
+      "Alifba — книги, канцтовары и игрушки",
+      28
+     ]
+    },
+    {
+     "test": "S-03",
+     "rule": "en/product/six-of-crows/ before JS",
+     "ok": false,
+     "observed": [
+      10,
+      "Six of Crows | Alifba",
+      0
+     ]
+    },
+    {
+     "test": "S-03",
+     "rule": "en/product/six-of-crows/ loaded",
+     "ok": false,
+     "observed": [
+      "Six of Crows | Alifba",
+      0,
+      "Page not found\n\nTry searching for a product or return to the home page.\n\nHome"
+     ]
+    },
+    {
+     "test": "S-03",
+     "rule": "en/ before JS",
+     "ok": false,
+     "observed": [
+      10,
+      "Alifba — books, stationery and toys",
+      28
+     ]
+    },
+    {
+     "test": "S-04",
+     "rule": " search 320",
+     "ok": false,
+     "observed": {
+      "extra": 12,
+      "clipped": 0,
+      "left": 10,
+      "right": -10.765625,
+      "txt": "999 999 999,99 ₽",
+      "doc": 0
+     }
+    },
+    {
+     "test": "S-04",
+     "rule": "/en search 320",
+     "ok": false,
+     "observed": {
+      "extra": 40,
+      "clipped": 0,
+      "left": 10,
+      "right": -38.765625,
+      "txt": "RUB 999,999,999.99",
+      "doc": 0
+     }
+    },
+    {
+     "test": "S-04",
+     "rule": "/en search 375",
+     "ok": false,
+     "observed": {
+      "extra": 12,
+      "clipped": 0,
+      "left": 10,
+      "right": -11.265625,
+      "txt": "RUB 999,999,999.99",
+      "doc": 0
+     }
+    },
+    {
+     "test": "S-04",
+     "rule": "/en search 390",
+     "ok": false,
+     "observed": {
+      "extra": 5,
+      "clipped": 0,
+      "left": 10,
+      "right": -3.765625,
+      "txt": "RUB 999,999,999.99",
+      "doc": 0
+     }
+    },
+    {
+     "test": "S-04",
+     "rule": "en cart 320",
+     "ok": false,
+     "observed": {
+      "lang": "en",
+      "w": 320,
+      "before": 1,
+      "after": 1,
+      "centre": {
+       "x": 144,
+       "y": 642.5,
+       "w": 34,
+       "h": 38,
+       "visible": true,
+       "owner": "STRONG",
+       "clickable": false
+      },
+      "price": "RUB 999,999,999.99",
+      "delta": 0
+     }
+    },
+    {
+     "test": "S-04",
+     "rule": "en cart 768",
+     "ok": false,
+     "observed": {
+      "lang": "en",
+      "w": 768,
+      "before": 3,
+      "after": 4,
+      "centre": {
+       "x": 214.5,
+       "y": 347.125,
+       "w": 34,
+       "h": 38,
+       "visible": true,
+       "owner": "path",
+       "clickable": true
+      },
+      "price": "RUB 3,999,999,999.96",
+      "delta": 11
+     }
+    },
+    {
+     "test": "S-04",
+     "rule": "ru cart 320",
+     "ok": false,
+     "observed": {
+      "lang": "ru",
+      "w": 320,
+      "before": 8,
+      "after": 8,
+      "centre": {
+       "x": 144,
+       "y": 642.5,
+       "w": 34,
+       "h": 38,
+       "visible": true,
+       "owner": "STRONG",
+       "clickable": false
+      },
+      "price": "7 999 999 999,92 ₽",
+      "delta": 0
+     }
+    },
+    {
+     "test": "S-04",
+     "rule": "ru cart 768",
+     "ok": false,
+     "observed": {
+      "lang": "ru",
+      "w": 768,
+      "before": 10,
+      "after": 11,
+      "centre": {
+       "x": 240.359375,
+       "y": 346.875,
+       "w": 34,
+       "h": 38,
+       "visible": true,
+       "owner": "path",
+       "clickable": true
+      },
+      "price": "10 999 999 999,89 ₽",
+      "delta": 4
+     }
+    }
+   ]
+  },
+  {
+   "mode": "verify",
+   "browser": "159.0.8154.108",
+   "base": "http://127.0.0.1:42886",
+   "completed": true,
+   "ok": false,
+   "errors": [],
+   "checks": [
+    {
+     "test": "S-06",
+     "rule": "escape 1366",
+     "ok": false,
+     "observed": [
+      false,
+      [
+       "BUTTON",
+       "skip-link",
+       "К основному содержанию",
+       "2px solid rgb(190, 30, 34)"
+      ]
+     ]
+    },
+    {
+     "test": "S-05",
+     "rule": "alert 1366",
+     "ok": false,
+     "observed": {
+      "notices": [
+       "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/.",
+       "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/.\n×"
+      ],
+      "saveButton": {
+       "x": 292.96875,
+       "y": 657,
+       "w": 105.796875,
+       "h": 41,
+       "visible": true,
+       "owner": "BUTTON",
+       "clickable": true
+      },
+      "alertVisible": true,
+      "dimensions": {
+       "delta": 0,
+       "spill": [],
+       "small": [
+        [
+         "← Товары и остатки",
+         142,
+         21
+        ],
+        [
+         "№1004",
+         46,
+         17
+        ]
+       ],
+       "demo": [
+        "123456",
+        "123456"
+       ],
+       "lang": "ru",
+       "title": "Товары и остатки · Менеджер · Alifba",
+       "h1": "Редактировать товар"
+      }
+     }
+    },
+    {
+     "test": "S-05",
+     "rule": "recovery 1366",
+     "ok": false,
+     "observed": "http://127.0.0.1:42886/admin/#products"
+    },
+    {
+     "test": "S-06",
+     "rule": "escape 375",
+     "ok": false,
+     "observed": [
+      false,
+      [
+       "BUTTON",
+       "",
+       "×",
+       "2px solid rgb(203, 30, 32)"
+      ]
+     ]
+    },
+    {
+     "test": "S-05",
+     "rule": "alert 375",
+     "ok": false,
+     "observed": {
+      "notices": [
+       "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/.",
+       "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/.\n×"
+      ],
+      "saveButton": {
+       "x": 14,
+       "y": 657,
+       "w": 179.21875,
+       "h": 41,
+       "visible": true,
+       "owner": "DIV",
+       "clickable": false
+      },
+      "alertVisible": true,
+      "dimensions": {
+       "delta": 0,
+       "spill": [],
+       "small": [
+        [
+         "← Товары и остатки",
+         142,
+         21
+        ],
+        [
+         "№1004",
+         46,
+         17
+        ]
+       ],
+       "demo": [
+        "123456",
+        "123456"
+       ],
+       "lang": "ru",
+       "title": "Товары и остатки · Менеджер · Alifba",
+       "h1": "Редактировать товар"
+      }
+     }
+    },
+    {
+     "test": "S-05",
+     "rule": "recovery 375",
+     "ok": false,
+     "observed": "http://127.0.0.1:42886/admin/#products"
+    },
+    {
+     "test": "S-06",
+     "rule": "escape 320",
+     "ok": false,
+     "observed": [
+      false,
+      [
+       "BUTTON",
+       "skip-link",
+       "К основному содержанию",
+       "2px solid rgb(190, 30, 34)"
+      ]
+     ]
+    },
+    {
+     "test": "S-05",
+     "rule": "alert 320",
+     "ok": false,
+     "observed": {
+      "notices": [
+       "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/.",
+       "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/.\n×"
+      ],
+      "saveButton": {
+       "x": 14,
+       "y": 657,
+       "w": 151.71875,
+       "h": 41,
+       "visible": true,
+       "owner": "DIV",
+       "clickable": false
+      },
+      "alertVisible": true,
+      "dimensions": {
+       "delta": 0,
+       "spill": [
+        [
+         "DIV",
+         "store-alert",
+         35
+        ],
+        [
+         "BUTTON",
+         "",
+         0
+        ]
+       ],
+       "small": [
+        [
+         "← Товары и остатки",
+         142,
+         21
+        ],
+        [
+         "№1004",
+         46,
+         17
+        ]
+       ],
+       "demo": [
+        "123456",
+        "123456"
+       ],
+       "lang": "ru",
+       "title": "Товары и остатки · Менеджер · Alifba",
+       "h1": "Редактировать товар"
+      }
+     }
+    },
+    {
+     "test": "S-05",
+     "rule": "recovery 320",
+     "ok": false,
+     "observed": "http://127.0.0.1:42886/admin/#products"
+    },
+    {
+     "test": "S-02",
+     "rule": "/delivery/ returns",
+     "ok": false,
+     "observed": [
+      "http://127.0.0.1:42886/en/delivery/",
+      {
+       "x": 17,
+       "y": 860.625,
+       "width": 341,
+       "height": 268.3125
+      }
+     ]
+    },
+    {
+     "test": "S-02",
+     "rule": "/en/delivery/ returns",
+     "ok": false,
+     "observed": [
+      "http://127.0.0.1:42886/delivery/",
+      {
+       "x": 17,
+       "y": 932.625,
+       "width": 341,
+       "height": 292.3125
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

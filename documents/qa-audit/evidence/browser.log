@@ -1,0 +1,15 @@
+
+> alifba@0.1.0 test:browser
+> node tests/browser.mjs
+
+RU/EN storefront, payment attempt and cancellation ✓
+Order queues, counts, filters, navigation and tablet layouts ✓
+Three independent sessions, checkout, payment, cancellation, refund ✓
+Partial return and restocking ✓
+Product upload, EN fallback, static URL, hide ✓
+Staff management, session revocation ✓
+Recipient defaults, edited details and tab isolation ✓
+Existing store, translations, session and journal ✓
+Storage quota handling, original settings preserved ✓
+Mobile guest, EN, collection and return, separate profile ✓
+Mobile layouts, no runtime errors ✓

@@ -1,0 +1,4261 @@
+{
+ "mode": "grid",
+ "engineName": "chrome",
+ "browser": "159.0.8154.108",
+ "base": "http://127.0.0.1:42862/alifba2",
+ "completed": true,
+ "ok": true,
+ "errors": [],
+ "checks": [
+  {
+   "test": "S-grid",
+   "rule": "ruhome 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Всё для любимых занятий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruhome 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Всё для любимых занятий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruhome 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Всё для любимых занятий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruhome 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Всё для любимых занятий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruhome 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Всё для любимых занятий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruhome 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Всё для любимых занятий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruhome 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Всё для любимых занятий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rusearch 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Поиск"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rusearch 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Поиск"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rusearch 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Поиск"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rusearch 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Поиск"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rusearch 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Поиск"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rusearch 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Поиск"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rusearch 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Поиск"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruproduct 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Шестерка воронов"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruproduct 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Шестерка воронов"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruproduct 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Шестерка воронов"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruproduct 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Шестерка воронов"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruproduct 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Шестерка воронов"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruproduct 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Шестерка воронов"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruproduct 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Шестерка воронов"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruevents 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Встреча читательского клуба"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruevents 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Встреча читательского клуба"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruevents 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Встреча читательского клуба"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruevents 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Встреча читательского клуба"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruevents 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Встреча читательского клуба"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruevents 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Встреча читательского клуба"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruevents 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Встреча читательского клуба"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucontacts 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Контакты"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucontacts 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Контакты"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucontacts 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Контакты"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucontacts 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Контакты"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucontacts 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Контакты"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucontacts 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Контакты"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucontacts 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Контакты"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rustores 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Где купить"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rustores 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Где купить"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rustores 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Где купить"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rustores 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Где купить"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rustores 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Где купить"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rustores 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Где купить"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rustores 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Где купить"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruabout 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "О нас"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruabout 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "О нас"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruabout 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "О нас"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruabout 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "О нас"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruabout 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "О нас"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruabout 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "О нас"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruabout 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "О нас"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rudelivery 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Доставка и оплата"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rudelivery 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Доставка и оплата"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rudelivery 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Доставка и оплата"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rudelivery 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Доставка и оплата"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rudelivery 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Доставка и оплата"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rudelivery 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Доставка и оплата"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rudelivery 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Доставка и оплата"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruterms 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Условия покупки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruterms 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Условия покупки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruterms 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Условия покупки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruterms 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Условия покупки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruterms 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Условия покупки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruterms 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Условия покупки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruterms 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Условия покупки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruprivacy 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Конфиденциальность"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruprivacy 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Конфиденциальность"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruprivacy 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Конфиденциальность"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruprivacy 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Конфиденциальность"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruprivacy 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Конфиденциальность"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruprivacy 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Конфиденциальность"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruprivacy 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Конфиденциальность"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rulogin 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Вход и регистрация"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rulogin 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Вход и регистрация"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rulogin 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Вход и регистрация"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rulogin 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Вход и регистрация"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rulogin 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Вход и регистрация"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rulogin 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Вход и регистрация"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rulogin 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Вход и регистрация"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucartempty 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucartempty 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucartempty 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucartempty 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucartempty 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucartempty 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucartempty 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enhome 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "For everything you love doing"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enhome 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "For everything you love doing"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enhome 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "For everything you love doing"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enhome 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "For everything you love doing"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enhome 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "For everything you love doing"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enhome 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "For everything you love doing"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enhome 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "For everything you love doing"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ensearch 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Search"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ensearch 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Search"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ensearch 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Search"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ensearch 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Search"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ensearch 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Search"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ensearch 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Search"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ensearch 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Search"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enproduct 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Six of Crows"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enproduct 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Six of Crows"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enproduct 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Six of Crows"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enproduct 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Six of Crows"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enproduct 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Six of Crows"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enproduct 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Six of Crows"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enproduct 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Six of Crows"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enevents 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Book Club Meeting"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enevents 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Book Club Meeting"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enevents 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Book Club Meeting"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enevents 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Book Club Meeting"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enevents 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Book Club Meeting"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enevents 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Book Club Meeting"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enevents 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Book Club Meeting"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encontacts 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Contact"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encontacts 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Contact"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encontacts 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Contact"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encontacts 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Contact"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encontacts 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Contact"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encontacts 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Contact"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encontacts 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Contact"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enstores 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Where to buy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enstores 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Where to buy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enstores 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Where to buy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enstores 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Where to buy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enstores 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Where to buy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enstores 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Where to buy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enstores 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Where to buy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enabout 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "About us"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enabout 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "About us"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enabout 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "About us"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enabout 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "About us"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enabout 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "About us"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enabout 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "About us"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enabout 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "About us"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "endelivery 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Delivery and payment"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "endelivery 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Delivery and payment"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "endelivery 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Delivery and payment"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "endelivery 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Delivery and payment"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "endelivery 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Delivery and payment"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "endelivery 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Delivery and payment"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "endelivery 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Delivery and payment"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enterms 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Terms of sale"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enterms 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Terms of sale"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enterms 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Terms of sale"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enterms 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Terms of sale"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enterms 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Terms of sale"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enterms 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Terms of sale"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enterms 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Terms of sale"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enprivacy 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Privacy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enprivacy 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Privacy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enprivacy 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Privacy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enprivacy 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Privacy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enprivacy 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Privacy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enprivacy 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Privacy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enprivacy 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Privacy"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enlogin 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Sign in or register"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enlogin 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Sign in or register"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enlogin 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Sign in or register"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enlogin 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Sign in or register"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enlogin 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Sign in or register"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enlogin 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Sign in or register"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enlogin 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Sign in or register"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encartempty 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encartempty 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encartempty 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encartempty 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encartempty 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encartempty 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encartempty 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucart 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucart 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucart 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucart 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucart 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucart 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucart 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Корзина"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucheckout 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Оформление заказа"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucheckout 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Оформление заказа"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucheckout 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Оформление заказа"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucheckout 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Оформление заказа"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucheckout 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Оформление заказа"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucheckout 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Оформление заказа"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rucheckout 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Оформление заказа"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccount 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Мои заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccount 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Мои заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccount 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Мои заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccount 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Мои заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccount 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Мои заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccount 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Мои заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccount 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Мои заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccountdetail 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccountdetail 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccountdetail 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccountdetail 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccountdetail 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccountdetail 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "ruaccountdetail 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rupayment 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rupayment 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rupayment 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rupayment 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rupayment 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rupayment 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "rupayment 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ №1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encart 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encart 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encart 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encart 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encart 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encart 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encart 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Basket"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encheckout 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Checkout"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encheckout 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Checkout"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encheckout 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Checkout"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encheckout 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Checkout"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encheckout 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Checkout"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encheckout 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Checkout"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "encheckout 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Checkout"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccount 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "My orders"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccount 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "My orders"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccount 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "My orders"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccount 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "My orders"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccount 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "My orders"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccount 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "My orders"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccount 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "My orders"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccountdetail 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccountdetail 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccountdetail 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccountdetail 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccountdetail 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccountdetail 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enaccountdetail 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enpayment 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enpayment 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enpayment 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enpayment 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enpayment 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enpayment 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "enpayment 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "en",
+    "Order #1001"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказы"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1013 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1013"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1013 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1013"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1013 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1013"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1013 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1013"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1013 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1013"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1013 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1013"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1013 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1013"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1022 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1022"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1022 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1022"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1022 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1022"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1022 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1022"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1022 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1022"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1022 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1022"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminorders-1022 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Заказ № 1022"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "admincustomers 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Покупатели"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "admincustomers 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Покупатели"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "admincustomers 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Покупатели"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "admincustomers 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Покупатели"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "admincustomers 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Покупатели"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "admincustomers 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Покупатели"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "admincustomers 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Покупатели"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Товары и остатки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Товары и остатки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Товары и остатки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Товары и остатки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Товары и остатки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Товары и остатки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Товары и остатки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts-new 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый товар"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts-new 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый товар"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts-new 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый товар"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts-new 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый товар"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts-new 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый товар"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts-new 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый товар"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminproducts-new 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый товар"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новости"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новости"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новости"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новости"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новости"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новости"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новости"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents-new 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новая новость"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents-new 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новая новость"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents-new 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новая новость"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents-new 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новая новость"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents-new 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новая новость"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents-new 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новая новость"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminevents-new 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новая новость"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Баннеры"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Баннеры"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Баннеры"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Баннеры"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Баннеры"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Баннеры"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Баннеры"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners-new 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый баннер"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners-new 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый баннер"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners-new 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый баннер"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners-new 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый баннер"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners-new 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый баннер"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners-new 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый баннер"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminbanners-new 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Новый баннер"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings-tariff 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings-tariff 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings-tariff 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings-tariff 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings-tariff 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings-tariff 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminsettings-tariff 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Страницы и настройки"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminstaff 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Сотрудники"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminstaff 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Сотрудники"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminstaff 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Сотрудники"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminstaff 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Сотрудники"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminstaff 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Сотрудники"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminstaff 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Сотрудники"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminstaff 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Сотрудники"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminjournal 320",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Журнал действий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminjournal 375",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Журнал действий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminjournal 390",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Журнал действий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminjournal 768",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Журнал действий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminjournal 1024",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Журнал действий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminjournal 1366",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Журнал действий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "adminjournal 1920",
+   "ok": true,
+   "observed": [
+    0,
+    null,
+    "ru",
+    "Журнал действий"
+   ]
+  },
+  {
+   "test": "S-grid",
+   "rule": "48 × 7",
+   "ok": true,
+   "observed": 336
+  }
+ ],
+ "events": [
+  {
+   "time": 1797862942888,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797862942935,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797862943492,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/",
+   "details": "http://127.0.0.1:42862/alifba2/admin/"
+  },
+  {
+   "time": 1797862943512,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/",
+   "details": "http://127.0.0.1:42862/alifba2/admin/"
+  },
+  {
+   "time": 1797862943626,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797862943674,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797862944198,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/account/",
+   "details": "http://127.0.0.1:42862/alifba2/account/"
+  },
+  {
+   "time": 1797862944297,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797862944347,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/",
+   "details": "http://127.0.0.1:42862/alifba2/"
+  },
+  {
+   "time": 1797862945247,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e"
+  },
+  {
+   "time": 1797862945266,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/search/?q=e",
+   "details": "http://127.0.0.1:42862/alifba2/search/?q=e"
+  },
+  {
+   "time": 1797862946199,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797862946211,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797862947165,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797862947179,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797862948099,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/"
+  },
+  {
+   "time": 1797862948114,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/contacts/"
+  },
+  {
+   "time": 1797862949083,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/stores/"
+  },
+  {
+   "time": 1797862949096,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/stores/"
+  },
+  {
+   "time": 1797862950068,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/about/",
+   "details": "http://127.0.0.1:42862/alifba2/about/"
+  },
+  {
+   "time": 1797862950080,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/about/",
+   "details": "http://127.0.0.1:42862/alifba2/about/"
+  },
+  {
+   "time": 1797862950982,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/delivery/",
+   "details": "http://127.0.0.1:42862/alifba2/delivery/"
+  },
+  {
+   "time": 1797862950998,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/delivery/",
+   "details": "http://127.0.0.1:42862/alifba2/delivery/"
+  },
+  {
+   "time": 1797862951947,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/terms/",
+   "details": "http://127.0.0.1:42862/alifba2/terms/"
+  },
+  {
+   "time": 1797862951959,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/terms/",
+   "details": "http://127.0.0.1:42862/alifba2/terms/"
+  },
+  {
+   "time": 1797862952816,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/privacy/",
+   "details": "http://127.0.0.1:42862/alifba2/privacy/"
+  },
+  {
+   "time": 1797862952828,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/privacy/",
+   "details": "http://127.0.0.1:42862/alifba2/privacy/"
+  },
+  {
+   "time": 1797862953707,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797862953720,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/login/",
+   "details": "http://127.0.0.1:42862/alifba2/login/"
+  },
+  {
+   "time": 1797862954680,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/cart/"
+  },
+  {
+   "time": 1797862954693,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/cart/"
+  },
+  {
+   "time": 1797862955538,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797862955552,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/",
+   "details": "http://127.0.0.1:42862/alifba2/en/"
+  },
+  {
+   "time": 1797862956430,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e"
+  },
+  {
+   "time": 1797862956442,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/search/?q=e",
+   "details": "http://127.0.0.1:42862/alifba2/en/search/?q=e"
+  },
+  {
+   "time": 1797862957286,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797862957299,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/en/product/six-of-crows/"
+  },
+  {
+   "time": 1797862958179,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797862958193,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/",
+   "details": "http://127.0.0.1:42862/alifba2/en/events/chitatelskiy-klub/"
+  },
+  {
+   "time": 1797862959052,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/en/contacts/"
+  },
+  {
+   "time": 1797862959065,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/contacts/",
+   "details": "http://127.0.0.1:42862/alifba2/en/contacts/"
+  },
+  {
+   "time": 1797862959960,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/en/stores/"
+  },
+  {
+   "time": 1797862959974,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/stores/",
+   "details": "http://127.0.0.1:42862/alifba2/en/stores/"
+  },
+  {
+   "time": 1797862960817,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/about/",
+   "details": "http://127.0.0.1:42862/alifba2/en/about/"
+  },
+  {
+   "time": 1797862960834,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/about/",
+   "details": "http://127.0.0.1:42862/alifba2/en/about/"
+  },
+  {
+   "time": 1797862961684,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/delivery/",
+   "details": "http://127.0.0.1:42862/alifba2/en/delivery/"
+  },
+  {
+   "time": 1797862961694,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/delivery/",
+   "details": "http://127.0.0.1:42862/alifba2/en/delivery/"
+  },
+  {
+   "time": 1797862962541,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/terms/",
+   "details": "http://127.0.0.1:42862/alifba2/en/terms/"
+  },
+  {
+   "time": 1797862962554,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/terms/",
+   "details": "http://127.0.0.1:42862/alifba2/en/terms/"
+  },
+  {
+   "time": 1797862963428,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/privacy/",
+   "details": "http://127.0.0.1:42862/alifba2/en/privacy/"
+  },
+  {
+   "time": 1797862963440,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/privacy/",
+   "details": "http://127.0.0.1:42862/alifba2/en/privacy/"
+  },
+  {
+   "time": 1797862964310,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/login/",
+   "details": "http://127.0.0.1:42862/alifba2/en/login/"
+  },
+  {
+   "time": 1797862964325,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/login/",
+   "details": "http://127.0.0.1:42862/alifba2/en/login/"
+  },
+  {
+   "time": 1797862965201,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/en/cart/"
+  },
+  {
+   "time": 1797862965214,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/en/cart/"
+  },
+  {
+   "time": 1797862966115,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797862966128,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/product/six-of-crows/",
+   "details": "http://127.0.0.1:42862/alifba2/product/six-of-crows/"
+  },
+  {
+   "time": 1797862966421,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/cart/"
+  },
+  {
+   "time": 1797862966432,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/cart/"
+  },
+  {
+   "time": 1797862967304,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/checkout/",
+   "details": "http://127.0.0.1:42862/alifba2/checkout/"
+  },
+  {
+   "time": 1797862967317,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/checkout/",
+   "details": "http://127.0.0.1:42862/alifba2/checkout/"
+  },
+  {
+   "time": 1797862968251,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/account/",
+   "details": "http://127.0.0.1:42862/alifba2/account/"
+  },
+  {
+   "time": 1797862968272,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/account/",
+   "details": "http://127.0.0.1:42862/alifba2/account/"
+  },
+  {
+   "time": 1797862969269,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/account/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/account/?order=1001"
+  },
+  {
+   "time": 1797862969285,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/account/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/account/?order=1001"
+  },
+  {
+   "time": 1797862970284,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/payment/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/payment/?order=1001"
+  },
+  {
+   "time": 1797862970301,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/payment/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/payment/?order=1001"
+  },
+  {
+   "time": 1797862971303,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/en/cart/"
+  },
+  {
+   "time": 1797862971317,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/cart/",
+   "details": "http://127.0.0.1:42862/alifba2/en/cart/"
+  },
+  {
+   "time": 1797862972198,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/checkout/",
+   "details": "http://127.0.0.1:42862/alifba2/en/checkout/"
+  },
+  {
+   "time": 1797862972210,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/checkout/",
+   "details": "http://127.0.0.1:42862/alifba2/en/checkout/"
+  },
+  {
+   "time": 1797862973081,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/account/",
+   "details": "http://127.0.0.1:42862/alifba2/en/account/"
+  },
+  {
+   "time": 1797862973097,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/account/",
+   "details": "http://127.0.0.1:42862/alifba2/en/account/"
+  },
+  {
+   "time": 1797862974083,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/account/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/en/account/?order=1001"
+  },
+  {
+   "time": 1797862974099,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/account/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/en/account/?order=1001"
+  },
+  {
+   "time": 1797862975100,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/payment/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/en/payment/?order=1001"
+  },
+  {
+   "time": 1797862975117,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/en/payment/?order=1001",
+   "details": "http://127.0.0.1:42862/alifba2/en/payment/?order=1001"
+  },
+  {
+   "time": 1797862976085,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#orders",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#orders"
+  },
+  {
+   "time": 1797862976944,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#orders/1013",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#orders/1013"
+  },
+  {
+   "time": 1797862977845,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#orders/1022",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#orders/1022"
+  },
+  {
+   "time": 1797862978777,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#customers",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#customers"
+  },
+  {
+   "time": 1797862979625,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#products",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#products"
+  },
+  {
+   "time": 1797862980563,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#products/new",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#products/new"
+  },
+  {
+   "time": 1797862981481,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#events",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#events"
+  },
+  {
+   "time": 1797862982378,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#events/new",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#events/new"
+  },
+  {
+   "time": 1797862983210,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#banners",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#banners"
+  },
+  {
+   "time": 1797862984045,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#banners/new",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#banners/new"
+  },
+  {
+   "time": 1797862984929,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#settings",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#settings"
+  },
+  {
+   "time": 1797862985776,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#settings/tariff",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#settings/tariff"
+  },
+  {
+   "time": 1797862986709,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#staff",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#staff"
+  },
+  {
+   "time": 1797862987542,
+   "kind": "navigation",
+   "page": "http://127.0.0.1:42862/alifba2/admin/#journal",
+   "details": "http://127.0.0.1:42862/alifba2/admin/#journal"
+  }
+ ]
+}

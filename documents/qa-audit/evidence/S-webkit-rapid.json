@@ -1,0 +1,290 @@
+{
+ "mode": "verify",
+ "engineName": "webkit",
+ "browser": "27.2",
+ "base": "http://127.0.0.1:42861/alifba2",
+ "completed": true,
+ "ok": false,
+ "errors": [
+  "/127.0.0.1:42861/alifba2/search/__next.!KHJ1KQ.search.__PAGE__.txt?q=e&_rsc=O9MHX-yVwS1s9150 due to access control checks.",
+  "/127.0.0.1:42861/alifba2/search/ due to access control checks.",
+  "/127.0.0.1:42861/alifba2/en/search/?q=e due to access control checks.",
+  "/127.0.0.1:42861/alifba2/en/search/ due to access control checks."
+ ],
+ "checks": [
+  {
+   "test": "S-06",
+   "rule": "escape 1366",
+   "ok": true,
+   "observed": [
+    true,
+    [
+     "BODY",
+     "",
+     "ПРОДАЖИ\nЗаказы\nПокупатели",
+     "3px none rgb(36, 36, 48)"
+    ],
+    [
+     "BODY",
+     "",
+     "ПРОДАЖИ\nЗаказы\nПокупатели",
+     "3px none rgb(36, 36, 48)"
+    ]
+   ]
+  },
+  {
+   "test": "S-05",
+   "rule": "alert 1366",
+   "ok": true,
+   "observed": {
+    "notices": [
+     "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/."
+    ],
+    "saveButton": {
+     "x": 292.96875,
+     "y": 657,
+     "w": 105.796875,
+     "h": 41,
+     "visible": true,
+     "owner": "BUTTON",
+     "clickable": true
+    },
+    "alertVisible": false,
+    "dimensions": {
+     "delta": 0,
+     "spill": [],
+     "small": [
+      [
+       "← Товары и остатки",
+       142,
+       21
+      ],
+      [
+       "№1004",
+       46,
+       18
+      ]
+     ],
+     "demo": [
+      "123456"
+     ],
+     "lang": "ru",
+     "title": "Товары и остатки · Менеджер · Alifba",
+     "h1": "Редактировать товар"
+    }
+   }
+  },
+  {
+   "test": "S-05",
+   "rule": "recovery 1366",
+   "ok": true,
+   "observed": {
+    "remaining": [
+     [
+      "DIV",
+      "__next-route-announcer__",
+      "",
+      ""
+     ]
+    ],
+    "success": "Изменения сохранены"
+   }
+  },
+  {
+   "test": "S-06",
+   "rule": "escape 375",
+   "ok": true,
+   "observed": [
+    true,
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ],
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ]
+   ]
+  },
+  {
+   "test": "S-05",
+   "rule": "alert 375",
+   "ok": true,
+   "observed": {
+    "notices": [
+     "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/."
+    ],
+    "saveButton": {
+     "x": 14,
+     "y": 657,
+     "w": 179.234375,
+     "h": 41,
+     "visible": true,
+     "owner": "BUTTON",
+     "clickable": true
+    },
+    "alertVisible": false,
+    "dimensions": {
+     "delta": 0,
+     "spill": [],
+     "small": [
+      [
+       "← Товары и остатки",
+       142,
+       21
+      ],
+      [
+       "№1004",
+       46,
+       18
+      ]
+     ],
+     "demo": [
+      "123456"
+     ],
+     "lang": "ru",
+     "title": "Товары и остатки · Менеджер · Alifba",
+     "h1": "Редактировать товар"
+    }
+   }
+  },
+  {
+   "test": "S-05",
+   "rule": "recovery 375",
+   "ok": true,
+   "observed": {
+    "remaining": [
+     [
+      "DIV",
+      "__next-route-announcer__",
+      "",
+      ""
+     ]
+    ],
+    "success": "Изменения сохранены"
+   }
+  },
+  {
+   "test": "S-06",
+   "rule": "escape 320",
+   "ok": true,
+   "observed": [
+    true,
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ],
+    [
+     "BODY",
+     "",
+     "Товары и остатки\nДобавить",
+     "3px none rgb(36, 36, 48)"
+    ]
+   ]
+  },
+  {
+   "test": "S-05",
+   "rule": "alert 320",
+   "ok": true,
+   "observed": {
+    "notices": [
+     "Укажите ссылку на карточку товара вида https://www.ozon.ru/product/123456/."
+    ],
+    "saveButton": {
+     "x": 14,
+     "y": 657,
+     "w": 151.734375,
+     "h": 41,
+     "visible": true,
+     "owner": "BUTTON",
+     "clickable": true
+    },
+    "alertVisible": false,
+    "dimensions": {
+     "delta": 0,
+     "spill": [],
+     "small": [
+      [
+       "← Товары и остатки",
+       142,
+       21
+      ],
+      [
+       "№1004",
+       46,
+       18
+      ]
+     ],
+     "demo": [
+      "123456"
+     ],
+     "lang": "ru",
+     "title": "Товары и остатки · Менеджер · Alifba",
+     "h1": "Редактировать товар"
+    }
+   }
+  },
+  {
+   "test": "S-05",
+   "rule": "recovery 320",
+   "ok": true,
+   "observed": {
+    "remaining": [
+     [
+      "DIV",
+      "__next-route-announcer__",
+      "",
+      ""
+     ]
+    ],
+    "success": "Изменения сохранены"
+   }
+  },
+  {
+   "test": "S-02",
+   "rule": "/delivery/ returns",
+   "ok": true,
+   "observed": [
+    "http://127.0.0.1:42861/alifba2/en/delivery/#returns",
+    {
+     "x": 17,
+     "y": 21.625,
+     "width": 341,
+     "height": 268.3125
+    }
+   ]
+  },
+  {
+   "test": "S-02",
+   "rule": "/en/delivery/ returns",
+   "ok": true,
+   "observed": [
+    "http://127.0.0.1:42861/alifba2/delivery/#returns",
+    {
+     "x": 17,
+     "y": 21.625,
+     "width": 341,
+     "height": 292.3125
+    }
+   ]
+  },
+  {
+   "test": "S-02",
+   "rule": " page 2",
+   "ok": true,
+   "observed": "http://127.0.0.1:42861/alifba2/en/search/?q=e&page=2#search-results"
+  },
+  {
+   "test": "S-02",
+   "rule": "/en page 2",
+   "ok": true,
+   "observed": "http://127.0.0.1:42861/alifba2/search/?q=e&page=2#search-results"
+  }
+ ]
+}

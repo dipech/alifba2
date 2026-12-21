@@ -29,14 +29,21 @@ export function LanguageSwitch() {
   const [hash, setHash] = useState('');
   useEffect(() => {
     function update() { setHash(window.location.hash); }
+    // Next links can update the fragment with pushState, without a hashchange event.
+    function follow(event: MouseEvent) {
+      const link = event.target instanceof Element && event.target.closest('a');
+      if (link && link.pathname === location.pathname && !event.ctrlKey && !event.metaKey) setHash(link.hash);
+    }
+    document.addEventListener('click', follow, true);
     update();
     window.addEventListener('hashchange', update);
     window.addEventListener('popstate', update);
     return () => {
+      document.removeEventListener('click', follow, true);
       window.removeEventListener('hashchange', update);
       window.removeEventListener('popstate', update);
     };
-  }, [pathname]);
+  }, [pathname, params]);
 
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
   const path = basePath && pathname.startsWith(basePath + '/') ? pathname.slice(basePath.length) : pathname;
@@ -48,7 +55,16 @@ export function LanguageSwitch() {
     {(['ru', 'en'] as const).map(language =>
       language === locale
         ? <span key={language} aria-current="true">{language.toUpperCase()}</span>
-        : <Link key={language} prefetch={false} href={localizedPath(language, neutral) + suffix}>{language.toUpperCase()}</Link>
+        : <Link key={language} prefetch={false} onClick={event => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            window.dispatchEvent(new Event('alifba-language'));
+            if (hash !== location.hash) {
+              event.preventDefault();
+              const url = new URL(event.currentTarget.href);
+              url.hash = location.hash;
+              location.assign(url);
+            }
+          }} href={localizedPath(language, neutral) + suffix}>{language.toUpperCase()}</Link>
     )}
   </nav>;
 }

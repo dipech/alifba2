@@ -7,10 +7,14 @@ import { MapPin, Phone, UserRound } from 'lucide-react';
 import { CartLink } from './cart';
 import { HeaderSearch } from './header';
 import { LanguageSwitch, useLocale } from './locale';
-import { contact, media, socials } from '../lib/shop';
+import { media } from '../lib/shop';
+import { useStore } from './store';
+import './account.css';
 
 export function Header() {
-  const { t, href } = useLocale();
+  const { t, href, locale } = useLocale();
+  const { db: { contact }, user } = useStore();
+  const staff = user && user.role !== 'customer';
   return <header>
     <div className="utility-bar">
       <div className="container utility-inner">
@@ -21,7 +25,9 @@ export function Header() {
         </nav>
         <a className="utility-phone" href={`tel:${contact.tel}`}><Phone size={15} /> {contact.phone}</a>
         <Suspense><LanguageSwitch /></Suspense>
-        <Link href={href('/login/')} className="utility-login"><UserRound size={16} /> {t('Вход')}</Link>
+        <Link prefetch={false} href={staff ? '/admin/' : href(user ? '/account/' : '/login/')} className="utility-login" title={user?.email}>
+          <UserRound size={16} /> {staff ? (locale === 'ru' ? 'Управление' : 'Admin') : user ? (locale === 'ru' ? 'Мои заказы' : 'My orders') : t('Вход')}
+        </Link>
       </div>
     </div>
     <div className="container header-main">
@@ -36,7 +42,8 @@ export function Header() {
 }
 
 export function Footer() {
-  const { t, href } = useLocale();
+  const { t, href, locale } = useLocale();
+  const { db: { contact, socials } } = useStore();
   return <footer className="footer"><div className="container">
     <div className="footer-main">
       <div className="footer-brand">
@@ -47,7 +54,11 @@ export function Footer() {
         <Link href={href('/about/')}>{t('О нас')}</Link>
         <Link href={href('/stores/')}>{t('Магазины')}</Link>
         <Link href={href('/delivery/')}>{t('Доставка и оплата')}</Link>
+        <Link href={href('/delivery/#returns')}>{locale === 'ru' ? 'Возврат' : 'Returns'}</Link>
+        <Link href={href('/terms/')}>{locale === 'ru' ? 'Условия покупки' : 'Terms of sale'}</Link>
+        <Link href={href('/privacy/')}>{locale === 'ru' ? 'Конфиденциальность' : 'Privacy'}</Link>
         <Link href={href('/contacts/?topic=jobs')}>{t('Вакансии')}</Link>
+        <Link href={href('/contacts/?topic=wholesale')}>{t('Опт и скидки')}</Link>
         <Link href={href('/contacts/')}>{t('Контакты')}</Link>
       </nav>
       <div className="footer-contacts">

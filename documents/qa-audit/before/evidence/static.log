@@ -1,0 +1,89 @@
+
+> alifba@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 1154ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1006ms
+  Running TypeScript ...
+  Finished TypeScript in 1356ms ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/108) ...
+  Generating static pages using 11 workers (27/108) 
+  Generating static pages using 11 workers (54/108) 
+  Generating static pages using 11 workers (81/108) 
+✓ Generating static pages using 11 workers (108/108) in 243ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /account
+├ ○ /admin
+├ ○ /cart
+├ ○ /catalog
+├   /catalog/[category]
+│ ├ ● /catalog/books
+│ ├ ● /catalog/stationery
+│ ├ ● /catalog/toys
+│ └ ● /catalog/creative
+├ ○ /checkout
+├ ○ /contacts
+├ ○ /delivery
+├ ○ /en
+├ ○ /en/about
+├ ○ /en/account
+├ ○ /en/cart
+├ ○ /en/catalog
+├   /en/catalog/[category]
+│ ├ ● /en/catalog/books
+│ ├ ● /en/catalog/stationery
+│ ├ ● /en/catalog/toys
+│ └ ● /en/catalog/creative
+├ ○ /en/checkout
+├ ○ /en/contacts
+├ ○ /en/delivery
+├ ○ /en/events
+├   /en/events/[slug]
+│ ├ ● /en/events/dagestanskiy-nindzya
+│ ├ ● /en/events/imam-shamil
+│ ├ ● /en/events/chitatelskiy-klub
+│ └ ● /en/events/akvarelnaya-studiya
+├ ○ /en/login
+├ ○ /en/payment
+├ ○ /en/privacy
+├ ○ /en/product
+├   /en/product/[slug]
+│ ├ ● /en/product/six-of-crows
+│ ├ ● /en/product/atomic-habits
+│ ├ ● /en/product/1984
+│ └ ● [+25 more paths]
+├ ○ /en/search
+├ ○ /en/stores
+├ ○ /en/terms
+├ ○ /events
+├   /events/[slug]
+│ ├ ● /events/dagestanskiy-nindzya
+│ ├ ● /events/imam-shamil
+│ ├ ● /events/chitatelskiy-klub
+│ └ ● /events/akvarelnaya-studiya
+├ ○ /login
+├ ○ /payment
+├ ○ /privacy
+├ ○ /product
+├   /product/[slug]
+│ ├ ● /product/six-of-crows
+│ ├ ● /product/atomic-habits
+│ ├ ● /product/1984
+│ └ ● [+25 more paths]
+├ ○ /search
+├ ○ /stores
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
