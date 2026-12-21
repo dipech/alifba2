@@ -13,7 +13,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.ts",
     "test:browser": "node tests/browser.mjs",
-    "test:tabs": "node tests/concurrency.mjs"
+    "test:tabs": "node tests/concurrency.mjs",
+    "test:requirements": "node --import tsx tests/requirements-coverage.ts && node tests/requirements.mjs"
   },
   "dependencies": {
     "@fontsource/fira-sans": "^5.2.0",
@@ -21,7 +22,8 @@
     "lucide-react": "^0.577.0",
     "next": "^16.4.6",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
