@@ -2,8 +2,8 @@ import { stringify } from 'yaml';
 import type { Section } from './types';
 
 // Increase only when publishing a new round of review, never on a routine build.
-export const revision = 1;
-export const sourceVersion = '1.4';
+export const revision = 2;
+export const sourceVersion = '1.5';
 export const documentId = 'alifba-requirements';
 export const sourceFile = 'documents/Alifba_требования_и_реализованные_доработки_2026-11-25.md';
 

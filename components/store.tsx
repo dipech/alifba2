@@ -1,7 +1,7 @@
 'use client';
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
-import { emptyDatabase, seed } from '../lib/seed';
+import { emptyDatabase, ensureCashier, seed } from '../lib/seed';
 import { updateDefaultPages } from '../lib/content';
 import { addUser, migrateProvider, nextDue, normalizeEmail, processDue } from '../lib/operations';
 import { check, DAY, uid, type Database, type User } from '../lib/model';
@@ -25,6 +25,7 @@ function load(raw: string | null): Database {
   if (raw !== null) {
     const value = JSON.parse(raw);
     check(value?.version === 1 && Array.isArray(value.orders), 'Неизвестная версия данных магазина');
+    ensureCashier(value);
     migrateProvider(value);
     updateDefaultPages(value.pages);
     return value;

@@ -1,10 +1,10 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { AlertCircle, ArrowLeft, ChevronRight, Edit3, PackageCheck, Truck } from 'lucide-react';
 import { DAY, HOUR, check, stockShortage, type Order, type Status } from '../lib/model';
 import { outsideDeliveryArea } from '../lib/recipient';
-import { advance, cancel, correct, recheck, retryReceipt } from '../lib/operations';
+import { advance, cancel, canCashierCancel, correct, recheck, retryReceipt } from '../lib/operations';
 import { AdminDialog, AdminSearch, Blank, date, field, money, type AdminForm } from './admin-ui';
 import { LogList } from './admin-users';
 import { Returns } from './admin-returns';
@@ -56,6 +56,11 @@ const tabGroups = [
   { name: 'Требуют внимания', tabs: attentionTabs },
 ];
 
+const pickupTabs = [{
+  name: 'Этап заказа',
+  tabs: { all: 'Все', new: 'Новые', packing: 'В сборке', ready: 'К выдаче', done: 'Выполненные', cancelled: 'Отменённые' },
+}];
+
 // An open request temporarily takes the place of the fulfilment stage in the list.
 function queue(o: Order) {
   if (o.cancelRequest) return 'cancellation';
@@ -64,11 +69,11 @@ function queue(o: Order) {
   return o.status;
 }
 
-function matches(o: Order, filter: Filter) {
+function matches(o: Order, filter: Filter, cashier: boolean) {
   if (filter === 'all') return true;
   if (filter === 'overdue') return overdue(o);
   if (filter === 'reconcile') return reconcile(o);
-  return queue(o) === filter;
+  return (cashier ? o.status : queue(o)) === filter;
 }
 
 function Stage({ order: o }: { order: Order }) {
@@ -77,15 +82,18 @@ function Stage({ order: o }: { order: Order }) {
 }
 
 function OrderRow({ order: o }: { order: Order }) {
-  const { db } = useStore();
+  const { db, user } = useStore();
+  const cashier = user?.role === 'cashier';
   const group = queue(o);
-  const attention = [
+  const attention = cashier ? [
+    o.cancelRequest && 'Выдача приостановлена', overdue(o) && attentionTabs.overdue,
+  ].filter(Boolean) : [
     group === 'cancellation' && 'Запрос на отмену', group === 'refusal' && 'Отказ в пути',
     group === 'returns' && 'Заявка на возврат', overdue(o) && attentionTabs.overdue, reconcile(o) && attentionTabs.reconcile,
   ].filter(Boolean);
   return <a className="admin-order-row" href={'#orders/' + o.id}>
     <div className="admin-number"><strong>№ {o.id}</strong><span className="admin-sub">{date(o.created)}</span></div>
-    <div className="admin-contact">{o.name}<span className="admin-sub">{db.users.find(c => c.id === o.userId)?.email ?? o.email}</span></div>
+    <div className="admin-contact">{o.name}<span className="admin-sub">{cashier ? o.phone : db.users.find(c => c.id === o.userId)?.email ?? o.email}</span></div>
     <div className="admin-get">{o.method === 'delivery' ? <><Truck size={16} /> {o.carrier}</> :
       <><PackageCheck size={16}/> {o.storeName.split(',')[0]}</>}</div>
     <div className="admin-row-stage"><Stage order={o} />
@@ -97,12 +105,14 @@ function OrderRow({ order: o }: { order: Order }) {
 }
 
 export function AdminOrders({ id }: { id?: string }) {
-  const { db } = useStore();
+  const { db, user } = useStore();
+  const cashier = user?.role === 'cashier';
+  const orders = useMemo(() => cashier ? db.orders.filter(o => o.method === 'pickup') : db.orders, [cashier, db.orders]);
   // Storage deadlines flag orders without mutating their status or releasing stock.
   const [lastDeadline, setLastDeadline] = useState(0);
   useEffect(() => {
     const now = Date.now();
-    const deadlines = db.orders.flatMap(o => {
+    const deadlines = orders.flatMap(o => {
       if (o.status === 'ready' && o.readyAt) return [o.readyAt + 7 * DAY];
       if (o.payment === 'pending') return [o.created + HOUR];
       return deadlinesFor(o);
@@ -110,34 +120,34 @@ export function AdminOrders({ id }: { id?: string }) {
     if (!deadlines.length) return;
     const timer = window.setTimeout(() => setLastDeadline(Date.now()), Math.min(...deadlines) - now + 20);
     return () => window.clearTimeout(timer);
-  }, [db.orders, lastDeadline]);
+  }, [orders, lastDeadline]);
   const [filter, setFilter] = useState<Filter>('all');
   const [store, setStore] = useState('');
   const [query, setQuery] = useState('');
   if (id) {
-    const order = db.orders.find(o => o.id === id);
+    const order = orders.find(o => o.id === id);
     return <div className="admin-stack">
       <a href="#orders" className="admin-back"><ArrowLeft size={17}/> К списку заказов</a>
       {order ? <OrderDetail key={order.id} order={order} /> : <Blank>Заказ не найден</Blank>}
     </div>;
   }
   const number = query.replace(/[№#\s]/g, '');
-  const results = db.orders.filter(o =>
+  const results = orders.filter(o =>
     (!store || (o.method === 'pickup' ? String(o.store) : 'delivery') === store) &&
     o.id.includes(number));
-  const groups = tabGroups.map(({ name, tabs }) => ({
+  const groups = (cashier ? pickupTabs : tabGroups).map(({ name, tabs }) => ({
     name,
     tabs: (Object.entries(tabs) as [Filter, string][]).map(([key, title]) => ({
       key, title,
-      count: results.filter(o => matches(o, key)).length,
+      count: results.filter(o => matches(o, key, cashier)).length,
     })),
   }));
-  const visible = results.filter(o => matches(o, filter));
+  const visible = results.filter(o => matches(o, filter, cashier));
   function clear() { setFilter('all'); setStore(''); setQuery(''); }
   const active = filter !== 'all' || query || store;
   return <div className="admin-stack">
     <div className="admin-title">
-      <h1>Заказы</h1>
+      <h1>{cashier ? 'Самовывоз' : 'Заказы'}</h1>
       {active ? <button className="admin-link" onClick={clear}>Сбросить фильтры</button> : null}
     </div>
     <div className="admin-panel admin-order-list">
@@ -156,14 +166,14 @@ export function AdminOrders({ id }: { id?: string }) {
       </div>
       <div className="admin-filters">
         <AdminSearch label="Номер заказа" query={query} setQuery={setQuery} />
-        <select value={store} aria-label="Способ получения" onChange={e => setStore(e.target.value)}>
-          <option value="">Все способы получения</option>
-          <option value="delivery">Доставка</option>
-          {db.stores.map((entry, index) => <option value={index} key={index}>Самовывоз · {entry.address.split(',')[0]}</option>)}
+        <select value={store} aria-label={cashier ? 'Точка выдачи' : 'Способ получения'} onChange={e => setStore(e.target.value)}>
+          <option value="">{cashier ? 'Все точки выдачи' : 'Все способы получения'}</option>
+          {!cashier && <option value="delivery">Доставка</option>}
+          {db.stores.map((entry, index) => <option value={index} key={index}>{!cashier && 'Самовывоз · '}{entry.address.split(',')[0]}</option>)}
         </select>
       </div>
       <div className="admin-order-row admin-columns" aria-hidden>
-        <span>Заказ</span><span>Получатель</span><span>Получение</span><span>Статус</span><span className="admin-total">Сумма</span>
+        <span>Заказ</span><span>Получатель</span><span>{cashier ? 'Точка выдачи' : 'Получение'}</span><span>Статус</span><span className="admin-total">Сумма</span>
       </div>
       {visible.map(o => <OrderRow key={o.id} order={o} />)}
       {!visible.length && <Blank>Заказы не найдены</Blank>}
@@ -172,12 +182,13 @@ export function AdminOrders({ id }: { id?: string }) {
 }
 
 function OrderDetail({ order: o }: { order: Order }) {
-  const { db } = useStore();
+  const { db, user } = useStore();
+  const cashier = user?.role === 'cashier';
   const [dialog, open] = useState<AdminForm>();
   const customer = db.users.find(u => u.id === o.userId);
   const delivery = o.method === 'delivery';
   const canCancel = !o.shipped && o.status !== 'cancelled' && o.status !== 'done';
-  const shortage = canCancel && stockShortage(db, o).map(line => line.name);
+  const shortage = canCancel ? stockShortage(db, o).map(line => line.name) : [];
   const awaiting = o.payment === 'active' || o.payment === 'pending';
   function edit() {
     open({
@@ -208,7 +219,7 @@ function OrderDetail({ order: o }: { order: Order }) {
       title: 'Отмена заказа № ' + o.id, submit: awaiting ? 'Запросить отмену' : 'Подтвердить отмену', danger: true,
       fields: <>
         <div className="admin-notice warn">{o.payment === 'paid' ?
-          <>Кассиру будет передано поручение на {money(o.total)}{delivery ? ' с учётом доставки' : ''}. Подтверждение возврата появится отдельно.</> :
+          <>К возврату {money(o.total)}{delivery ? ' с учётом доставки' : ''}. Подтверждение возврата появится отдельно.</> :
           awaiting ? 'Сборка остановится. Резерв сохранится до проверки платежа.' : 'Резерв будет снят. Возобновить заказ после отмены нельзя.'}</div>
         <label className="admin-field">Причина отмены<textarea name="reason" defaultValue={o.cancelRequest} required maxLength={500}/></label>
       </>,
@@ -220,20 +231,32 @@ function OrderDetail({ order: o }: { order: Order }) {
       },
     });
   }
+  const items = (
+    <section className="admin-panel admin-stack">
+      <h2>Состав заказа</h2>
+      {o.lines.map(line => <div key={line.id} className="admin-line">
+        <div>{line.name}<span className="admin-sub">Арт. {line.id} · {line.quantity} × {money(line.price)}</span></div>
+        <strong>{money(line.quantity * line.price)}</strong>
+      </div>)}
+      {!cashier && <div className="admin-line"><span>{delivery ? 'Доставка' : 'Самовывоз'}</span><span>{money(o.tariff)}</span></div>}
+      <div className="admin-line"><strong>Итого</strong><strong>{money(o.total)}</strong></div>
+    </section>
+  );
   return <>
     <div className="admin-title">
       <div><div className="admin-actions"><h1>Заказ № {o.id}</h1><Stage order={o} /></div>
         <span className="admin-sub">{date(o.created)} · {o.locale.toUpperCase()}</span></div>
 
     </div>
-    {shortage && shortage.length > 0 && <div className="admin-notice alert">Остаток меньше резерва. Проверьте товары до передачи заказа — {shortage.join(', ')}.</div>}
-    {o.cancelRequest && <div className="admin-panel admin-stack">
+    {shortage.length > 0 && <div className="admin-notice alert">{cashier ? 'Выдача приостановлена. Сообщите менеджеру о нехватке товара' : 'Остаток меньше резерва. Проверьте товары до передачи заказа'} — {shortage.join(', ')}.</div>}
+    {cashier && o.cancelRequest && <div className="admin-notice alert">Покупатель запросил отмену. Выдача приостановлена до решения менеджера.</div>}
+    {!cashier && o.cancelRequest && <div className="admin-panel admin-stack">
       <h2>Запрос на отмену</h2><p>{o.cancelRequest}</p>
       {awaiting ? <p>Ожидаем сверки платежа, заказ остаётся в резерве.</p> :
         <div><button className="admin-btn danger" onClick={cancelOrder}>Подтвердить отмену</button></div>}
     </div>}
     {o.cancelReason && <div className="admin-notice">Причина отмены — {o.cancelReason}</div>}
-    {overdue(o) && <div className="admin-notice warn">Срок хранения истёк. Заказ остаётся в резерве. Свяжитесь с покупателем.</div>}
+    {overdue(o) && !o.cancelRequest && !shortage.length && <div className="admin-notice warn">Срок хранения истёк. Заказ остаётся в резерве. {cashier ? 'Заказ можно выдать до его отмены.' : 'Свяжитесь с покупателем.'}</div>}
     <div className="admin-details">
       <div className="admin-stack">
         <section className="admin-panel admin-stack">
@@ -245,21 +268,17 @@ function OrderDetail({ order: o }: { order: Order }) {
           {o.track && <p>Трек-номер — <strong>{o.track}</strong></p>}
           {o.readyAt && o.status === 'ready' && <p>Срок хранения до {date(o.readyAt + 7 * DAY)}</p>}
           {o.refusal && <div className="admin-notice warn">Отказ в пути — {o.refusal}</div>}
+          {cashier && <>
+            <div><span className="admin-sub">Получатель</span><strong>{o.name}</strong><p>{o.phone}</p></div>
+            <div className="admin-row"><span>{o.payment === 'unpaid' && canCancel ? 'К оплате' : paymentLabel(o)}</span><strong>{money(o.total)}</strong></div>
+          </>}
           {!o.cancelRequest && <NextActions order={o} open={open}/>}
-          {canCancel && !o.cancelRequest && <div><button className="admin-link" onClick={cancelOrder}>Отменить заказ</button></div>}
+          {(cashier ? canCashierCancel(o) : canCancel && !o.cancelRequest) && <div><button className="admin-link" onClick={cancelOrder}>Отменить заказ</button></div>}
         </section>
-        <section className="admin-panel admin-stack">
-          <h2>Состав заказа</h2>
-          {o.lines.map(line => <div key={line.id} className="admin-line">
-            <div>{line.name}<span className="admin-sub">Арт. {line.id} · {line.quantity} × {money(line.price)}</span></div>
-            <strong>{money(line.quantity * line.price)}</strong>
-          </div>)}
-          <div className="admin-line"><span>{delivery ? 'Доставка' : 'Самовывоз'}</span><span>{money(o.tariff)}</span></div>
-          <div className="admin-line"><strong>Итого</strong><strong>{money(o.total)}</strong></div>
-        </section>
-        <Returns order={o} open={open} />
+        {!cashier && items}
+        {!cashier && <Returns order={o} open={open} />}
       </div>
-      <div className="admin-stack">
+      {cashier ? items : <div className="admin-stack">
         <section className="admin-panel admin-stack">
           <div className="admin-row">
             <h2>Получатель</h2>
@@ -275,7 +294,7 @@ function OrderDetail({ order: o }: { order: Order }) {
           <h2>История заказа</h2>
           <LogList logs={db.logs.filter(log => log.target === o.id)} />
         </section>
-      </div>
+      </div>}
     </div>
     {dialog && <AdminDialog form={dialog} close={() => open(undefined)} />}
   </>;
@@ -303,12 +322,13 @@ function PaymentPanel({ order: o }: { order: Order }) {
 }
 
 function NextActions({ order: o, open }: OrderActions) {
-  const { run, db } = useStore();
+  const { run, db, user } = useStore();
+  const cashier = user?.role === 'cashier';
   const pickup = o.method === 'pickup';
   const paid = o.payment === 'paid';
   function confirm(action: Parameters<typeof advance>[3], title: string, submit: string, description: string) {
     open({
-      title, submit, fields: <p>{description}</p>,
+      title, submit, fields: <p>{cashier && <strong>Заказ № {o.id} · {o.name}<br /></strong>}{description}</p>,
       command: () => (db, actor) => advance(db, actor, o.id, action),
     });
   }
@@ -339,6 +359,7 @@ function NextActions({ order: o, open }: OrderActions) {
   if (o.dispute) return <p className="admin-notice warn">Требуется сверка оплаты.</p>;
   if (o.status === 'new' && !paid && !pickup) return <p className="admin-notice">Сборка доступна после подтверждения оплаты.</p>;
   if (o.status === 'done' || o.status === 'cancelled') return null;
+  if (cashier && (o.status !== 'ready' || stockShortage(db, o).length)) return null;
   if (pickup && o.status !== 'new' && stockShortage(db, o).length) {
     return <div className="admin-notice warn">
       <p>Сначала сверьте остаток. Если товара нет, свяжитесь с покупателем для отмены.</p>
@@ -361,7 +382,7 @@ function NextActions({ order: o, open }: OrderActions) {
       : <button className="admin-btn primary" onClick={ship}>Отправить заказ</button>)}
     {o.status === 'ready' && (paid ?
       <button className="admin-btn primary" onClick={() => confirm('issue', 'Выдача заказа', 'Подтвердить выдачу',
-        'Подтвердите передачу всего заказа покупателю или его представителю.')}>Выдать заказ</button>
+        'Подтвердите передачу всего заказа покупателю. Для выдачи представителю требуется разрешение менеджера.')}>Выдать заказ</button>
       : <button className="admin-btn primary" onClick={() => confirm('collect', 'Расчёт в магазине', 'Подтвердить оплату',
         'Подтвердите, что на кассе получено ' + money(o.total) + '. Выдача отмечается отдельно.')}>Отметить оплату</button>)}
     {o.status === 'sent' && <>

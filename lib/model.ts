@@ -1,6 +1,6 @@
 import type { Content } from './content';
 
-export type Role = 'customer' | 'manager' | 'admin';
+export type Role = 'customer' | 'cashier' | 'manager' | 'admin';
 export type User = { id: string; email: string; role: Role; blocked: boolean; verified: boolean };
 export type Session = { id: string; userId: string; expires: number };
 export type Status = 'new' | 'packing' | 'ready' | 'sent' | 'done' | 'cancelled';
@@ -109,8 +109,8 @@ export function uid() {
 export function check(value: unknown, message: string): asserts value {
   if (!value) throw new Error(message);
 }
-export function staff(actor: User | undefined): User {
-  check(actor && !actor.blocked && actor.role !== 'customer', 'Требуется вход сотрудника');
+export function requireManager(actor: User | undefined): User {
+  check(actor && !actor.blocked && (actor.role === 'manager' || actor.role === 'admin'), 'Требуются права менеджера');
   return actor;
 }
 export function audit(db: Database, actor: User, action: string, target: string, before: string, after: string) {

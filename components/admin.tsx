@@ -66,13 +66,15 @@ export function Admin() {
   const [section, id] = route.split('/');
   const title = sections.find(item => item.id === section)?.name;
   const owner = user?.role === 'admin';
-  const allowed = !!user && user.role !== 'customer' && (owner || !ownerOnly(section));
+  const cashier = user?.role === 'cashier';
+  const roleName = owner ? 'Администратор' : cashier ? 'Кассир' : 'Менеджер';
+  const allowed = owner || (user?.role === 'manager' && !ownerOnly(section)) || (cashier && section === 'orders');
   useEffect(() => {
     const subject = section === 'orders' && id ? 'Заказ № ' + id : title;
     document.title = allowed && subject
-      ? subject + ' · ' + (owner ? 'Администратор' : 'Менеджер') + ' · Alifba'
+      ? subject + ' · ' + roleName + ' · Alifba'
       : 'Управление магазином · Alifba';
-  }, [allowed, owner, section, id, title]);
+  }, [allowed, roleName, section, id, title]);
   if (!ready || !route) return <p className="admin-gate" role="status">Загружаем магазин…</p>;
   if (!user || user.role === 'customer') return <main className="admin-app admin-gate">
     <Image src={media('logo.png')} width={138} height={32} alt="Alifba.ru" />
@@ -83,6 +85,22 @@ export function Admin() {
       : <Link className="admin-btn primary" href="/login/">Войти</Link>}
     <Link href="/">Перейти на витрину</Link>
   </main>;
+
+  if (cashier) return <div className="admin-app cashier-shell">
+    <header className="cashier-header">
+      <a href="#orders" aria-label="К заказам на самовывоз"><Image src={media('logo.png')} width={120} height={28} alt="Alifba.ru" /></a>
+      <div className="admin-identity">
+        <div><strong>Кассир</strong><span>{user.email}</span></div>
+        <button type="button" className="admin-icon" aria-label="Выйти" title="Выйти"
+          onClick={() => logout().then(() => router.push('/login/')).catch(() => {})}><LogOut size={18}/></button>
+      </div>
+    </header>
+    <main className="admin-main" tabIndex={-1} ref={main}>
+      {allowed ? <AdminOrders id={id} /> : <div className="admin-panel">
+        <h1>Раздел недоступен</h1><a href="#orders" className="admin-btn">К заказам</a>
+      </div>}
+    </main>
+  </div>;
 
   return <div className="admin-app admin-shell">
     <button className="skip-link" onClick={() => main.current?.focus()}>К основному содержанию</button>
@@ -107,7 +125,7 @@ export function Admin() {
       <div className="admin-side-bottom">
         <Link href="/" className="admin-shop"><Store size={18}/> На витрину <ArrowUpRight size={16}/></Link>
         <div className="admin-identity">
-          <div><strong>{owner ? 'Администратор' : 'Менеджер'}</strong><span>{user.email}</span></div>
+          <div><strong>{roleName}</strong><span>{user.email}</span></div>
           <button type="button" className="admin-icon" aria-label="Выйти" title="Выйти"
             onClick={() => logout().then(() => router.push('/login/')).catch(() => {})}><LogOut size={18}/></button>
         </div>

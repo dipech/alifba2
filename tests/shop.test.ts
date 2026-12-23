@@ -4,11 +4,11 @@ import { seed } from '../lib/seed';
 import { available, DAY, HOUR, reserved, shopDay, type Details } from '../lib/model';
 import {
   advance,
-  blockManager,
+  blockEmployee,
   cancel,
   changeEmail,
   correct,
-  createManager,
+  createEmployee,
   createOrder,
   decide,
   getQuote,
@@ -45,16 +45,16 @@ function setup() {
 test('Данные при первом запуске и проверка прав', () => {
   const { db, manager, admin, client, get } = setup();
   assert.equal(db.orders.length, 24);
-  for (const u of db.users.slice(2)) assert.equal(db.orders.filter((o) => o.userId === u.id).length, 8);
-  assert.throws(() => createManager(db, manager, 'mgr@example.com'));
+  for (const u of db.users.filter(u => u.role === 'customer')) assert.equal(db.orders.filter((o) => o.userId === u.id).length, 8);
+  assert.throws(() => createEmployee(db, manager, 'mgr@example.com', 'manager'));
   assert.throws(() => advance(db, client, '1004', 'pack'));
   assert.throws(() => cancel(db, client, '1009', 'Ошибка'));
-  createManager(db, admin, 'mgr@example.com');
+  createEmployee(db, admin, 'mgr@example.com', 'manager');
   db.sessions = ['a', 'b'].map((id) => ({ id, userId: manager.id, expires: Date.now() + DAY }));
-  blockManager(db, admin, manager.id, true);
+  blockEmployee(db, admin, manager.id, true);
   assert.equal(db.sessions.length, 0);
   assert.throws(() => advance(db, manager, '1004', 'pack'));
-  blockManager(db, admin, manager.id, false);
+  blockEmployee(db, admin, manager.id, false);
   changeEmail(db, manager, client.id, 'new@example.com');
   assert.equal(client.verified, false);
   assert.equal(get(1001).userId, client.id);
@@ -154,7 +154,7 @@ test('Отказ в оплате и истечение срока', () => {
   assert.equal(o.status, 'cancelled');
   assert.throws(() => payment(db, o.id, o.key, 'open'));
 });
-test('Отмена во время оплаты блокирует отправку и даёт одно поручение', () => {
+test('Отмена во время оплаты блокирует отправку и запускает один возврат', () => {
   const { db, manager, place } = setup();
   const o = place();
   const customer = db.users.find((u) => u.id === o.userId);
@@ -319,7 +319,7 @@ test('Зарубежный адрес не создаёт заказ, резер
       assert.throws(() => place());
     }
     assert.equal(db.orders.length, 24);
-    assert.equal(db.users.length, 5);
+    assert.equal(db.users.length, 6);
     assert.equal(reserved(db,item.id), 0);
     assert.equal(db.cart[item.id], 2);
     details.address = 'Россия, Казань, ул. Примерная 10';

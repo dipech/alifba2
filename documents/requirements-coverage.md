@@ -1,6 +1,6 @@
 # Alifba · Сверка бизнес-требований с ТЗ
 
-Основа — [ТЗ 1.4 от 21 декабря 2026 года](Alifba_требования_и_реализованные_доработки_2026-11-25.md). Из §§3–6 сохранены действующие правила витрины. При расхождениях приоритет у §§10–12. §§1–2 и 7–9 содержат историю, технические сведения о макете и прежние варианты решений.
+Основа — [ТЗ 1.5 от 23 декабря 2026 года](Alifba_требования_и_реализованные_доработки_2026-11-25.md). Из §§3–6 сохранены действующие правила витрины. При расхождениях приоритет у §§10–12. §§1–2 и 7–9 содержат историю, технические сведения о макете и прежние варианты решений.
 
 Коды пунктов совпадают с идентификаторами в выгрузке комментариев. Номера строк относятся к исходному Markdown. В таблице каждая непустая строка с текстом или данными учитывается один раз, заголовки и разделители пропущены.
 
@@ -12,7 +12,7 @@
 
 - Примеры наполнения описывают стартовый ассортимент. Число публикаций и товаров не задаёт лимита. Для переводов и Ozon действуют строки 449–451 вместо старых формулировок §§3–5.
 - Форма обратной связи (§5) и вход по почте (§10) — разные сценарии. Получатель обращений и отправка писем определены в строке 423.
-- Дополнения к формулировкам ТЗ 1.4 в действующем интерфейсе — автозаполнение получателя в BUY-01 ([C30](qa-audit/01-requirements-matrix.md#c30)) и перенос полей незавершённого оформления при смене языка в LANG-01 ([C57](qa-audit/01-requirements-matrix.md#c57)). Их стоит учесть при следующей редакции исходного ТЗ.
+- Автозаполнение получателя из последнего заказа учтено в ТЗ 1.5 и BUY-01 ([C30](qa-audit/01-requirements-matrix.md#c30)). Перенос полей незавершённого оформления при смене языка описан в LANG-01 ([C57](qa-audit/01-requirements-matrix.md#c57)). Матрица QA отражает прошлую редакцию. Для кассира и возвратов действуют обновлённые критерии §12.
 - Пункты о запуске сохраняют требования к нагрузке, проверке реквизитов и договоров. Исключены бюджет, имена участников, закрытые реквизиты и пути к служебным файлам.
 - [Вопросы 14–22](Alifba_вопросы_к_ТЗ_2026-12-14.md) уточняют условия запуска. Выбор кассы, регламент возвратов и условия поставщиков требуют согласования.
 - Отдельные проверки прототипа без прямой ссылки на §§3–6 и 10–12 не создают обязательств для коммерческой версии. Это [S35](qa-audit/01-requirements-matrix.md#s35), [S36](qa-audit/01-requirements-matrix.md#s36), [S37](qa-audit/01-requirements-matrix.md#s37), [C01](qa-audit/01-requirements-matrix.md#c01), [C02](qa-audit/01-requirements-matrix.md#c02), [C03](qa-audit/01-requirements-matrix.md#c03), [C30](qa-audit/01-requirements-matrix.md#c30), [C33](qa-audit/01-requirements-matrix.md#c33), [C34](qa-audit/01-requirements-matrix.md#c34), [C36](qa-audit/01-requirements-matrix.md#c36), [C60](qa-audit/01-requirements-matrix.md#c60).
@@ -21,7 +21,7 @@
 
 | Раздел | Код для YAML | Пункт | Источники в ТЗ |
 | --- | --- | --- | --- |
-| Витрина и товары | HOME-01 | Что продаёт магазин | §10:334, §10:336, §12:598 |
+| Витрина и товары | HOME-01 | Что продаёт магазин | §10:334, §10:336, §10:394, §11:518, §12:598 |
 | Витрина и товары | HOME-02 | Главная страница | §3:97, §6:216, §6:218, §10:334 |
 | Витрина и товары | HOME-03 | Баннеры и события | §3:101, §3:103, §3:107, §3:109, §10:447-448, §10:452 |
 | Витрина и товары | HOME-04 | Подборка товаров | §3:113, §3:115, §10:334, §10:336, §10:447 |
@@ -52,23 +52,23 @@
 | Статусы заказов | FLOW-01 | Шесть статусов исполнения | §10:379, §10:383-388, §12:591 |
 | Статусы заказов | FLOW-02 | Что происходит при запросе отмены | §10:392-395, §10:397, §12:581-582, §12:593 |
 | Управление магазином | TEAM-01 | Полномочия сотрудников | §10:429-431, §10:433, §12:595 |
-| Управление магазином | TEAM-02 | Список заказов и журнал действий | §10:433, §10:435, §12:595 |
+| Управление магазином | TEAM-02 | Список заказов и журнал действий | §10:431, §10:433, §10:435, §12:595 |
 | Управление магазином | STOCK-01 | Как считается доступный остаток | §10:440-442, §12:570, §12:583 |
 | Управление магазином | STOCK-02 | Расхождения и границы учёта | §10:442-443 |
 | Управление магазином | EDIT-01 | Что можно менять на витрине | §10:336, §10:447-448, §12:568, §12:596 |
 | Управление магазином | EDIT-02 | Перевод и проверка материалов | §10:450, §10:452, §12:596 |
 | Оплата и сверка платежей | PAY-01 | Где и сколько платит покупатель | §10:367, §10:451, §11:477, §12:578 |
-| Оплата и сверка платежей | PAY-02 | Один час на оплату доставки | §10:367, §11:477, §11:501, §11:503, §12:577, §12:579 |
+| Оплата и сверка платежей | PAY-02 | Один час на начало оплаты заказа с доставкой | §10:367, §11:477, §11:501, §11:503, §12:577, §12:579 |
 | Оплата и сверка платежей | PAY-03 | Как магазин узнаёт результат | §11:479, §11:507-510, §12:577, §12:580, §12:585 |
 | Оплата и сверка платежей | PAY-04 | Платёж начат на 59-й минуте | §10:393, §11:512, §11:514, §12:580 |
 | Кассы и чеки | FISC-01 | Чек для покупателя | §11:483, §11:494-497, §11:524, §12:585 |
-| Кассы и чеки | FISC-02 | Если чек задержался или произошла ошибка | §11:497, §11:524, §12:585, §12:591, §12:595 |
+| Кассы и чеки | FISC-02 | Если чек задержался или произошла ошибка | §11:495, §11:497, §11:524, §12:585, §12:591, §12:595 |
 | Кассы и чеки | FISC-03 | К согласованию · выбор кассы | §11:471, §11:487-488, §11:490, §11:494-497, §11:552 |
 | Отказы и возвраты | REF-01 | Если покупатель отказывается от заказа | §10:392-395, §10:397, §11:528-531, §12:581-582 |
 | Отказы и возвраты | REF-02 | Заявка на возврат после получения | §10:387, §11:518-519, §11:531, §12:583 |
-| Отказы и возвраты | REF-03 | Как кассир возвращает деньги | §10:431, §11:520-522, §11:524, §12:582-584, §12:595 |
+| Отказы и возвраты | REF-03 | Кто возвращает деньги и как проверить результат | §10:431, §11:520-522, §11:524, §12:582-584, §12:595 |
 | Отказы и возвраты | REF-04 | Когда товар снова доступен для продажи | §11:524, §11:530-531, §12:583 |
-| Отказы и возвраты | REF-05 | К согласованию · сроки и расчёт суммы | §11:528-531, §11:533, §11:545, §11:552 |
+| Отказы и возвраты | REF-05 | К согласованию · сроки и расчёт суммы | §11:524, §11:528-531, §11:533, §11:545, §11:552 |
 | Подготовка к запуску | LAUNCH-01 | Подключение ЮKassa | §11:469, §11:478-479, §11:551-552, §12:557, §12:585 |
 | Подготовка к запуску | LAUNCH-02 | К согласованию · условия приёма платежей | §11:469, §11:490, §11:537, §11:551-552 |
 | Подготовка к запуску | LAUNCH-03 | Что проверить на витрине | §10:443, §10:452, §11:473, §11:537, §11:541-544, §11:552 |
@@ -161,7 +161,7 @@
 | 365 | Выбор покупателя | INFO-01, BUY-01, SHIP-01, PICK-01 | [C12](qa-audit/01-requirements-matrix.md#c12), [C20](qa-audit/01-requirements-matrix.md#c20), [C21](qa-audit/01-requirements-matrix.md#c21) |
 | 366 | Стоимость | CART-01, BUY-01, SHIP-01, PICK-01 | [C12](qa-audit/01-requirements-matrix.md#c12), [C20](qa-audit/01-requirements-matrix.md#c20), [C21](qa-audit/01-requirements-matrix.md#c21), [C62](qa-audit/01-requirements-matrix.md#c62), [A21](qa-audit/01-requirements-matrix.md#a21) |
 | 367 | Оплата | BUY-01, SHIP-01, PICK-01, PAY-01, PAY-02 | [C12](qa-audit/01-requirements-matrix.md#c12), [C20](qa-audit/01-requirements-matrix.md#c20), [C21](qa-audit/01-requirements-matrix.md#c21), [O09](qa-audit/01-requirements-matrix.md#o09), [O22](qa-audit/01-requirements-matrix.md#o22) |
-| 368 | Действия менеджера | SHIP-01, SHIP-02, PICK-01 | [O07](qa-audit/01-requirements-matrix.md#o07), [O09](qa-audit/01-requirements-matrix.md#o09) |
+| 368 | Действия сотрудников | SHIP-01, SHIP-02, PICK-01 | [O07](qa-audit/01-requirements-matrix.md#o07), [O09](qa-audit/01-requirements-matrix.md#o09) |
 | 369 | Контроль | SHIP-02, SHIP-03, PICK-01, PICK-02 | [O07](qa-audit/01-requirements-matrix.md#o07), [O10](qa-audit/01-requirements-matrix.md#o10) |
 | 371 | Получение и оплата | SHIP-01, SHIP-03 | [C14](qa-audit/01-requirements-matrix.md#c14), [C53](qa-audit/01-requirements-matrix.md#c53), [A21](qa-audit/01-requirements-matrix.md#a21) |
 | 373 | Получение и оплата | SHIP-02, PICK-01, PICK-02 | [O10](qa-audit/01-requirements-matrix.md#o10) |
@@ -175,7 +175,7 @@
 | 388 | Отменён | FLOW-01 | [O14](qa-audit/01-requirements-matrix.md#o14), [O18](qa-audit/01-requirements-matrix.md#o18) |
 | 392 | Покупатель отменяет неоплаченный заказ | FLOW-02, REF-01 | [O12](qa-audit/01-requirements-matrix.md#o12), [O14](qa-audit/01-requirements-matrix.md#o14) |
 | 393 | Покупатель просит отмену, пока результат оплаты неизвестен | FLOW-02, PAY-04, REF-01 | [O30](qa-audit/01-requirements-matrix.md#o30), [O31](qa-audit/01-requirements-matrix.md#o31) |
-| 394 | Покупатель отказывается от оплаченной доставки до отправки | FLOW-02, REF-01 | [O15](qa-audit/01-requirements-matrix.md#o15) |
+| 394 | Покупатель отказывается от оплаченной доставки до отправки | HOME-01, FLOW-02, REF-01 | [O15](qa-audit/01-requirements-matrix.md#o15) |
 | 395 | Посылка уже отправлена | FLOW-02, REF-01 | [O17](qa-audit/01-requirements-matrix.md#o17) |
 | 397 | Статусы и отмена | PICK-01, FLOW-02, REF-01 | [C56](qa-audit/01-requirements-matrix.md#c56), [A26](qa-audit/01-requirements-matrix.md#a26), [O13](qa-audit/01-requirements-matrix.md#o13), [O15](qa-audit/01-requirements-matrix.md#o15), [O16](qa-audit/01-requirements-matrix.md#o16) |
 | 403 | Регистрация | AUTH-01 | [C22](qa-audit/01-requirements-matrix.md#c22) |
@@ -196,7 +196,7 @@
 | 423 | Кабинет и письма | INFO-03, MAIL-01 | [S25](qa-audit/01-requirements-matrix.md#s25), [C51](qa-audit/01-requirements-matrix.md#c51), [C55](qa-audit/01-requirements-matrix.md#c55), [A27](qa-audit/01-requirements-matrix.md#a27), [O41](qa-audit/01-requirements-matrix.md#o41), [O42](qa-audit/01-requirements-matrix.md#o42), [O43](qa-audit/01-requirements-matrix.md#o43), [O44](qa-audit/01-requirements-matrix.md#o44) |
 | 429 | Владелец | TEAM-01, LAUNCH-04 | [C29](qa-audit/01-requirements-matrix.md#c29), [A01](qa-audit/01-requirements-matrix.md#a01) |
 | 430 | Менеджер | AUTH-03, TEAM-01 | [C29](qa-audit/01-requirements-matrix.md#c29), [A03](qa-audit/01-requirements-matrix.md#a03), [A04](qa-audit/01-requirements-matrix.md#a04) |
-| 431 | Кассир | TEAM-01, REF-03 | [C29](qa-audit/01-requirements-matrix.md#c29), [A03](qa-audit/01-requirements-matrix.md#a03), [O13](qa-audit/01-requirements-matrix.md#o13) |
+| 431 | Кассир | TEAM-01, TEAM-02, REF-03 | [C29](qa-audit/01-requirements-matrix.md#c29), [A03](qa-audit/01-requirements-matrix.md#a03), [O13](qa-audit/01-requirements-matrix.md#o13) |
 | 433 | Админка и полномочия | AUTH-03, TEAM-01, TEAM-02 | [C29](qa-audit/01-requirements-matrix.md#c29), [C51](qa-audit/01-requirements-matrix.md#c51), [A01](qa-audit/01-requirements-matrix.md#a01), [A02](qa-audit/01-requirements-matrix.md#a02), [A06](qa-audit/01-requirements-matrix.md#a06), [A07](qa-audit/01-requirements-matrix.md#a07), [A25](qa-audit/01-requirements-matrix.md#a25) |
 | 435 | Админка и полномочия | TEAM-02 | [C41](qa-audit/01-requirements-matrix.md#c41), [O19](qa-audit/01-requirements-matrix.md#o19) |
 | 439 | Товары и остатки | HOME-05 | [S07](qa-audit/01-requirements-matrix.md#s07), [S08](qa-audit/01-requirements-matrix.md#s08), [S09](qa-audit/01-requirements-matrix.md#s09), [A08](qa-audit/01-requirements-matrix.md#a08), [A09](qa-audit/01-requirements-matrix.md#a09), [A12](qa-audit/01-requirements-matrix.md#a12) |
@@ -233,7 +233,7 @@
 | 488 | Облачная ККТ на ИП | FISC-03 | [C50](qa-audit/01-requirements-matrix.md#c50) |
 | 490 | Как выбрать способ фискализации | FISC-03, LAUNCH-02 | [C50](qa-audit/01-requirements-matrix.md#c50) |
 | 494 | Чеки по событиям заказа | FISC-01, FISC-03 | [C50](qa-audit/01-requirements-matrix.md#c50), [O32](qa-audit/01-requirements-matrix.md#o32) |
-| 495 | Чеки по событиям заказа | FISC-01, FISC-03 | [C50](qa-audit/01-requirements-matrix.md#c50) |
+| 495 | Чеки по событиям заказа | FISC-01, FISC-02, FISC-03 | [C50](qa-audit/01-requirements-matrix.md#c50) |
 | 496 | Чеки по событиям заказа | FISC-01, FISC-03 | [C50](qa-audit/01-requirements-matrix.md#c50), [O32](qa-audit/01-requirements-matrix.md#o32) |
 | 497 | Чеки по событиям заказа | FISC-01, FISC-02, FISC-03 | [C50](qa-audit/01-requirements-matrix.md#c50), [C65](qa-audit/01-requirements-matrix.md#c65), [O32](qa-audit/01-requirements-matrix.md#o32), [O33](qa-audit/01-requirements-matrix.md#o33), [O57](qa-audit/01-requirements-matrix.md#o57) |
 | 501 | Час на оплату и сверка | PAY-02, LAUNCH-04 | [O23](qa-audit/01-requirements-matrix.md#o23), [O24](qa-audit/01-requirements-matrix.md#o24), [O25](qa-audit/01-requirements-matrix.md#o25) |
@@ -244,12 +244,12 @@
 | 510 | Успешный платёж (`succeeded`), совпадают заказ, сумма и валюта | PAY-03 | [O22](qa-audit/01-requirements-matrix.md#o22), [O28](qa-audit/01-requirements-matrix.md#o28), [O30](qa-audit/01-requirements-matrix.md#o30) |
 | 512 | Час на оплату и сверка | PAY-04 | [O28](qa-audit/01-requirements-matrix.md#o28), [O29](qa-audit/01-requirements-matrix.md#o29) |
 | 514 | Час на оплату и сверка | PAY-04 | [O45](qa-audit/01-requirements-matrix.md#o45) |
-| 518 | Заявка покупателя и возврат денег | REF-02 | [O34](qa-audit/01-requirements-matrix.md#o34), [O35](qa-audit/01-requirements-matrix.md#o35) |
+| 518 | Заявка покупателя и возврат денег | HOME-01, REF-02 | [O34](qa-audit/01-requirements-matrix.md#o34), [O35](qa-audit/01-requirements-matrix.md#o35) |
 | 519 | Заявка покупателя и возврат денег | REF-02 | [O35](qa-audit/01-requirements-matrix.md#o35), [O36](qa-audit/01-requirements-matrix.md#o36), [O52](qa-audit/01-requirements-matrix.md#o52), [O53](qa-audit/01-requirements-matrix.md#o53), [O54](qa-audit/01-requirements-matrix.md#o54) |
 | 520 | Заявка покупателя и возврат денег | REF-03 | [O37](qa-audit/01-requirements-matrix.md#o37), [O38](qa-audit/01-requirements-matrix.md#o38), [O56](qa-audit/01-requirements-matrix.md#o56) |
 | 521 | Заявка покупателя и возврат денег | REF-03 | [O38](qa-audit/01-requirements-matrix.md#o38), [O56](qa-audit/01-requirements-matrix.md#o56) |
 | 522 | Заявка покупателя и возврат денег | REF-03 | [C63](qa-audit/01-requirements-matrix.md#c63), [C64](qa-audit/01-requirements-matrix.md#c64), [O39](qa-audit/01-requirements-matrix.md#o39), [O56](qa-audit/01-requirements-matrix.md#o56) |
-| 524 | Заявка покупателя и возврат денег | FISC-01, FISC-02, REF-03, REF-04 | [O33](qa-audit/01-requirements-matrix.md#o33), [O39](qa-audit/01-requirements-matrix.md#o39), [O56](qa-audit/01-requirements-matrix.md#o56), [O57](qa-audit/01-requirements-matrix.md#o57) |
+| 524 | Заявка покупателя и возврат денег | FISC-01, FISC-02, REF-03, REF-04, REF-05 | [O33](qa-audit/01-requirements-matrix.md#o33), [O39](qa-audit/01-requirements-matrix.md#o39), [O56](qa-audit/01-requirements-matrix.md#o56), [O57](qa-audit/01-requirements-matrix.md#o57) |
 | 528 | Отказ до отправки оплаченного заказа | REF-01, REF-05 | [O38](qa-audit/01-requirements-matrix.md#o38) |
 | 529 | Оплаченного товара фактически нет | REF-01, REF-05 | [A11](qa-audit/01-requirements-matrix.md#a11), [A26](qa-audit/01-requirements-matrix.md#a26), [O21](qa-audit/01-requirements-matrix.md#o21) |
 | 530 | Отказ в пути или недоставка | REF-01, REF-04, REF-05 | [O17](qa-audit/01-requirements-matrix.md#o17), [O18](qa-audit/01-requirements-matrix.md#o18), [O52](qa-audit/01-requirements-matrix.md#o52) |
@@ -287,7 +287,7 @@
 | 581 | Отмена и отправка происходят одновременно | FLOW-02, REF-01 | [O14](qa-audit/01-requirements-matrix.md#o14), [O15](qa-audit/01-requirements-matrix.md#o15), [O16](qa-audit/01-requirements-matrix.md#o16), [O12](qa-audit/01-requirements-matrix.md#o12), [O17](qa-audit/01-requirements-matrix.md#o17) |
 | 582 | Отмена оплаченной доставки | FLOW-02, REF-01, REF-03 | [O15](qa-audit/01-requirements-matrix.md#o15), [O38](qa-audit/01-requirements-matrix.md#o38), [O39](qa-audit/01-requirements-matrix.md#o39) |
 | 583 | Возврат одной из двух полученных единиц | STOCK-01, REF-02, REF-03, REF-04 | [O34](qa-audit/01-requirements-matrix.md#o34), [O36](qa-audit/01-requirements-matrix.md#o36), [O40](qa-audit/01-requirements-matrix.md#o40), [O56](qa-audit/01-requirements-matrix.md#o56), [O35](qa-audit/01-requirements-matrix.md#o35), [O53](qa-audit/01-requirements-matrix.md#o53), [O54](qa-audit/01-requirements-matrix.md#o54) |
-| 584 | Кассир проводит полный или частичный возврат | REF-03 | [C63](qa-audit/01-requirements-matrix.md#c63), [C64](qa-audit/01-requirements-matrix.md#c64), [O37](qa-audit/01-requirements-matrix.md#o37), [O39](qa-audit/01-requirements-matrix.md#o39), [O45](qa-audit/01-requirements-matrix.md#o45), [O56](qa-audit/01-requirements-matrix.md#o56), [O38](qa-audit/01-requirements-matrix.md#o38) |
+| 584 | Полный или частичный возврат по решению менеджера | REF-03 | [C63](qa-audit/01-requirements-matrix.md#c63), [C64](qa-audit/01-requirements-matrix.md#c64), [O37](qa-audit/01-requirements-matrix.md#o37), [O39](qa-audit/01-requirements-matrix.md#o39), [O45](qa-audit/01-requirements-matrix.md#o45), [O56](qa-audit/01-requirements-matrix.md#o56), [O38](qa-audit/01-requirements-matrix.md#o38) |
 | 585 | ЮKassa повторяет уведомление или ответ ККТ запаздывает | PAY-03, FISC-01, FISC-02, LAUNCH-01, LAUNCH-07 | [C63](qa-audit/01-requirements-matrix.md#c63), [C65](qa-audit/01-requirements-matrix.md#c65), [O32](qa-audit/01-requirements-matrix.md#o32), [O33](qa-audit/01-requirements-matrix.md#o33), [O45](qa-audit/01-requirements-matrix.md#o45), [O57](qa-audit/01-requirements-matrix.md#o57) |
 | 591 | Получение и статусы | FLOW-01, FISC-02 | [O06](qa-audit/01-requirements-matrix.md#o06), [O08](qa-audit/01-requirements-matrix.md#o08), [O07](qa-audit/01-requirements-matrix.md#o07), [O09](qa-audit/01-requirements-matrix.md#o09), [O11](qa-audit/01-requirements-matrix.md#o11), [O14](qa-audit/01-requirements-matrix.md#o14) |
 | 592 | Почта России и СДЭК | BUY-01, SHIP-01, SHIP-02 | [C20](qa-audit/01-requirements-matrix.md#c20), [O07](qa-audit/01-requirements-matrix.md#o07), [C38](qa-audit/01-requirements-matrix.md#c38), [C62](qa-audit/01-requirements-matrix.md#c62), [O43](qa-audit/01-requirements-matrix.md#o43) |

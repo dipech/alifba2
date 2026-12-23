@@ -1,5 +1,5 @@
 import { outsideDeliveryArea, recipientError } from './recipient';
-import { audit, available, check, HOUR, shopDay, staff, stockShortage, uid } from './model';
+import { audit, available, check, HOUR, shopDay, requireManager, stockShortage, uid } from './model';
 import type { Database, Details, Order, ReturnRequest, Role, Task, User } from './model';
 import { formatMoney } from './i18n';
 
@@ -25,23 +25,24 @@ export function addUser(db: Database, email: string, role: Role): User {
   db.users.push(user);
   return user;
 }
-export function createManager(db: Database, actor: Actor, email: string) {
-  const admin = staff(actor);
+export function createEmployee(db: Database, actor: Actor, email: string, role: 'manager' | 'cashier') {
+  const admin = requireManager(actor);
   check(admin.role === 'admin', 'Только для администратора');
-  const user = addUser(db, email, 'manager');
-  audit(db, admin, 'Новый менеджер', user.email, '', 'Доступ открыт');
+  check(role === 'manager' || role === 'cashier', 'Выберите роль сотрудника');
+  const user = addUser(db, email, role);
+  audit(db, admin, role === 'cashier' ? 'Новый кассир' : 'Новый менеджер', user.email, '', 'Доступ открыт');
 }
-export function blockManager(db: Database, actor: Actor, userId: string, blocked: boolean) {
-  const admin = staff(actor);
+export function blockEmployee(db: Database, actor: Actor, userId: string, blocked: boolean) {
+  const admin = requireManager(actor);
   const user = db.users.find((u) => u.id === userId);
-  check(admin.role === 'admin' && user?.role === 'manager', 'Недостаточно прав');
+  check(admin.role === 'admin' && (user?.role === 'manager' || user?.role === 'cashier'), 'Недостаточно прав');
   if (user.blocked === blocked) return;
   user.blocked = blocked;
   db.sessions = db.sessions.filter((s) => s.userId !== userId);
-  audit(db, admin, 'Доступ менеджера', user.email, blocked ? 'Открыт' : 'Закрыт', blocked ? 'Закрыт' : 'Открыт');
+  audit(db, admin, user.role === 'cashier' ? 'Доступ кассира' : 'Доступ менеджера', user.email, blocked ? 'Открыт' : 'Закрыт', blocked ? 'Закрыт' : 'Открыт');
 }
 export function changeEmail(db: Database, actor: Actor, userId: string, email: string) {
-  const manager = staff(actor);
+  const manager = requireManager(actor);
   const user = db.users.find((u) => u.id === userId);
   check(user?.role === 'customer', 'Покупатель не найден');
   email = normalizeEmail(email);
@@ -90,7 +91,7 @@ function findOrder(db: Database, id: string) {
   return o;
 }
 function access(o: Order, actor: Actor): asserts actor is User {
-  check(actor && !actor.blocked && (actor.role !== 'customer' || o.userId === actor.id), 'Заказ недоступен');
+  check(actor && !actor.blocked && (actor.role === 'customer' ? o.userId === actor.id : actor.role === 'manager' || actor.role === 'admin'), 'Заказ недоступен');
 }
 function transition(db: Database, actor: User, o: Order, status: Order['status']) {
   audit(db, actor, 'Статус заказа', o.id, stages[o.status], stages[status]);
@@ -291,7 +292,7 @@ function newReturn(reason: string, description: string): ReturnRequest {
 function submitRefund(db: Database, o: Order, r: ReturnRequest, actor: User) {
   r.paymentId = o.paymentId;
   r.state = 'processing';
-  audit(db, actor, 'Поручение на возврат', o.id, r.reason, formatMoney(r.amount, 'ru'));
+  audit(db, actor, 'Возврат одобрен', o.id, r.reason, formatMoney(r.amount, 'ru'));
   schedule(db, o, 'refund', r.id, 4000);
 }
 function closeOrder(db: Database, o: Order, actor: User, reason: string) {
@@ -316,9 +317,16 @@ function closeOrder(db: Database, o: Order, actor: User, reason: string) {
     reason + (paid && !o.shipped ? ' · Refund in progress' : ''),
   );
 }
+export function canCashierCancel(o: Order) {
+  return o.method === 'pickup' && o.payment === 'unpaid' && !o.cancelRequest && !o.dispute &&
+    (o.status === 'new' || o.status === 'packing' || o.status === 'ready');
+}
+
 export function cancel(db: Database, actor: Actor, id: string, reason: string) {
   const o = findOrder(db, id);
-  access(o, actor);
+  if (actor?.role === 'cashier') {
+    check(!actor.blocked && canCashierCancel(o), 'Отмена недоступна');
+  } else access(o, actor);
   check(!o.shipped && !['done', 'cancelled'].includes(o.status), 'Отмена недоступна');
   if (o.cancelRequest && actor.role === 'customer') return;
   reason = reason.trim() || 'Отказ покупателя';
@@ -348,7 +356,7 @@ export function correct(
   id: string,
   fields: Pick<Details, 'name' | 'phone' | 'address'> & { note: string },
 ) {
-  const manager = staff(actor);
+  const manager = requireManager(actor);
   const o = findOrder(db, id);
   check(
     fields.name.trim() && fields.phone.trim() && (o.method !== 'delivery' || fields.address.trim()),
@@ -379,9 +387,12 @@ export function advance(
   action: Action,
   data: { track?: string; point?: string; reason?: string } = {},
 ) {
-  const manager = staff(actor);
   const o = findOrder(db, id);
   const pickup = o.method === 'pickup';
+  if (actor?.role === 'cashier') {
+    check(!actor.blocked && pickup && (action === 'collect' || action === 'issue'), 'Действие недоступно кассиру');
+  }
+  const employee = actor?.role === 'cashier' ? actor : requireManager(actor);
   const paid = o.payment === 'paid';
   check(!o.dispute, 'Сначала сверьте оплату');
   check(action !== 'ship' || !outsideDeliveryArea(o), 'Уточните адрес. Доставка только по России.');
@@ -393,24 +404,24 @@ export function advance(
   switch (action) {
     case 'pack':
       check(o.status === 'new' && (pickup || paid), msg);
-      transition(db, manager, o, 'packing');
+      transition(db, employee, o, 'packing');
       break;
     case 'ready': {
       check(pickup && o.status === 'packing', msg);
       o.readyAt = Date.now();
-      transition(db, manager, o, 'ready');
+      transition(db, employee, o, 'ready');
       const until = new Date(o.readyAt + 7 * 24 * HOUR).toLocaleString(o.locale === 'ru' ? 'ru-RU' : 'en-GB');
       notify(db, o, 'ready', o.storeName + ' · Заберите до ' + until, o.storeEn + ' · Collect by ' + until);
       break;
     }
     case 'reconcileCash':
     case 'collect':
-      check(pickup && o.status === 'ready' && !paid, msg);
+      check(pickup && o.status === 'ready' && o.payment === 'unpaid', msg);
       if (action === 'reconcileCash') {
         check(data.reason?.trim(), 'Укажите документ кассы');
-        audit(db, manager, 'Сверка с кассой', id, '', data.reason!.trim());
+        audit(db, employee, 'Сверка с кассой', id, '', data.reason!.trim());
       }
-      markPaid(db, o, manager);
+      markPaid(db, o, employee);
       break;
     case 'issue':
     case 'ship':
@@ -424,29 +435,29 @@ export function advance(
         o.point = data.point!.trim();
         const tracking = [o.carrier, o.point, o.track].join(' · ');
         notify(db, o, 'sent', tracking, [carrierEn(o.carrier), o.point, o.track].join(' · '));
-        audit(db, manager, 'Отправление', id, '', tracking);
+        audit(db, employee, 'Отправление', id, '', tracking);
       }
       for (const line of o.lines) {
         const item = db.products.find((p) => p.id === line.id);
         check(item && item.stock >= line.quantity, 'Недостаточно товара на складе');
-        audit(db, manager, 'Передача · ' + item.name, id, String(item.stock), String(item.stock - line.quantity));
+        audit(db, employee, 'Передача · ' + item.name, id, String(item.stock), String(item.stock - line.quantity));
         item.stock -= line.quantity;
       }
       o.shipped = true;
-      transition(db, manager, o, pickup ? 'done' : 'sent');
+      transition(db, employee, o, pickup ? 'done' : 'sent');
       break;
     case 'deliver':
       check(o.status === 'sent', msg);
-      transition(db, manager, o, 'done');
+      transition(db, employee, o, 'done');
       break;
     case 'refuse':
       check(o.status === 'sent' && !o.refusal && data.reason?.trim(), msg);
       o.refusal = data.reason!.trim();
-      audit(db, manager, 'Отказ в пути', id, '', o.refusal);
+      audit(db, employee, 'Отказ в пути', id, '', o.refusal);
       break;
     case 'undelivered':
       check(o.status === 'sent' && o.refusal, msg);
-      closeOrder(db, o, manager, data.reason?.trim() || o.refusal);
+      closeOrder(db, o, employee, data.reason?.trim() || o.refusal);
       break;
   }
 }
@@ -488,7 +499,7 @@ function returnSummary(r: ReturnRequest) {
 
 export function recordTransit(db: Database, actor: Actor, id: string, returnId: string,
   dates: Omit<ReturnDates, 'demandDate'>) {
-  const manager = staff(actor);
+  const manager = requireManager(actor);
   const r = findOrder(db, id).returns.find(x => x.id === returnId);
   check(r, 'Заявка не найдена');
   validateDates({ ...r, ...dates });
@@ -505,7 +516,7 @@ export function decide(
   returnId: string,
   data: ReturnDates & Pick<ReturnRequest, 'decision' | 'items' | 'amount'> & { approve: boolean },
 ) {
-  const manager = staff(actor);
+  const manager = requireManager(actor);
   const o = findOrder(db, id);
   const r = o.returns.find((x) => x.id === returnId);
   check(
@@ -560,7 +571,7 @@ export function restock(
   returnId: string,
   accepted?: Record<string, number>,
 ) {
-  const manager = staff(actor);
+  const manager = requireManager(actor);
   const o = findOrder(db, id);
   const r = o.returns.find((x) => x.id === returnId);
   check(o.shipped && r && !r.restocked && ['processing', 'refunded'].includes(r.state), 'Приёмка недоступна');
@@ -580,7 +591,7 @@ export function restock(
   audit(db, manager, 'Проверка возврата', id, 'Ожидание', 'Завершена');
 }
 export function retryReceipt(db: Database, actor: Actor, id: string, returnId?: string) {
-  const manager = staff(actor);
+  const manager = requireManager(actor);
   const o = findOrder(db, id);
   const target = returnId ? o.returns.find((r) => r.id === returnId) : o;
   check(target?.receipt === 'error', 'Чек уже обработан');
@@ -589,7 +600,7 @@ export function retryReceipt(db: Database, actor: Actor, id: string, returnId?: 
   schedule(db, o, returnId ? 'refundReceipt' : 'receipt', returnId ?? o.paymentId!);
 }
 export function recheck(db: Database, actor: Actor, id: string, type: Task['type'] = 'pay', returnId?: string) {
-  const manager = staff(actor);
+  const manager = requireManager(actor);
   const o = findOrder(db, id);
   const r = o.returns.find(x => x.id === returnId);
   const ref = type === 'pay' ? o.dispute?.ref ?? o.paymentId : returnId ?? o.paymentId;

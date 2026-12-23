@@ -268,3 +268,18 @@ a.admin-order-row:hover .admin-number strong, a.admin-person:hover strong { colo
   .admin-mobile-queue select { font-weight: 500; }
   .admin-order-list .admin-filters { padding-top: 10px; }
 }
+
+.cashier-shell { min-height: 100dvh; background: var(--admin-bg); }
+.cashier-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px max(16px, calc((100% - 1120px) / 2)); background: white;
+  border-bottom: 1px solid var(--admin-line);
+}
+.cashier-header .admin-identity { padding: 0; border: 0; margin: 0; gap: 12px; min-width: 0; }
+.cashier-header .admin-identity div { min-width: 0; overflow-wrap: anywhere; text-align: right; }
+.cashier-header .admin-icon { flex-shrink: 0; }
+.cashier-shell .admin-main { max-width: 1200px; }
+@media (max-width: 450px) {
+  .cashier-header img { width: 92px; height: auto; }
+  .cashier-header .admin-identity { gap: 4px; }
+}

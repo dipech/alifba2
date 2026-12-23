@@ -1,5 +1,5 @@
 import { translate } from './i18n';
-import { audit, check, staff, type Database, type Log, type User } from './model';
+import { audit, check, requireManager, type Database, type Log, type User } from './model';
 import {
   assortmentSlides, contact, events, newsBannerSlug, ozonProductLink, ozonStoreUrl, products, socials, stores,
   type Product, type ShopEvent,
@@ -114,7 +114,7 @@ function unchanged(current: unknown, original: unknown) {
 }
 
 export function saveItem(db: Database, actor: User | undefined, previous: Item | undefined, next: Item) {
-  const user = staff(actor);
+  const user = requireManager(actor);
   check(/^[\p{L}\p{N}][\p{L}\p{N}_.-]{0,59}$/u.test(next.id) && !Object.hasOwn(Object.prototype, next.id),
     'Для артикула используйте буквы, цифры, дефис, точку или подчёркивание. Начните с буквы или цифры.');
   check(next.name && next.description, 'Укажите название и описание товара.');
@@ -140,7 +140,7 @@ export function saveItem(db: Database, actor: User | undefined, previous: Item |
 }
 
 export function saveNews(db: Database, actor: User | undefined, previous: News | undefined, next: News) {
-  const user = staff(actor);
+  const user = requireManager(actor);
   check(next.name && next.label && next.text && next.image, 'Заполните русские поля и выберите изображение новости.');
   const index = db.events.findIndex(e => e.slug === next.slug);
   unchanged(db.events[index], previous);
@@ -151,7 +151,7 @@ export function saveNews(db: Database, actor: User | undefined, previous: News |
 }
 
 export function saveSlide(db: Database, actor: User | undefined, previous: Slide | undefined, next: Slide) {
-  const user = staff(actor);
+  const user = requireManager(actor);
   check(next.kicker && next.title && next.text && next.images.length && next.images.length <= 3,
     'Заполните русские поля и добавьте от 1 до 3 изображений.');
   const index = db.slides.findIndex(s => s.id === next.id);
@@ -162,7 +162,7 @@ export function saveSlide(db: Database, actor: User | undefined, previous: Slide
 }
 
 export function selectNews(db: Database, actor: User | undefined, slug: string) {
-  const user = staff(actor);
+  const user = requireManager(actor);
   check(!slug || db.events.some(e => !e.hidden && e.slug === slug), 'Выберите опубликованную новость.');
   audit(db, user, 'Малый баннер', 'Главная', db.events.find(e => e.slug === db.newsBannerSlug)?.name || 'Выключен',
     db.events.find(e => e.slug === slug)?.name || 'Выключен');
@@ -171,7 +171,7 @@ export function selectNews(db: Database, actor: User | undefined, slug: string) 
 
 export type Collection = 'products' | 'events' | 'slides';
 export function reorder(db: Database, actor: User | undefined, collection: Collection, id: string, delta: number) {
-  const user = staff(actor);
+  const user = requireManager(actor);
   const items: (Item | News | Slide)[] = db[collection];
   const index = items.findIndex(entry => ('slug' in entry ? entry.slug : entry.id) === id);
   check(index >= 0 && items[index + delta], 'Порядок записей уже изменился.');
@@ -190,7 +190,7 @@ function validURL(text: string) {
 export function saveSettings<K extends keyof Settings>(
   db: Database, actor: User | undefined, key: K, original: Settings[K], next: Settings[K],
 ) {
-  const user = staff(actor);
+  const user = requireManager(actor);
   unchanged(db[key], original);
   if (JSON.stringify(original) === JSON.stringify(next)) return;
   if (key === 'tariff') {

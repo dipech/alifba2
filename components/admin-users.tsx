@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight, ChevronRight, CircleUserRound, KeyRound, UserPlus } from 'lucide-react';
-import { blockManager, changeEmail, createManager } from '../lib/operations';
+import { blockEmployee, changeEmail, createEmployee } from '../lib/operations';
 import { pageLogPreview } from '../lib/content';
 import { check, type Log, type User } from '../lib/model';
 import { AdminDialog, AdminSearch, Blank, date, field, money, type AdminForm } from './admin-ui';
@@ -12,43 +12,50 @@ export function AdminStaff() {
   const { db } = useStore();
   const [dialog, setDialog] = useState<AdminForm>();
   const staff = db.users.filter(u => u.role !== 'customer');
-  function addManager() {
+  function addEmployee() {
     setDialog({
-      title: 'Новый менеджер', submit: 'Создать менеджера',
+      title: 'Новый сотрудник', submit: 'Создать сотрудника',
       fields: <>
         <label className="admin-field">Электронная почта
           <input type="email" name="email" autoComplete="off" maxLength={254} required />
         </label>
-        <p>Менеджер сможет обрабатывать заказы, менять остатки, наполнение и настройки витрины.</p>
+        <label className="admin-field">Роль
+          <select name="role" defaultValue="manager">
+            <option value="manager">Менеджер</option>
+            <option value="cashier">Кассир</option>
+          </select>
+        </label>
+        <small>Менеджер управляет заказами и витриной. Кассир обслуживает самовывоз во всех точках.</small>
       </>,
-      command: form => (state, actor) => createManager(state, actor, field(form, 'email')),
+      command: form => (state, actor) => createEmployee(state, actor, field(form, 'email'),
+        field(form, 'role') === 'cashier' ? 'cashier' : 'manager'),
     });
   }
-  function toggle(manager: User) {
+  function toggle(employee: User) {
     setDialog({
-      title: manager.blocked ? 'Восстановить доступ?' : 'Заблокировать менеджера?',
-      submit: manager.blocked ? 'Восстановить доступ' : 'Заблокировать',
-      danger: !manager.blocked,
+      title: employee.blocked ? 'Восстановить доступ?' : 'Заблокировать сотрудника?',
+      submit: employee.blocked ? 'Восстановить доступ' : 'Заблокировать',
+      danger: !employee.blocked,
       fields: <>
-        <strong>{manager.email}</strong>
-        <p>{manager.blocked ? 'Менеджер снова сможет войти по коду.' : 'Сеансы во всех вкладках завершатся сразу. Несохранённые изменения пропадут.'}</p>
+        <strong>{employee.email}</strong>
+        <p>{employee.blocked ? 'Сотрудник снова сможет войти по коду.' : 'Сеансы во всех вкладках завершатся сразу. Несохранённые изменения пропадут.'}</p>
       </>,
-      command: () => (state, actor) => blockManager(state, actor, manager.id, !manager.blocked),
+      command: () => (state, actor) => blockEmployee(state, actor, employee.id, !employee.blocked),
     });
   }
   return <div className="admin-stack">
     <div className="admin-title">
       <h1>Сотрудники</h1>
-      <button className="admin-btn primary" onClick={addManager}><UserPlus size={18} />Добавить менеджера</button>
+      <button className="admin-btn primary" onClick={addEmployee}><UserPlus size={18} />Добавить сотрудника</button>
     </div>
     <div className="admin-panel admin-list">
       {staff.map(person => <div key={person.id} className="admin-person">
         <CircleUserRound size={28} color="var(--admin-muted)" strokeWidth={1.5} />
         <div className="admin-grow"><strong>{person.email}</strong>
-          <span className="admin-sub">{person.role === 'admin' ? 'Администратор' : 'Менеджер'}</span>
+          <span className="admin-sub">{person.role === 'admin' ? 'Администратор' : person.role === 'cashier' ? 'Кассир' : 'Менеджер'}</span>
         </div>
         <span className={'admin-badge ' + (person.blocked ? 'red' : 'green')}>{person.blocked ? 'Заблокирован' : 'Активен'}</span>
-        {person.role === 'manager' && <button className={'admin-btn small' + (person.blocked ? '' : ' danger')} onClick={() => toggle(person)}>
+        {person.role !== 'admin' && <button className={'admin-btn small' + (person.blocked ? '' : ' danger')} onClick={() => toggle(person)}>
           {person.blocked ? 'Разблокировать' : 'Заблокировать'}
         </button>}
       </div>)}

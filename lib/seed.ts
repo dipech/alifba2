@@ -43,6 +43,16 @@ const examples: [Status, Payment, number][] = [
   ['done', 'paid', 350],
   ['done', 'paid', 400],
 ];
+// Existing stores keep their users, sessions and any pending operations.
+export function ensureCashier(db: Database) {
+  if (db.users.some(user => user.role === 'cashier')) return;
+  let email = 'cashier@gmail.com';
+  for (let suffix = 2; db.users.some(user => user.email === email); suffix++) {
+    email = 'cashier' + suffix + '@gmail.com';
+  }
+  addUser(db, email, 'cashier');
+}
+
 export function seed(now = Date.now()): Database {
   const db = emptyDatabase();
   addUser(db, 'admin@gmail.com', 'admin');
@@ -52,6 +62,7 @@ export function seed(now = Date.now()): Database {
     u.verified = true;
     return { ...u, name };
   });
+  ensureCashier(db);
   examples.forEach(([status, payment, hours], index) => {
     const n = index + 1;
     const id = String(db.nextOrder++);
@@ -175,7 +186,7 @@ export function seed(now = Date.now()): Database {
     if (order.refusal) record(now - 3 * HOUR, manager.email, 'Отказ в пути', '', order.refusal);
     for (const r of order.returns) {
       record(r.created, c.email, 'Заявка на возврат', '', r.reason);
-      if (r.decision) record(r.created + HOUR, manager.email, 'Поручение на возврат', '', r.amount / 100 + ' ₽');
+      if (r.decision) record(r.created + HOUR, manager.email, 'Возврат одобрен', '', r.amount / 100 + ' ₽');
       if (r.confirmedAt)
         record(r.confirmedAt, 'Система', 'Возврат подтверждён', 'В обработке', r.amount / 100 + ' ₽');
     }

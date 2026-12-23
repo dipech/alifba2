@@ -78,8 +78,8 @@ export function Returns({ order: o, open }: OrderActions) {
   }
   function review(r: ReturnRequest, approve: boolean) {
     open({
-      title: approve ? 'Поручение на возврат' : 'Отказ в возврате',
-      submit: approve ? 'Передать кассиру' : 'Отклонить заявку', danger: !approve,
+      title: approve ? 'Решение о возврате' : 'Отказ в возврате',
+      submit: approve ? 'Одобрить возврат' : 'Отклонить заявку', danger: !approve,
       fields: <>
         <label className="admin-field">Дата требования
           <input type="date" name="demandDate" max={shopDay()} defaultValue={r.demandDate} required />
@@ -89,7 +89,7 @@ export function Returns({ order: o, open }: OrderActions) {
         <label className="admin-field">Решение и основание
           <textarea name="decision" rows={3} maxLength={1000} required placeholder="Это сообщение увидит покупатель" />
         </label>
-        {approve && <small>Кассир получит поручение. Статус изменится после сверки операции.</small>}
+        {approve && <small>Покупатель увидит сумму возврата после сверки с {o.method === 'pickup' ? 'кассой магазина' : 'ЮKassa'}.</small>}
       </>,
       command: form => (db, actor) => decide(db, actor, o.id, r.id, {
         ...transitDates(form), approve, decision: field(form, 'decision'), demandDate: field(form, 'demandDate'),
@@ -131,13 +131,13 @@ export function Returns({ order: o, open }: OrderActions) {
         command: form => (db, actor) => recordTransit(db, actor, o.id, r.id, transitDates(form)),
       })}>Указать даты пересылки</button></div>}
       {r.state === 'requested' ? <div className="admin-actions">
-        <button className="admin-btn primary" onClick={() => review(r, true)}>Оформить поручение</button>
+        <button className="admin-btn primary" onClick={() => review(r, true)}>Рассмотреть возврат</button>
         <button className="admin-btn danger" onClick={() => review(r, false)}>Отклонить</button>
       </div> : r.state !== 'rejected' && <>
         <div>{o.lines.filter(l => r.items[l.id]).map(l => <p key={l.id}>{l.name} × {r.items[l.id]}</p>)}</div>
         <div>
           <strong>{money(r.amount)}</strong>
-          <small className="admin-sub">Поручение № {r.id}</small>
+          <small className="admin-sub">Возврат № {r.id}</small>
           {r.confirmedAt && <small>Подтверждено {date(r.confirmedAt)}</small>}
         </div>
         <div className="admin-row"><span>Чек возврата</span><span>{receipt[r.receipt]}</span></div>

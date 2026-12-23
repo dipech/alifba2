@@ -109,8 +109,8 @@ async function checkExport(page) {
   await page.waitForFunction(() => window.copiedYaml);
   const data = parse(await page.evaluate(() => window.copiedYaml));
   assert.equal(data.document, 'alifba-requirements');
-  assert.equal(data.source_version, '1.4');
-  assert.ok(data.revision);
+  assert.equal(data.source_version, '1.5');
+  assert.equal(data.revision, 2);
   assert.equal(data.comments.length, 3);
   assert.deepEqual(data.comments.map(c => c.comment), [other, message, tableMessage]);
   assert.equal(new Set(data.comments.map(c => c.id)).size, 3);

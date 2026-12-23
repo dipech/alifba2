@@ -8,7 +8,7 @@ try {
     const ctx = await browser.newContext();
     ctx.setDefaultTimeout(5000);
     const pages = await Promise.all(
-      ['manager', 'admin', 'client1'].map(async (name) => {
+      ['manager', 'admin', 'client1', 'cashier'].map(async (name) => {
         const p = await ctx.newPage();
         await p.goto(base + '/login/');
         await p.locator('[name=email]').fill(name + '@gmail.com');
@@ -22,7 +22,7 @@ try {
       pages.map((p) =>
         p
           .locator('h1')
-          .filter({ hasText: /^(Мои заказы|Заказы)$/ })
+          .filter({ hasText: /^(Мои заказы|Заказы|Самовывоз)$/ })
           .waitFor(),
       ),
     );
@@ -31,7 +31,7 @@ try {
       pages.map((p) =>
         p
           .locator('h1')
-          .filter({ hasText: /^(Мои заказы|Заказы)$/ })
+          .filter({ hasText: /^(Мои заказы|Заказы|Самовывоз)$/ })
           .waitFor(),
       ),
     );
@@ -39,12 +39,12 @@ try {
     await Promise.all(pages.map((p) => p.locator('.purchase button').waitFor()));
     for (let i = 0; i < 3; i++) {
       await Promise.all(pages.map((p) => p.locator('.purchase button').click()));
-      await Promise.all(pages.map((p) => p.getByText('Ещё · ' + (i + 1) * 3, { exact: true }).waitFor()));
+      await Promise.all(pages.map((p) => p.getByText('Ещё · ' + (i + 1) * pages.length, { exact: true }).waitFor()));
     }
     const data = await pages[0].evaluate(() => JSON.parse(localStorage.getItem('alifba-store-v1')));
-    assert.equal(data.sessions.length, 3);
-    assert.equal(data.mail.length, 3);
-    assert.equal(data.cart['253709'], 9);
+    assert.equal(data.sessions.length, pages.length);
+    assert.equal(data.mail.length, pages.length);
+    assert.equal(data.cart['253709'], 3 * pages.length);
     console.log('Concurrent sessions and cart changes ✓', n + 1);
     await ctx.close();
   }

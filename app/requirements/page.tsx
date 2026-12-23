@@ -93,7 +93,7 @@ export default function Requirements() {
       <aside><h2>Содержание</h2><Contents/></aside>
       <main>
         <div className="intro">
-          <div className="meta">ТЗ версии {sourceVersion} <span>·</span> 21 декабря 2026 года</div>
+          <div className="meta">ТЗ версии {sourceVersion} <span>·</span> 23 декабря 2026 года</div>
           <h1>Бизнес-требования</h1>
           <div className="hint"><TextSelect size={18}/> <span>Выделите фрагмент текста, чтобы оставить комментарий.</span></div>
         </div>
